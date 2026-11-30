@@ -277,7 +277,7 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
 
 <main id="report" data-report="mkt-2026-11-28" data-file="reports/mkt-hub/2026-11-28/index.html" data-api="https://script.google.com/macros/s/AKfycbyYfYKow93G7q5pjY9P8IG69jdNWe7QHxmPP-L_JLiV11_h6Wq1EaOz9WarqLVb89JsuQ/exec">
   <div class="topbar">
-    <div class="eyebrow">Báo cáo tuần · bản nháp v1</div>
+    <div class="eyebrow">Báo cáo tuần · bản nháp v2</div>
     <div class="btns">
       <button id="bCopyAll">Copy md toàn bộ</button>
       <button id="bPanel" class="primary">Comment <span class="badge" id="cCount">0</span></button>
@@ -286,83 +286,48 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
   <h1>Marketing Promer · tuần 22–28/11/2026</h1>
   <div class="period">So với tuần 15–21/11/2026. Rê chuột vào một khối rồi bấm 💬 để góp ý, có thể dán ảnh hoặc đính kèm file. Góp ý được lưu chung, mọi người mở report đều thấy.</div>
 
-  <div class="missing" style="margin:0 0 18px"><b>Bản nháp v1 (27/11), tuần chưa kết thúc:</b> đã có task của tuần kèm mốc đo, và số tạm tính đầu tuần (22–26/11 từ Promer Daily Control, Search 23–27/11 từ dashboard Google Ads của Hằng). Số cả tuần và report từng kênh điền sau 28/11. Tuần này có Black Friday (27/11); Cyber Monday là 30/11.</div>
+  <div class="missing" style="margin:0 0 18px"><b>Bản nháp v2 (30/11):</b> đã có số cả tuần của Google Ads, Meta Ads, Shopify App, Meta Social theo report của team, và số tổng từ Promer Daily Control. Còn chờ deck SEO và bảng GA4 theo kênh.</div>
 
   <!-- OVERVIEW -->
   <div class="block" id="overview">
-    <section data-sid="overview-interim">
-      <h2>Số tạm tính 5 ngày đầu tuần</h2>
-      <div class="chan-owner">CN 22/11 → T5 26/11, so với cùng 5 ngày tuần trước (15–19/11). Nguồn: Promer Daily Control, tab Weekly, đọc 27/11. Số trong ngoặc là cùng kỳ; dòng không có ngoặc là không so được.</div>
-      <div class="tbl-wrap"><table class="wrapnote interim">
-        <thead><tr><th>Chỉ số</th><th class="n">22–26/11</th><th>Ghi chú</th></tr></thead>
-        <tbody>
-          <tr class="grp"><td colspan="3">Paid user (North Star)</td></tr>
-          <tr><td>Shop trả phí lần đầu (Shopify Partner)</td><td class="n">5 <span class="prev">(7)</span></td><td>mẫu nhỏ</td></tr>
-          <tr><td>User web trả phí lần đầu (tin billing trên Google Chat)</td><td class="n">1 <span class="prev">(4)</span></td><td>mẫu nhỏ</td></tr>
-          <tr class="grp"><td colspan="3">Chi phí quảng cáo</td></tr>
-          <tr><td>Google Ads (Search + YouTube)</td><td class="n inv">355 USD <span class="prev">(365 USD)</span></td><td>Search 321 USD, YouTube / Demand Gen 34 USD</td></tr>
-          <tr><td>Meta Ads</td><td class="n inv">344 USD <span class="prev">(383 USD)</span></td><td>khoảng 69 USD/ngày</td></tr>
-          <tr><td>Shopify App Store Ads</td><td class="n inv">344 USD <span class="prev">(392 USD)</span></td><td></td></tr>
-          <tr class="grp"><td colspan="3">Sign-up web (GA4)</td></tr>
-          <tr><td>Từ Paid Search (Google Ads)</td><td class="n">22 <span class="prev">(96)</span></td><td>dashboard Google Ads 23–27/11 cũng giảm: 87 → 28 Signup Search (mục Google Ads)</td></tr>
-          <tr><td>Từ Paid Social (Meta Ads)</td><td class="n">11 <span class="prev">(18)</span></td><td>đăng ký theo pixel 25 → 17</td></tr>
-          <tr><td>Từ Organic Search + AI Assistant</td><td class="n">31 <span class="prev">(35)</span></td><td></td></tr>
-          <tr><td>Tổng sign-up GA4</td><td class="n">165 <span class="cmp">· cùng kỳ 340</span></td><td>không so: 16–18/11 có đợt extension tự mở tab app.promer.ai (¹)</td></tr>
-          <tr class="grp"><td colspan="3">SEO</td></tr>
-          <tr><td>Click GSC</td><td class="n">701 <span class="prev">(742)</span></td><td>1–2 ngày gần nhất của GSC có thể còn tăng</td></tr>
-          <tr><td>Impressions GSC</td><td class="n">34,340 <span class="prev">(34,731)</span></td><td></td></tr>
-          <tr class="grp"><td colspan="3">Meta Ads</td></tr>
-          <tr><td>Click link</td><td class="n">81 <span class="prev">(161)</span></td><td></td></tr>
-          <tr><td>Đăng ký theo pixel (7 ngày click + 1 ngày xem)</td><td class="n">17 <span class="prev">(25)</span></td><td></td></tr>
-          <tr><td>Chi phí mỗi đăng ký (pixel)</td><td class="n inv">20.22 USD <span class="prev">(15.32 USD)</span></td><td></td></tr>
-          <tr class="grp"><td colspan="3">Shopify App</td></tr>
-          <tr><td>Listing sessions (đã loại impact, extension)</td><td class="n">280 <span class="prev">(392)</span></td><td></td></tr>
-          <tr><td>Install (Shopify Partner)</td><td class="n">79 <span class="prev">(85)</span></td><td></td></tr>
-          <tr><td>Install từ App Store Ads</td><td class="n">25 <span class="prev">(23)</span></td><td>CPI 13.71 USD (17.03 USD)</td></tr>
-          <tr><td>Uninstall</td><td class="n inv">57 <span class="prev">(49)</span></td><td></td></tr>
-          <tr class="grp"><td colspan="3">Social (Graph API, cấp trang)</td></tr>
-          <tr><td>View Facebook</td><td class="n">7,774 <span class="prev">(11,795)</span></td><td>tính mọi bài đăng, khác cách đếm theo reel của team</td></tr>
-          <tr><td>View Instagram</td><td class="n">2,530 <span class="prev">(2,739)</span></td><td></td></tr>
-        </tbody>
-      </table></div>
-      <div class="note">Cách đọc: tăng tô xanh, giảm tô đỏ; riêng chi phí, chi phí mỗi đăng ký và uninstall thì ngược lại. Không nhân số này lên thành số cả tuần, vì 2 ngày còn lại (27–28/11) rơi vào dịp Black Friday.<br>
-      ¹ Daily Control ghi 3 mốc làm lệch số trong kỳ so sánh. (1) 16–18/11: bản update extension tự mở tab app.promer.ai làm tăng session và sign-up Direct/Unassigned; đây là phần Direct tăng ở báo cáo tuần 15–21/11. Tỷ lệ sign-up / click của Google Ads, GA4 Paid Search và Meta không đổi trong 3 ngày này, nên các dòng theo kênh vẫn so được. (2) Từ 20/11 user free trên web còn 0 credit (paywall), nên generate, activation, người xem bảng giá không so thẳng với trước. (3) Từ 23/11 GA4 đổi session timeout lên 1 giờ và loại referral đăng nhập Google/Microsoft, nên bản này không so session.<br>
-      GA4 trong Daily Control đã loại Vietnam và các nguồn extension, impact, expu, cross-app. Install Partner của Daily Control khác cách đếm trong bản tóm tắt của Vy (tuần 15–21/11: 118 so với 98 installs), nên chỉ so trong cùng nguồn.</div>
-      <h3>Đọc nhanh</h3>
-      <ul class="plain">
-        <li><b>Google Ads Search giảm nhiều nhất:</b> sign-up GA4 Paid Search 96 → 22. Dashboard của Hằng (23–27/11 so với 18–22/11): Signup 87 → 28, CPC 50,890₫ → 77,595₫; 4 nhánh test value-based nhận 50% chi Search và ra 6 trên 28 Signup. Chưa rõ nguyên nhân, chờ report W48.</li>
-        <li><b>Meta Ads:</b> chi gần như giữ (383 → 344 USD) nhưng click link giảm một nửa (161 → 81); mỗi đăng ký theo pixel 15.32 → 20.22 USD. Chi khoảng 69 USD/ngày, thấp hơn mức 125–140 USD/ngày trong plan đợt 3.</li>
-        <li><b>Shopify App:</b> listing sessions 392 → 280, install Partner 85 → 79. App Store Ads ra 25 installs (23) với chi ít hơn, CPI 17.03 → 13.71 USD.</li>
-        <li><b>SEO:</b> click GSC 742 → 701 (−6%), sign-up Organic + AI 35 → 31.</li>
-        <li><b>Paid user:</b> shop trả phí lần đầu 7 → 5, user web trả phí lần đầu 4 → 1. Mẫu nhỏ, chờ số cả tuần.</li>
-      </ul>
-    </section>
-
     <section data-sid="overview-table">
-      <h2>Tổng quan theo kênh (cả tuần)</h2>
-      <div class="tabs" role="tablist"><button data-tab="web" aria-selected="true">Web app (GA4)</button><button data-tab="shopify" aria-selected="false">Shopify App</button></div>
-      <div class="tabp" data-tab="web" data-label="Web app (GA4)">
-      <div class="chan-owner">Số GA4 theo <span class="mono">Session primary channel group</span>, cả promer.ai và app. Cột tuần 22–28/11 để trống tới khi kéo số sau 28/11; số trong ngoặc là tuần 15–21/11.</div>
+      <h2>Tổng quan theo kênh</h2>
+      <div class="tabs" role="tablist"><button data-tab="web" aria-selected="true">Theo kênh</button><button data-tab="shopify" aria-selected="false">Shopify App</button></div>
+      <div class="tabp" data-tab="web" data-label="Theo kênh">
+      <div class="chan-owner">Số cả tuần 22–28/11 theo report của từng kênh; SEO và sign-up GA4 theo Promer Daily Control. Số trong ngoặc là tuần 15–21/11.</div>
       <div class="tbl-wrap"><table>
-        <thead><tr><th>Kênh</th><th>Phụ trách</th><th class="n">Chi phí</th><th class="n">Sessions</th><th class="n">click-to-webapp</th><th class="n">Sign-up</th><th class="n">Nâng gói (user)</th></tr></thead>
+        <thead><tr><th>Kênh</th><th>Phụ trách</th><th class="n">Chi phí</th><th class="n">Kết quả chính</th><th class="n">Chi phí mỗi kết quả</th><th class="n">Paid</th></tr></thead>
         <tbody>
-          <tr><td>SEO · Organic Search</td><td>Hiền</td><td class="n">–</td><td class="n">– <span class="prev">(1,584)</span></td><td class="n">– <span class="prev">(156)</span></td><td class="n">– <span class="prev">(29)</span></td><td class="n">– <span class="prev">(0)</span></td></tr>
-          <tr><td>SEO · AI Assistant</td><td>Hiền</td><td class="n">–</td><td class="n">– <span class="prev">(303)</span></td><td class="n">– <span class="prev">(34)</span></td><td class="n">– <span class="prev">(15)</span></td><td class="n">– <span class="prev">(0)</span></td></tr>
-          <tr><td>Google Ads · Search</td><td>Hằng</td><td class="n">– <span class="prev">(10.98M₫)</span></td><td class="n">– <span class="prev">(484)</span></td><td class="n">– <span class="prev">(4)</span></td><td class="n">– <span class="prev">(126)</span></td><td class="n">– <span class="prev">(1)</span></td></tr>
-          <tr><td>Google Ads · YouTube (Cross-network)</td><td>Hằng</td><td class="n">– <span class="prev">(2.03M₫)</span></td><td class="n">– <span class="prev">(61)</span></td><td class="n">– <span class="prev">(2)</span></td><td class="n">– <span class="prev">(0)</span></td><td class="n">– <span class="prev">(0)</span></td></tr>
-          <tr><td>Meta Ads · Paid Social</td><td>Vy</td><td class="n">– <span class="prev">(488 USD)</span></td><td class="n">– <span class="prev">(243)</span></td><td class="n">– <span class="prev">(27)</span></td><td class="n">– <span class="prev">(22)</span></td><td class="n">– <span class="prev">(0)</span></td></tr>
-          <tr><td>Shopify admin → web · Organic Shopping</td><td>Vy</td><td class="n">–</td><td class="n">– <span class="prev">(533)</span></td><td class="n">– <span class="prev">(3)</span></td><td class="n">– <span class="prev">(0)</span></td><td class="n">– <span class="prev">(9)</span></td></tr>
-          <tr><td>Meta Social · Organic Social</td><td>Long, Vy</td><td class="n">–</td><td class="n">– <span class="prev">(216)</span></td><td class="n">– <span class="prev">(10)</span></td><td class="n">– <span class="prev">(9)</span></td><td class="n">– <span class="prev">(0)</span></td></tr>
-          <tr><td>YouTube organic</td><td>Hằng, Tiến</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td class="n">–</td></tr>
-          <tr><td>Direct</td><td>–</td><td class="n">–</td><td class="n">– <span class="prev">(63,042)</span></td><td class="n">– <span class="prev">(36)</span></td><td class="n">– <span class="prev">(175)</span></td><td class="n">– <span class="prev">(6)</span></td></tr>
-          <tr><td>Unassigned</td><td>–</td><td class="n">–</td><td class="n">– <span class="prev">(6,079)</span></td><td class="n">– <span class="prev">(2)</span></td><td class="n">– <span class="prev">(39)</span></td><td class="n">– <span class="prev">(4)</span></td></tr>
+          <tr><td>SEO · Organic Search + AI</td><td>Hiền</td><td class="n">–</td><td class="n">66 sign-up <span class="prev">(42)</span></td><td class="n">–</td><td class="n">–</td></tr>
+          <tr><td>Google Ads · Search</td><td>Hằng</td><td class="n inv">10.17M₫ <span class="prev">(10.98M₫)</span></td><td class="n">50 Sign Up <span class="prev">(135)</span></td><td class="n inv">203K₫ <span class="prev">(81K₫)</span></td><td class="n">0 <span class="prev">(1)</span></td></tr>
+          <tr><td>Google Ads · YouTube</td><td>Hằng</td><td class="n inv">1.23M₫ <span class="prev">(2.03M₫)</span></td><td class="n">0 Sign Up <span class="prev">(2)</span></td><td class="n">–</td><td class="n">0 <span class="prev">(0)</span></td></tr>
+          <tr><td>Meta Ads</td><td>Vy</td><td class="n inv">396 USD <span class="prev">(488 USD)</span></td><td class="n">19 đăng ký <span class="prev">(34)</span></td><td class="n inv">20.86 USD <span class="prev">(14.37 USD)</span></td><td class="n">0 <span class="prev">(0)</span></td></tr>
+          <tr><td>Shopify App</td><td>Vy</td><td class="n inv">492 USD¹ <span class="prev">(541 USD)</span></td><td class="n">102 installs <span class="prev">(98)</span></td><td class="n inv">13.20 USD¹ <span class="prev">(16.89 USD)</span></td><td class="n">5 <span class="prev">(14)</span></td></tr>
+          <tr><td>Meta Social</td><td>Long, Vy</td><td class="n">–</td><td class="n">5 sign-up <span class="prev">(8)</span></td><td class="n">–</td><td class="n">–</td></tr>
         </tbody>
       </table></div>
-      <div class="note">Cách đọc: Sign-up = số session có <span class="mono">complete_sign_up_google</span> hoặc <span class="mono">complete_sign_up_email</span>. Nâng gói = số user có <span class="mono">complete_plan_upgrade_on_billing_detail</span>. Khi điền số: từ 23/11 GA4 đổi session timeout và loại referral đăng nhập, nên cột Sessions không so thẳng với tuần 15–21/11; Direct và Unassigned tuần 15–21/11 cao do đợt extension 16–18/11.</div>
+      <div class="note">Cách đọc: tăng tô xanh, giảm tô đỏ; riêng chi phí và chi phí mỗi kết quả thì ngược lại. Kết quả chính: Google Ads là Sign Up trên Google Ads, Meta Ads là đăng ký theo pixel, SEO và Meta Social là sign-up GA4. Paid: Google Ads và Meta là số team ghi, Shopify App là shop trả phí trong tuần (mọi cohort).<br>
+      ¹ Chi App Store Ads và chi phí mỗi install theo Promer Daily Control (cả tuần). Bản tóm tắt của Vy có số Shopify Ads tới 26/11: $357.6, 27 installs, $13.2 mỗi install.<br>
+      Tuần này team chủ động giảm ngân sách: Google Ads Search từ 2.33M₫ (22/11) còn khoảng 0.85M₫/ngày cuối tuần; Meta ADV-LAL $70 → $30/ngày (26/11); dừng Category Ads trên Shopify (27/11). Changelog 27/11 ghi Meta và Shopify Ads giảm để chuẩn bị cho product v2.</div>
+      <div class="chart viz" data-chart="signupSource"></div>
+      <div class="note">Cách đọc: sign-up web theo GA4 (Promer Daily Control, đã loại Vietnam và nguồn extension). Organic Search + AI 42 → 66 trong khi Paid Search 126 → 36. "Nguồn khác" tuần 15–21/11 cao do bản update extension tự mở tab app.promer.ai (16–18/11). Từ 20/11 user free trên web còn 0 credit, nên generate và activation không so thẳng với trước.</div>
       </div>
       <div class="tabp" data-tab="shopify" data-label="Shopify App" hidden>
-      <div class="chan-owner">Chờ bản tóm tắt Shopify App tuần 22–28/11 của Vy (GA4 app listing theo nguồn, traffic thật đã loại Impact và expu).</div>
-      <div class="note">Mốc tuần 15–21/11 theo Vy: 434 visit listing, 20.5% session bấm Install, 98 installs mọi nguồn, 14 shop trả phí trong tuần. Shopify App Ads: chi $541, 157 click, 32 installs.</div>
+      <div class="chan-owner">Số GA4 app listing (traffic thật, đã loại Impact và expu) theo bản tóm tắt của Vy. Số trong ngoặc là tuần 15–21/11.</div>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Nguồn listing</th><th>Phụ trách</th><th class="n">Visit</th><th class="n">TB visit</th><th class="n">Tỷ lệ bấm Install</th></tr></thead>
+        <tbody>
+          <tr><td>Search Ads · roposo</td><td>Vy</td><td class="n">42 <span class="prev">(59)</span></td><td class="n">88</td><td class="n">28.6% <span class="prev">(27.1%)</span></td></tr>
+          <tr><td>Search Ads · keyword khác</td><td>Vy</td><td class="n">38 <span class="prev">(35)</span></td><td class="n">59</td><td class="n">44.7% <span class="prev">(28.6%)</span></td></tr>
+          <tr><td>Category (ads + organic)</td><td>Vy</td><td class="n">30 <span class="prev">(59)</span></td><td class="n">70</td><td class="n">30.0% <span class="prev">(39.0%)</span></td></tr>
+          <tr><td>Search organic</td><td>Vy</td><td class="n">47 <span class="prev">(48)</span></td><td class="n">51</td><td class="n">31.9% <span class="prev">(22.9%)</span></td></tr>
+          <tr><td>Cross App</td><td>Vy</td><td class="n">47 <span class="prev">(56)</span></td><td class="n">96</td><td class="n">27.7% <span class="prev">(25.0%)</span></td></tr>
+          <tr><td>Direct / unknown</td><td>–</td><td class="n">109 <span class="prev">(154)</span></td><td class="n">104</td><td class="n">24.8% <span class="prev">(9.1%)</span></td></tr>
+          <tr><td>Khác</td><td>–</td><td class="n">16 <span class="prev">(23)</span></td><td class="n">30</td><td class="n">18.8% <span class="prev">(4.3%)</span></td></tr>
+          <tr><td><b>Tổng</b></td><td></td><td class="n">329 <span class="prev">(434)</span></td><td class="n">498</td><td class="n">29.2% <span class="prev">(20.5%)</span></td></tr>
+        </tbody>
+      </table></div>
+      <div class="note">Toàn app: 102 installs mọi nguồn (98), 98 installs traffic thật (91), 5 shop trả phí trong tuần (14). Install và paid chưa tách được theo nguồn. Chi tiết ở mục <a href="#shopify">Shopify App</a>.</div>
       </div>
     </section>
   </div>
@@ -371,15 +336,40 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
   <div class="block" id="insights">
     <section data-sid="insights">
       <h2>Điểm chính tuần này</h2>
-      <div class="chan-owner">Viết khi có số cả tuần. Mỗi kênh chấm theo chỉ số chính như tuần trước; số tạm tính xem ở mục Tổng quan.</div>
-      <div class="tbl-wrap"><table class="ins-sum"><thead><tr><th>Kênh</th><th>Phụ trách</th><th class="n">Mốc 15–21/11</th><th>Chỉ số chính</th><th>Điểm chính</th></tr></thead><tbody>
-        <tr><td><a href="#seo">SEO</a></td><td>Hiền</td><td class="n"><b>992</b></td><td class="muted">click GSC</td><td class="muted">chờ số cả tuần và deck SEO</td></tr>
-        <tr><td><a href="#gads">Google Ads · Search</a></td><td>Hằng</td><td class="n"><b>135</b></td><td class="muted">Sign Up</td><td class="muted">chờ report W48</td></tr>
-        <tr><td><a href="#gads">Google Ads · YouTube</a></td><td>Hằng</td><td class="n"><b>2</b></td><td class="muted">Sign Up</td><td class="muted">chờ report W48</td></tr>
-        <tr><td><a href="#meta-ads">Meta Ads</a></td><td>Vy</td><td class="n"><b>$15.77</b></td><td class="muted">mỗi đăng ký (đợt 2); generate / đăng ký 29%</td><td class="muted">chờ report đợt 3</td></tr>
-        <tr><td><a href="#meta-social">Meta Social</a></td><td>Long, Vy</td><td class="n"><b>3,791</b></td><td class="muted">người xem Instagram</td><td class="muted">chờ report 23–29/11</td></tr>
-        <tr><td><a href="#shopify">Shopify App</a></td><td>Vy</td><td class="n"><b>98</b></td><td class="muted">installs</td><td class="muted">chờ bản tóm tắt tuần</td></tr>
-      </tbody></table></div>
+      <div class="chan-owner">Chỉ ghi số đo được. Những chỗ chưa rõ nguyên nhân đều ghi là chưa rõ.</div>
+      <div class="tabs" role="tablist" data-group="ins"><button data-tab="all" aria-selected="true">Tổng</button><button data-tab="gads" aria-selected="false">Google Ads Search</button><button data-tab="yt" aria-selected="false">YouTube Ads</button><button data-tab="meta" aria-selected="false">Meta Ads</button><button data-tab="social" aria-selected="false">Meta Social</button><button data-tab="shop" aria-selected="false">Shopify App</button></div>
+      <div class="tabp" data-group="ins" data-tab="all" data-label="Tổng"><div class="tbl-wrap"><table class="ins-sum"><thead><tr><th>Kênh</th><th>Phụ trách</th><th class="n">Số chính</th><th>Đo gì (tuần trước)</th><th>Điểm chính</th><th>Xu hướng</th></tr></thead><tbody>
+        <tr><td><a href="#seo">SEO</a></td><td>Hiền</td><td class="n"><b>994</b></td><td class="muted">click GSC (992)</td><td>Chờ deck SEO. Theo Daily Control: click GSC giữ mức tuần trước, sign-up Organic + AI 42 → 66.</td><td><span class="chip gray">chờ deck</span></td></tr>
+        <tr><td><a href="#" class="ins-go" data-go="gads">Google Ads · Search</a></td><td>Hằng</td><td class="n"><b>50</b></td><td class="muted">Sign Up (135)</td><td>Team giảm ngân sách trong tuần và dồn vào C1 AI Ad: CPC 35K₫ → 74K₫, 203K₫ mỗi Sign Up (81K₫), 0 paid. UK là thị trường Tier 1 tốt nhất (10 Sign Up, 175K₫).</td><td><span class="chip bad">giảm</span></td></tr>
+        <tr><td><a href="#" class="ins-go" data-go="yt">Google Ads · YouTube</a></td><td>Hằng</td><td class="n"><b>0</b></td><td class="muted">Sign Up (2)</td><td>Chi giảm 39% (1.23M₫). Hook 47% và view rate 12.3% giữ như tuần trước; Ad01 "Chặn cây thông" có hook 57% và 13/24 click.</td><td><span class="chip bad">giảm</span></td></tr>
+        <tr><td><a href="#" class="ins-go" data-go="meta">Meta Ads</a></td><td>Vy</td><td class="n"><b>$20.86</b></td><td class="muted">mỗi đăng ký ($14.37)</td><td>19 đăng ký (34). 44% chi vào 4 video test (CPM $86, CTR 0.50%); Clone_Ad02 vẫn $12.25 mỗi đăng ký. Generate 0 cả tuần, trùng với việc user free trên web về 0 credit từ 20/11.</td><td><span class="chip warn">có tăng có giảm</span></td></tr>
+        <tr><td><a href="#" class="ins-go" data-go="social">Meta Social</a></td><td>Long, Vy</td><td class="n"><b>3,270</b></td><td class="muted">view Facebook (2,860)</td><td>Series cổ tích: 2 reel vượt 1,000 view Facebook, Aladdin 2 giữ người xem 19.4s. Session web từ Facebook + Instagram 177 → 53, sign-up 8 → 5.</td><td><span class="chip warn">có tăng có giảm</span></td></tr>
+        <tr><td><a href="#" class="ins-go" data-go="shop">Shopify App</a></td><td>Vy</td><td class="n"><b>102</b></td><td class="muted">installs (98)</td><td>Visit 434 → 329 nhưng install/visit 21.0% → 29.8%. Paid trong tuần 14 → 5; shop mới bấm nâng cấp 12.2% → 7.7%, shop cài 26–28/11 chỉ 1/36.</td><td><span class="chip warn">có tăng có giảm</span></td></tr>
+      </tbody></table></div><div class="note">Cách đọc: bấm tên kênh hoặc tab bên trên để xem chi tiết. Số trong ngoặc là tuần 15–21/11.</div></div>
+      <div class="tabp" data-group="ins" data-tab="gads" data-label="Google Ads Search" hidden><div class="cards ins">
+        <div class="card"><h4>Search: giảm ngân sách trong tuần, Sign Up 135 → 50</h4><div class="big">203K₫</div><div class="lbl">mỗi Sign Up Search (tuần trước 81K₫)</div><ul><li>Chi theo ngày 2.33M₫ (22/11) → 0.83–0.89M₫ (27–28/11); cả tuần 10.17M₫ (−7%).</li><li>CPC 35,065₫ → 73,678₫ khi dồn tiền vào C1 AI Ad; click 313 → 138. Tỷ lệ click → Sign Up 43.1% → 36.2%.</li></ul></div>
+        <div class="card"><h4>Tier 1: UK ra Sign Up tốt nhất, US đắt</h4><div class="big">175K₫</div><div class="lbl">mỗi Sign Up ở UK (10 Sign Up)</div><ul><li>Tier 1: 19 Sign Up (24), 283K₫ mỗi Sign Up. US 3 Sign Up (493K₫), Canada 4 (307K₫).</li><li>Tier 2: 31 Sign Up (111), 154K₫. Philippines 6 (61K₫); Uganda 474K₫ cho 1 click, 0 Sign Up.</li></ul></div>
+        <div class="card"><h4>Value-based: 2/4 nhánh thử cho value / chi phí gấp đôi nhánh gốc</h4><div class="big">×2.0</div><div class="lbl">value / chi phí nhánh thử C2 Tier 2 so với gốc (C3 Tier 2: ×1.9)</div><ul><li>C1 Tier 1 ngang nhau; C1 Tier 2 nhánh gốc tốt hơn (108‰ so với 30‰).</li><li>Nhánh thử chi 5.01M₫ (49% chi Search), 17 Sign Up. Team chốt 02/12.</li></ul></div>
+      </div></div>
+      <div class="tabp" data-group="ins" data-tab="yt" data-label="YouTube Ads" hidden><div class="cards ins">
+        <div class="card"><h4>Chi giảm 39%, 0 Sign Up</h4><div class="big">0</div><div class="lbl">Sign Up YouTube (tuần trước 2) · chi 1.23M₫ (2.03M₫)</div><ul><li>Click 47 → 24, CTR 0.7% → 0.6%. Hook 47.2% và view rate 12.3% giữ như tuần trước.</li><li>Team ghi vai trò tuần này là nhắc user cũ quay lại.</li></ul></div>
+        <div class="card"><h4>Video ngắn, vào thẳng kết quả giữ người xem tốt hơn bản 60s</h4><div class="big">57%</div><div class="lbl">hook (xem 25%) Ad01 "Chặn cây thông", 13/24 click</div><ul><li>Bản remake 60s mới: hook 21.9%, 1 click. Nữ 22% chi nhưng 54% click (CTR 1.4% so với 0.3%).</li></ul></div>
+      </div></div>
+      <div class="tabp" data-group="ins" data-tab="meta" data-label="Meta Ads" hidden><div class="cards ins">
+        <div class="card"><h4>Chi phí mỗi đăng ký tăng 45% vì 44% chi tiêu vào 4 video test</h4><div class="big">$20.86</div><div class="lbl">mỗi đăng ký ad set ADV-LAL (tuần trước $14.37), 19 đăng ký</div><ul><li>CPM $39.40 → $55.54, CTR link 1.65% → 1.22%; sau click tốt hơn: đăng ký ÷ LPV 23% → 31%.</li><li>Bỏ 4 video test: các ad còn lại $13.08 mỗi đăng ký (ước tính của Vy).</li></ul></div>
+        <div class="card"><h4>Clone_Ad02 giữ hiệu quả, nhưng gần như hết tiền cuối tuần</h4><div class="big">$12.25</div><div class="lbl">mỗi đăng ký Clone_Ad02 (tuần trước $13.91), 14/19 đăng ký</div><ul><li>Ngân sách ad set $70 → $30 (26/11) trong khi creative test giữ $28/ngày: 4 video chiếm 70–73% chi ngày 27–28/11, Clone_Ad02 còn $0.73–6.32/ngày.</li></ul></div>
+        <div class="card"><h4>Sau đăng ký chưa đo được</h4><div class="big">0</div><div class="lbl">generate cả tuần (tuần trước 10), 0 Subscribe</div><ul><li>Trùng với thay đổi 20/11 "Credit free user về 0". Upload ÷ đăng ký 50% → 32%; Clone_Ad02 48% → 14% (p ≈ 0.03), chưa tách được nguyên nhân.</li></ul></div>
+      </div></div>
+      <div class="tabp" data-group="ins" data-tab="social" data-label="Meta Social" hidden><div class="cards ins">
+        <div class="card"><h4>Series cổ tích là format Facebook phản hồi tốt nhất</h4><div class="big">1,279</div><div class="lbl">view Facebook Aladdin 2 (Cinderella 2: 1,085)</div><ul><li>3 reel cổ tích liên tiếp vượt 1,000 view Facebook (tính cả Cinderella 1 tuần trước: 1,008). Reel khác trong tuần dưới 420.</li></ul></div>
+        <div class="card"><h4>Kể chuyện 50s giữ người xem lâu gấp đôi</h4><div class="big">19.4s</div><div class="lbl">thời gian xem TB Aladdin 2 (video 50s), cao nhất tuần</div><ul><li>Aladdin 1 16.2s; "I'm a cat" 13.2s (video 43s); reel nói thẳng về sản phẩm 5–10s.</li></ul></div>
+        <div class="card"><h4>Ít session từ social hơn, nhưng tỷ lệ sign-up gấp đôi</h4><div class="big">9.4%</div><div class="lbl">sign-up / session từ Facebook + Instagram organic (tuần trước 4.5%)</div><ul><li>53 session (177), 5 sign-up (8). Sign-up đến qua link Facebook chưa gắn UTM nên chưa biết reel nào mang về.</li></ul></div>
+      </div></div>
+      <div class="tabp" data-group="ins" data-tab="shop" data-label="Shopify App" hidden><div class="cards ins">
+        <div class="card"><h4>Visit giảm nhưng không mất install</h4><div class="big">29.8%</div><div class="lbl">install / visit (tuần trước 21.0%, TB 24.9%) · 102 installs</div><ul><li>93/105 visit mất đến từ 3 nhóm: Direct không bao giờ bấm Install (−54), Category Ads (−22, dừng 27/11), roposo (−17).</li><li>Shopify admin search tăng 39 → 48 visit.</li></ul></div>
+        <div class="card"><h4>Shopify Ads rẻ hơn mỗi install nhờ "ads" và "dropshipping"</h4><div class="big">$13.2</div><div class="lbl">mỗi install từ Shopify Ads 22–26/11 (tuần trước $16.9)</div><ul><li>"ads" exact $48 → 6 installs, "dropshipping" broad $60 → 9; "roposo clout" $66 → 1.</li></ul></div>
+        <div class="card"><h4>Shop mới gần như không nâng cấp trong 3 ngày lễ; mức nâng cấp đã thấp từ 8/11</h4><div class="big">1/36</div><div class="lbl">shop cài 26–28/11 bấm nâng cấp, 0 paid (cohort 22–25/11: 10.9%)</div><ul><li>Xem bảng giá → bấm nâng cấp ở shop mới 41% (cài trước 8/11) → 21% (8–21/11) → 15% (22–28/11); shop cũ không giảm.</li><li>Popup BFCM chỉ hiện với 2/36 shop cài 26–28/11 (13/55 ở 22–25/11). Chưa rõ nguyên nhân, cần Product xác nhận.</li></ul></div>
+      </div></div>
     </section>
   </div>
 
@@ -387,7 +377,7 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
   <div class="block" id="tasks">
     <section data-sid="tasks-done">
       <h2>Task đã làm → chỉ số sau đó</h2>
-      <div class="chan-owner">Task lấy từ bảng "Thử nghiệm tuần 22–28/11" ở báo cáo tuần 15–21/11, cột "Week: 23/11 - 29/11" của <b>Promer GTM 2026</b> và <b>[Promer] Product x Growth Changelog</b>, đọc ngày 27/11. Kết quả điền khi có report từng kênh; số tạm tính ghi rõ kỳ và nguồn.</div>
+      <div class="chan-owner">Task lấy từ bảng "Thử nghiệm tuần 22–28/11" ở báo cáo tuần 15–21/11, cột "Week: 23/11 - 29/11" của <b>Promer GTM 2026</b> và <b>[Promer] Product x Growth Changelog</b>, đối chiếu report từng kênh tuần 22–28/11.</div>
       <div class="tk-legend"><span class="chip ok">có tín hiệu tốt</span><span class="chip bad">chưa đạt</span><span class="chip warn">chưa đủ ngày</span><span class="chip gray">chưa đo được</span></div>
 
       <div class="tabs" role="tablist" data-group="tk"><button data-tab="seo" aria-selected="true">SEO (4)</button><button data-tab="gads" aria-selected="false">Google Ads (4)</button><button data-tab="meta" aria-selected="false">Meta Ads (4)</button><button data-tab="shop" aria-selected="false">Shopify App (4)</button><button data-tab="social" aria-selected="false">Meta Social (4)</button><button data-tab="other" aria-selected="false">Email · Partnership · Insight (4)</button></div>
@@ -403,89 +393,109 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
         <div class="card"><h4>Trang creative WAL: sửa sitemap (dev), thêm chữ "ad" vào title/meta cho 1 batch nhỏ, internal link về trang niche / product type</h4><div class="big">–</div><div class="lbl">mốc: 12,971 / 23,043 trang trong sitemap; 36% impressions có ad/ads; 162 session AI/tuần · <span class="chip warn">chưa đủ ngày</span></div>
           <ul><li><b>Vì sao:</b> session AI vào trang creative giảm từ đỉnh 264 (18–24/10) còn 162; 1 file sitemap trả về 404 (SEO-1123-01).</li><li><b>Đo bằng:</b> số trang creative trong sitemap, impressions có query ad/ads, session AI; đo lại 07/12 và 21/12.</li></ul></div>
       </div>
-      <div class="note">Cả site 22–26/11 (Daily Control): 701 click GSC, cùng kỳ 742. Số theo trang chờ deck SEO.</div>
+      <div class="note">Cả site 22–28/11 (Daily Control): 994 click GSC (992), sign-up Organic + AI 66 (42). Số theo trang chờ deck SEO.</div>
       </div>
       <div class="tabp" data-group="tk" data-tab="gads" data-label="Google Ads" hidden>
       <h3 class="tk-ch">Google Ads <span class="chip">Hằng</span></h3>
       <div class="cards ins tk">
-        <div class="card"><h4>Search: ngân sách 1.5M₫/ngày, dồn cho nhóm AI Ad (C1); hạ bid hoặc chuyển exact cho "ai ad generator"</h4><div class="big">28</div><div class="lbl">Signup Search tạm tính 23–27/11 (18–22/11: 87) · <span class="chip warn">chưa đủ ngày</span></div>
-          <ul><li><b>Mốc 15–21/11:</b> 135 Sign Up, 81K₫ mỗi Sign Up; C1 50 Sign Up, 111K₫; "ai ad generator" 311K₫ mỗi Sign Up.</li><li><b>Tạm tính 23–27/11</b> (dashboard của Hằng): chi 6.91M₫ (8.75M₫), CPC 77,595₫ (50,890₫), 246,640₫ mỗi Signup (100,611₫). 4 campaign C1 nhận 61% chi Search, ra 9 Signup. GA4 Paid Search 22–26/11: 22 sign-up (cùng kỳ 96).</li></ul></div>
-        <div class="card"><h4>Search: test value-based bidding trên 4 campaign (C1, C2, C3 Tier 2 từ 18/11; C1 Tier 1 từ 19/11), chấm 02/12</h4><div class="big">50%</div><div class="lbl">chi Search vào 4 nhánh thử, 23–27/11 (3.46M₫), ra 6 trên 28 Signup · <span class="chip warn">chưa đủ ngày</span></div>
-          <ul><li><b>Mốc 15–21/11:</b> nhánh thử chi 826K₫ (7.5% chi Search), 12 Sign Up, 0 generate.</li><li><b>Tạm tính 23–27/11:</b> nhánh thử 576K₫ mỗi Signup, campaign gốc 157K₫. Nhánh thử C1 Tier 2 chi 1.40M₫, 6 click, 0 Signup.</li><li><b>Team ghi (GTM 23–29/11):</b> 1 camp UGC có value cao hơn 216%, các camp còn lại giảm 50–75%; chờ đủ dữ liệu, chấm theo chi phí mỗi generate.</li></ul></div>
-        <div class="card"><h4>Thứ 4: test paywall</h4><div class="big">0</div><div class="lbl">purchase từ Search, tạm tính 23–27/11 (18–22/11: 1) · <span class="chip gray">chưa đo được</span></div>
-          <ul><li><b>Vì sao:</b> mong tỷ lệ sang paid cao hơn; mốc 15–21/11: 1 paid từ Search (Brand).</li><li>Changelog chưa có dòng test paywall trong tuần. Dòng gần nhất là 20/11: user free trên web về 0 credit, hiện paywall khi dùng tính năng.</li></ul></div>
-        <div class="card"><h4>YouTube: giữ retarget Engage 14 ngày và Sign-up 60 ngày, 150K₫/ngày, tần suất 5/tuần, mỗi tuần 2 creative mới làm lại từ Facebook</h4><div class="big">–</div><div class="lbl">Sign Up YouTube · mốc 15–21/11: 2 Sign Up, 1.01M₫ mỗi Sign Up; Ad06 380K₫ · <span class="chip warn">chưa đủ ngày</span></div>
-          <ul><li><b>Tạm tính 22–26/11</b> (Daily Control): chi YouTube / Demand Gen 34 USD (≈ 0.89M₫).</li><li>Báo cáo 15–21/11 ghi tệp Re-signup 30 ngày và 2 creative về Ad Concept; GTM tuần 23–29/11 ghi Sign-up 60 ngày và creative làm lại từ Facebook.</li></ul></div>
+        <div class="card"><h4>Search: ngân sách 1.5M₫/ngày, dồn cho nhóm AI Ad (C1); hạ bid hoặc chuyển exact cho "ai ad generator"</h4><div class="big">50</div><div class="lbl">Sign Up Search (tuần trước 135) · 203K₫ mỗi Sign Up (81K₫) · <span class="chip bad">chưa đạt</span></div>
+          <ul><li><b>Vì sao:</b> sign-up rẻ hơn, chi phí mỗi generate.</li><li><b>Sau đó:</b> ngân sách giảm dần từ 2.33M₫ (22/11) còn khoảng 0.85M₫/ngày cuối tuần. C1 nhận 62% chi (51%), 22 Sign Up, 285K₫ mỗi Sign Up (111K₫). CPC tăng 110%. Keyword "ai creative" chi 2.33M₫ (23% chi) ra 3 Sign Up; report W48 không nhắc "ai ad generator".</li></ul></div>
+        <div class="card"><h4>Search: test value-based bidding trên 4 campaign (C1, C2, C3 Tier 2; C1 Tier 1), chấm 02/12</h4><div class="big">2/4</div><div class="lbl">nhánh thử có value / chi phí gấp ~2 lần nhánh gốc (C2, C3 Tier 2) · <span class="chip warn">chưa đủ ngày</span></div>
+          <ul><li><b>Vì sao:</b> lấy đúng nhóm user đi tiếp từ sign-up → generate → paid.</li><li><b>Sau đó:</b> C2 Tier 2 thử 280‰ (gốc 143‰), C3 Tier 2 77‰ (41‰), C1 Tier 1 16‰ (15‰), C1 Tier 2 30‰ (gốc 108‰). Nhánh thử chi 5.01M₫, 17 Sign Up; nhánh gốc 2.99M₫, 19 Sign Up.</li></ul></div>
+        <div class="card"><h4>Test paywall (25/11)</h4><div class="big">0</div><div class="lbl">paid từ Search (tuần trước 1) · <span class="chip gray">chưa đo được</span></div>
+          <ul><li><b>Vì sao:</b> mong tỷ lệ sang paid cao hơn.</li><li><b>Sau đó:</b> team ghi user thoát khi paywall xuất hiện, chưa có tín hiệu rõ; cần thêm data hoặc chỉnh thời điểm hiển thị.</li></ul></div>
+        <div class="card"><h4>YouTube: giữ retarget Engage 14 ngày và Sign-up 60 ngày, 150K₫/ngày, 2 creative mới mỗi tuần</h4><div class="big">0</div><div class="lbl">Sign Up YouTube (tuần trước 2), chi 1.23M₫ (2.03M₫) · <span class="chip bad">chưa đạt</span></div>
+          <ul><li><b>Vì sao:</b> sign-up từ retarget.</li><li><b>Sau đó:</b> chi khoảng 176K₫/ngày. Engage 14 ngày có 17/24 click; tệp Shopify merchant tắt đầu tuần (101K₫, 0 click). Thêm 1 creative mới (remake 60s), hook 21.9%.</li></ul></div>
       </div>
       </div>
       <div class="tabp" data-group="tk" data-tab="meta" data-label="Meta Ads" hidden>
       <h3 class="tk-ch">Meta Ads <span class="chip">Vy</span></h3>
       <div class="cards ins tk">
-        <div class="card"><h4>Đợt 3: giữ ADV-LAL và Clone_Ad02, tăng 20% ngân sách nếu ≤ $56 mỗi generate; thêm 20% cho Black Friday → Cyber Monday</h4><div class="big">$20.22</div><div class="lbl">mỗi đăng ký theo pixel, tạm tính 22–26/11 (cùng kỳ 15–19/11: $15.32) · <span class="chip warn">chưa đủ ngày</span></div>
-          <ul><li><b>Mốc đợt 2 (14–21/11):</b> $15.77 mỗi đăng ký, $53.60 mỗi generate, 29% đăng ký đi tới generate.</li><li><b>Tạm tính 22–26/11</b> (Daily Control, cả tài khoản): chi $343.79 ($383.02), khoảng $69/ngày; 81 click link (161); 17 đăng ký pixel (25); GA4 Paid Social 11 sign-up (18).</li><li><b>Đo bằng:</b> $ mỗi generate, generate / đăng ký ≥ 50%.</li></ul></div>
-        <div class="card"><h4>Test trang đích Clone_Ad02: homepage so với /tools/ai-ugc-video-generator, $30/ngày, 21–27/11</h4><div class="big">–</div><div class="lbl">generate / đăng ký, LPV → sign-up · mốc: homepage 17% bấm CTA (30/180), /tools/ 19% (4/21) · <span class="chip warn">chưa đủ ngày</span></div>
-          <ul><li><b>Vì sao:</b> đợt 2 đăng ký gần gấp 3 nhưng generate chỉ 9 → 10.</li><li><b>Đo bằng:</b> chấm định hướng 28/11, quyết định 5/12.</li></ul></div>
-        <div class="card"><h4>Creative testing ~$20/ngày, 7 ngày, từ 21/11</h4><div class="big">–</div><div class="lbl">CTR ≥ 1.2%, $ mỗi generate ≤ $56 · mốc: 3 ad dưới $10 chưa chấm · <span class="chip warn">chưa đủ ngày</span></div>
-          <ul><li><b>Plan đợt 3:</b> Pillar4, Pillar5 (Black Friday, tới 30/11), Pillar3 cắt 15–20s, 2 concept mới cho chủ shop 25–44.</li><li><b>Changelog 21/11:</b> 4 creative mới để tối ưu lower funnel sau signup: Drama ads, Sitcom ad, Podcast ad, Remake best practice ad.</li><li><b>Đo bằng:</b> rule creative test, chấm 28/11.</li></ul></div>
-        <div class="card"><h4>Retarget offer BFCM → /pricing, $5/ngày; đo cohort trả phí</h4><div class="big">–</div><div class="lbl">người xem bảng giá, nâng gói · mốc đợt 2: 8 người xem bảng giá, 0 nâng gói, 0 Subscribe · <span class="chip warn">chưa đủ ngày</span></div>
-          <ul><li>Cohort trả phí 14 và 30 ngày của đợt 2, lần đầu đọc 5/12; so người trả phí từ Meta với Google Ads (test D).</li></ul></div>
+        <div class="card"><h4>Đợt 3: giữ ADV-LAL và Clone_Ad02, tăng 20% ngân sách nếu ≤ $56 mỗi generate; thêm 20% cho Black Friday → Cyber Monday</h4><div class="big">$20.86</div><div class="lbl">mỗi đăng ký ad set ADV-LAL (tuần trước $14.37) · <span class="chip bad">chưa đạt</span></div>
+          <ul><li><b>Vì sao:</b> giữ cấu hình đợt 2 đã đạt mốc chi phí.</li><li><b>Sau đó:</b> ngân sách không tăng mà giảm $70 → $30/ngày từ 26/11 11:17 (changelog 27/11: "Giảm budget 57%", chuẩn bị cho product v2). Clone_Ad02 vẫn $12.25 mỗi đăng ký. Generate 0 (10), nên mốc ≤ $56 mỗi generate không đo được.</li></ul></div>
+        <div class="card"><h4>Test trang đích Clone_Ad02: homepage so với /tools/ai-ugc-video-generator, $30/ngày, 21–27/11</h4><div class="big">–</div><div class="lbl">generate / đăng ký, LPV → sign-up · <span class="chip gray">chưa đo được</span></div>
+          <ul><li>Report tuần của Vy không có test này; activity log trong report chỉ ghi creative test, chiến dịch STATIC B4 và đổi ngân sách. Chưa rõ test có chạy không.</li></ul></div>
+        <div class="card"><h4>Creative testing ~$20/ngày, 7 ngày, từ 21/11</h4><div class="big">$87.03</div><div class="lbl">mỗi đăng ký của 4 video test (Clone_Ad02 $12.25) · <span class="chip bad">chưa đạt</span></div>
+          <ul><li><b>Vì sao:</b> changelog 21/11: tối ưu lower funnel sau signup.</li><li><b>Sau đó:</b> chạy qua Creative test của Meta với 4 video (Remake, Sitcom, Drama, Interview), $28/ngày cố định, 22–29/11. $174.07 → 10 click link, 2 đăng ký, 1 upload, 0 generate; Meta kết luận chưa có ad thắng. Drama giữ 15s 37% (Clone_Ad02 35%), là tín hiệu duy nhất.</li></ul></div>
+        <div class="card"><h4>Retarget offer BFCM → /pricing, $5/ngày; đo cohort trả phí</h4><div class="big">$0</div><div class="lbl">chi cho retarget và chiến dịch STATIC B4 · <span class="chip gray">chưa đo được</span></div>
+          <ul><li>Chiến dịch RTG không phân phối từ đầu (tệp quá nhỏ), tắt 24/11. STATIC B4 (5 ảnh, $70/ngày) tạo 24/11, không chi, tắt 28/11.</li><li>GA4 người dùng từ ad Meta: 4 xem bảng giá (9), 1 vào trang thanh toán (0), 0 Subscribe. Cohort 14 ngày đọc 5/12.</li></ul></div>
       </div>
       </div>
       <div class="tabp" data-group="tk" data-tab="shop" data-label="Shopify App" hidden>
       <h3 class="tk-ch">Shopify App <span class="chip">Vy</span><span class="chip">NaNa</span></h3>
       <div class="cards ins tk">
-        <div class="card"><h4>Shopify Ads: nâng bid "ads" exact lên $7–8, giữ "dropshipping" broad và roposo, dừng "media"</h4><div class="big">25</div><div class="lbl">install từ App Store Ads, tạm tính 22–26/11 (cùng kỳ 23) · <span class="chip warn">chưa đủ ngày</span></div>
-          <ul><li><b>Mốc 15–21/11:</b> Shopify Ads 157 click, 32 installs, chi $541; "ads" exact 4 click.</li><li><b>Tạm tính 22–26/11</b> (Daily Control): chi $344.12 ($391.60), CPI $13.71 ($17.03).</li><li><b>Đo bằng:</b> visit listing và installs từ Search Ads; theo dõi CTR và lượt hiển thị Category tuần Black Friday.</li></ul></div>
-        <div class="card"><h4>Giữ banner listing (16/11) tới 6/12; idea banner tiếp theo chuẩn bị sẵn</h4><div class="big">–</div><div class="lbl">install rate · mốc: install/visit 21.0%; bấm Install desktop 17.4%, mobile 30.6% · <span class="chip warn">chưa đủ ngày</span></div>
-          <ul><li><b>Tạm tính 22–26/11</b> (Daily Control, cách đếm khác Vy): listing sessions 280 (cùng kỳ 392), install Partner 79 (85), bấm Add App / listing session 26.1% (24.7%).</li><li><b>Đo bằng:</b> cần 3–4 tuần; đọc riêng desktop, mobile và nhóm từ khóa "ads".</li></ul></div>
-        <div class="card"><h4>Theo dõi ticket featured app (gửi 18/11)</h4><div class="big">0</div><div class="lbl">session từ hạng mục featured, mốc 15–21/11 · <span class="chip gray">chưa đo được</span></div>
-          <ul><li>Khi được duyệt: ghi ngày vào changelog, đo visit, install, install → paid theo hạng mục.</li></ul></div>
-        <div class="card"><h4>Extension chuyển traffic sang test 5 static ads (24/11)</h4><div class="big">–</div><div class="lbl">traffic Shopify app, nguồn trên GA4 · <span class="chip warn">chưa đủ ngày</span></div>
-          <ul><li><b>Vì sao (changelog, NaNa):</b> test 5 static ads; team dự kiến traffic Shopify app giảm, theo dõi GA4 có ghi sai vào nguồn khác không.</li><li>Daily Control đã loại nguồn gắn mã extension khỏi listing sessions (280, cùng kỳ 392), nên chưa đo được phần traffic extension bị chuyển đi.</li></ul></div>
+        <div class="card"><h4>Shopify Ads: nâng bid "ads" exact lên $7–8, giữ "dropshipping" broad và roposo, dừng "media"</h4><div class="big">$13.2</div><div class="lbl">mỗi install từ Shopify Ads 22–26/11 (tuần trước $16.9) · <span class="chip ok">có tín hiệu tốt</span></div>
+          <ul><li><b>Vì sao:</b> tăng visit listing.</li><li><b>Sau đó:</b> $357.6 → 27 installs (dữ liệu tới 26/11). "ads" exact $48 → 6 installs, "dropshipping" broad $60 → 9, "roposo clout" $66 → 1. Bid "ads" exact đổi $5 → $6 (18–23/11), chưa có trong changelog. Category Ads dừng 27/11 (changelog).</li></ul></div>
+        <div class="card"><h4>T15 · Giữ banner listing (16/11) để đo đủ mẫu</h4><div class="big">24.7%</div><div class="lbl">install / visit 16–28/11 (9–15/11: 22.6%) · <span class="chip gray">trung tính, đã chốt</span></div>
+          <ul><li><b>Vì sao:</b> tăng tỷ lệ visitor cài app.</li><li><b>Sau đó:</b> chênh +2.2 ± 4.9 điểm, chưa đủ chắc; bấm Install 24.0% so với 24.3%. Install/visit tuần 22–28/11 cao (29.8%) chủ yếu vì bớt người xem không cài. Vy chốt banner trung tính, thay banner Christmas từ 1/12.</li></ul></div>
+        <div class="card"><h4>Theo dõi ticket featured app (gửi 18/11)</h4><div class="big">0</div><div class="lbl">session từ hạng mục featured · <span class="chip gray">chưa đo được</span></div>
+          <ul><li>Chưa có phản hồi. Category organic 16 → 9 visit.</li></ul></div>
+        <div class="card"><h4>T18 · Extension đẩy traffic sang test static ads (24–27/11), bật lại về listing 27/11</h4><div class="big">2</div><div class="lbl">static chọn để test trên Meta Ads: V4 week6, V3 they trust · <span class="chip ok">có tín hiệu tốt</span></div>
+          <ul><li><b>Vì sao (changelog, NaNa):</b> test 5 static ads; theo dõi GA4 có ghi sai nguồn không.</li><li><b>Sau đó:</b> 2 vòng chia ngẫu nhiên, 470–565 người xem mỗi bản. V4 week6 có 26.1% ở lại trên 10 giây (+4.4 ± 4.3 điểm so với 4 bản còn lại) và 9 lượt bấm CTA hoặc đăng nhập; V3 they trust có 3 đăng ký. Traffic extension gần như không đăng ký (khoảng 0.1%). Listing: expu 4 installs (7), không lệch sang nguồn khác.</li></ul></div>
       </div>
       </div>
       <div class="tabp" data-group="tk" data-tab="social" data-label="Meta Social" hidden>
       <h3 class="tk-ch">Meta Social <span class="chip">Long</span></h3>
       <div class="cards ins tk">
-        <div class="card"><h4>Series kể chuyện 30–45s (Cinderella phần 3 / cổ tích mới), Promer vào sau giây 5, ưu tiên Facebook</h4><div class="big">–</div><div class="lbl">người xem, follow · mốc 16–22/11: Bond 546, Cinderella 1,236 người xem Instagram; 2 follow từ reel · <span class="chip warn">chưa đủ ngày</span></div>
-          <ul><li><b>Vì sao:</b> reel kể chuyện có Promer làm nhân vật dẫn đầu tuần 16–22/11.</li><li>Báo cáo 15–21/11 ghi bản dài 45–60s; phần Next trong GTM (cập nhật sau) ghi 30–45s.</li></ul></div>
-        <div class="card"><h4>Black Friday lồng vào series: 1 reel 27/11, 1 reel Cyber Monday 30/11, ưu đãi chỉ ở CTA</h4><div class="big">–</div><div class="lbl">người xem, share + save · mốc: reel mùa lễ Christmas 277 người xem · <span class="chip warn">chưa đủ ngày</span></div>
-          <ul><li><b>Vì sao:</b> tuần cao điểm mua sắm của merchant; tuần trước reel trend mùa đi kém reel kể chuyện.</li></ul></div>
-        <div class="card"><h4>2 reel nỗi đau merchant ưu tiên Facebook, caption gắn UTM để đo sign-up theo reel</h4><div class="big">–</div><div class="lbl">view Facebook, session và sign-up theo UTM · mốc: view Facebook 76–418 mỗi reel; 1 sign-up từ link UTM · <span class="chip warn">chưa đủ ngày</span></div>
-          <ul><li><b>Vì sao:</b> team ghi Facebook phản hồi tốt hơn Instagram với nhóm reel này.</li></ul></div>
-        <div class="card"><h4>3 video cho team Ads từ Cinderella 2 và "How many products", bản 15–30s, hook → proof chặt</h4><div class="big">–</div><div class="lbl">hook rate, CTR, chi phí mỗi sign-up (team Ads đọc) · <span class="chip gray">chưa đo được</span></div>
-          <ul><li><b>Vì sao:</b> dùng format đã có tín hiệu thật trên page cho quảng cáo.</li></ul></div>
+        <div class="card"><h4>Series kể chuyện (Cinderella phần mới / cổ tích mới), Promer vào sau giây 5, ưu tiên Facebook</h4><div class="big">1,279</div><div class="lbl">view Facebook Aladdin 2, cao nhất tuần (Cinderella 2: 1,085) · <span class="chip ok">có tín hiệu tốt</span></div>
+          <ul><li><b>Vì sao:</b> reel kể chuyện có Promer làm nhân vật dẫn đầu tuần 16–22/11.</li><li><b>Sau đó:</b> 3 reel cổ tích (Cinderella 2, Aladdin 1, Aladdin 2). Mỗi bản Aladdin tiếp cận hơn 1,150 tài khoản Instagram; Aladdin giữ người xem 16–19s. Team chọn cổ tích làm series chính, 2 reel/tuần.</li></ul></div>
+        <div class="card"><h4>Black Friday lồng vào series: 1 reel 27/11, 1 reel Cyber Monday 30/11</h4><div class="big">–</div><div class="lbl">người xem, share + save · <span class="chip gray">chưa đo được</span></div>
+          <ul><li>Report 23–29/11 không nhắc reel Black Friday. Reel Cyber Monday nằm trong kế hoạch tuần 30/11–6/12.</li></ul></div>
+        <div class="card"><h4>2 reel nỗi đau merchant ưu tiên Facebook, caption gắn UTM</h4><div class="big">2</div><div class="lbl">reel nói ngược: "DO NOT try Promer", "I need to warn you" · <span class="chip warn">chưa đủ ngày</span></div>
+          <ul><li><b>Sau đó:</b> reel mới nhất đăng tối 29/11, chưa đủ 72 giờ; đọc lại thứ 4 2/12. Sign-up từ social tuần này đến qua link Facebook chưa gắn UTM, nên chưa biết reel nào mang về.</li></ul></div>
+        <div class="card"><h4>3 video cho team Ads từ Cinderella 2 và "How many products", bản 15–30s</h4><div class="big">4</div><div class="lbl">video làm theo order team Ads (Drama, Sitcom, Interview, Remake) · <span class="chip gray">dời sang tuần sau</span></div>
+          <ul><li>3 video dự kiến chưa có trong report; tuần 30/11–6/12 làm từ Aladdin 2 + Cinderella 2.</li><li>Theo team Social: Drama có hook 31% và giữ người xem 43% (Clone_Ad02 28%, 35%), 1 sign-up và 1 upload.</li></ul></div>
       </div>
-      <div class="note">Cả trang 22–26/11 (Daily Control, Graph API): view Facebook 7,774 (cùng kỳ 11,795), view Instagram 2,530 (2,739). Số cấp trang tính mọi bài đăng, khác cách đếm theo reel trong report của team.</div>
       </div>
       <div class="tabp" data-group="tk" data-tab="other" data-label="Email · Partnership · Insight" hidden>
       <h3 class="tk-ch">Email, Partnership, Insight user <span class="chip">Hằng</span></h3>
       <div class="cards ins tk">
-        <div class="card"><h4>Email: dev chốt event, đẩy data 30 ngày (nhóm sign-up) và 3 tháng (nhóm paid), rồi chạy luồng</h4><div class="big">0</div><div class="lbl">email đã gửi (mốc 15–21/11: chưa gửi) · <span class="chip gray">chưa đo được</span></div>
-          <ul><li><b>GTM 23–29/11:</b> đã verify domain, dựng mẫu email, đã mua tài khoản Customer.io, chia vai trò từng loại email (email giao dịch gửi từ hệ thống). Còn thiếu event, dev cần đẩy thêm và lookback data.</li></ul></div>
-        <div class="card"><h4>Thu feedback của user về tính năng: đã set-up 25/11</h4><div class="big">–</div><div class="lbl">số feedback thu được · mốc: chưa có kênh thu feedback · <span class="chip warn">chưa đủ ngày</span></div>
-          <ul><li>GTM 23–29/11: set-up ngày 25/11, chờ data đổ về. Báo cáo 15–21/11 đề xuất pop-up 👍/👎 kèm ô feedback khi user thoát màn hình generate.</li></ul></div>
-        <div class="card"><h4>Xác định lại ICP, churn và retention của nhóm trả phí</h4><div class="big">65%</div><div class="lbl">shop mua gói là shop nhỏ (team ghi trong GTM) · <span class="chip gray">chưa đo được</span></div>
-          <ul><li>Hai câu hỏi: làm sao để shop trả tiền, và trả tiếp qua các tháng. Team ghi shop nhỏ churn cao vì không trụ được trên Shopify.</li><li>Đang kiểm tra: store lâu năm dùng tính năng gì chính, vì sao ít chạy Meta Ads; giả thuyết ICP là shop mới có doanh thu, đang bắt đầu chạy ads.</li></ul></div>
-        <div class="card"><h4>Partnership: theo dõi partner (Shoplazza); Affiliate tạm dừng</h4><div class="big">–</div><div class="lbl">chốt hợp tác · <span class="chip gray">chưa đo được</span></div>
-          <ul><li>GTM 23–29/11: Partnership "Follow partner", Affiliate "Pending". Báo cáo 15–21/11: Shoplazza hẹn phản hồi sau họp nội bộ, trao đổi qua Slack.</li></ul></div>
+        <div class="card"><h4>Email: dev chốt event, đẩy data nhóm sign-up và nhóm paid, rồi chạy luồng</h4><div class="big">0</div><div class="lbl">email đã gửi · <span class="chip gray">chưa đo được</span></div>
+          <ul><li>Report W48: đang chờ product đẩy đủ thuộc tính user và event để set luồng, dự kiến 02/12.</li></ul></div>
+        <div class="card"><h4>Thu feedback của user về tính năng (form, set-up 25/11)</h4><div class="big">2/18</div><div class="lbl">user trả lời form · <span class="chip bad">chưa đạt</span></div>
+          <ul><li>2 user trả lời "Yes: I am just trying it out for the first time", còn lại bỏ qua. Team kết luận đa số user đang dùng thử; cần đổi câu hỏi và thời điểm hỏi.</li></ul></div>
+        <div class="card"><h4>Partnership Shoplazza: chốt offer và tiêu chí listing</h4><div class="big">90%</div><div class="lbl">giảm tháng đầu gói Plus cho merchant Shoplazza · <span class="chip ok">có tín hiệu tốt</span></div>
+          <ul><li>Đã chốt: commission 20% cho Shoplazza; tiêu chí App Store listing Repeat Paid Users ≥ 25, First-time Paid Users ≥ 60. Dự kiến gửi luồng cho partner 15/12.</li></ul></div>
+        <div class="card"><h4>Xác định lại ICP, churn và retention của nhóm trả phí</h4><div class="big">–</div><div class="lbl">· <span class="chip gray">chưa đo được</span></div>
+          <ul><li>Report W48 chưa có phần ICP. Mốc từ GTM tuần 23–29/11: team ghi 65% shop mua gói là shop nhỏ.</li></ul></div>
       </div>
       </div>
-      <div class="note">Cách đọc: số trong ngoặc ở phần tạm tính là cùng kỳ tuần trước. Phần "Vì sao" lấy nguyên ý từ báo cáo tuần 15–21/11, GTM và changelog. Bấm tab để xem từng kênh; số trong ngoặc ở tên tab là số task.</div>
+      <div class="note">Cách đọc: số trong ngoặc là tuần 15–21/11. Phần "Vì sao" lấy nguyên ý từ báo cáo tuần trước, GTM và changelog; phần "Sau đó" lấy từ report từng kênh tuần 22–28/11. Bấm tab để xem từng kênh; số trong ngoặc ở tên tab là số task.</div>
     </section>
 
     <section data-sid="tasks-next">
-      <h2>Mốc đã hẹn và thử nghiệm tuần 29/11–5/12</h2>
-      <div class="chan-owner">Các ngày chấm đã ghi trong report từng kênh tuần 15–21/11. Bảng thử nghiệm tuần 29/11–5/12 điền từ phần next step của report tuần 22–28/11.</div>
+      <h2>Thử nghiệm tuần 29/11–5/12 và chỉ số sẽ đo</h2>
+      <div class="chan-owner">Từ phần next step trong report từng kênh tuần 22–28/11 (report W48 Google Ads, report Meta Ads tuần, tóm tắt Shopify App, report Meta Social 23–29/11). Mỗi thử nghiệm có một mốc từ tuần này để báo cáo tuần sau so lại.</div>
+      <div class="tbl-wrap"><table class="tk-next">
+        <thead><tr><th>Kênh · PIC</th><th>Thử nghiệm</th><th>Mục tiêu</th><th>Mốc tuần 22–28/11</th></tr></thead>
+        <tbody>
+          <tr><td>SEO · Hiền</td><td>Chờ deck SEO tuần 22–28/11</td><td>–</td><td class="n">994 click GSC; 66 sign-up Organic + AI</td></tr>
+          <tr><td>Google Ads · Hằng</td><td>Search 700K₫/ngày, dồn cho AI Ad; chỉ chạy US, UK, FR, CA, DE, NL, AU; giữ nhóm keyword, ưu tiên exact; "ai creative" chuyển exact / hạ bid; gỡ promotion BFCM (hết hạn 30/11)</td><td>chi phí mỗi Sign Up, Sign Up Tier 1</td><td class="n">50 Sign Up, 203K₫; Tier 1 19 Sign Up, 283K₫; UK 175K₫; "ai creative" 2.33M₫ / 3 Sign Up</td></tr>
+          <tr><td>Google Ads · Hằng</td><td>Kết thúc test value-based bidding 02/12, quyết định apply</td><td>value / chi phí</td><td class="n">C2 T2 thử 280‰ (gốc 143‰); C3 T2 77‰ (41‰); C1 T1 16‰ (15‰); C1 T2 30‰ (108‰)</td></tr>
+          <tr><td>Google Ads · Hằng</td><td>Test paywall (25/11): thêm data, chỉnh thời điểm hiển thị</td><td>tỷ lệ sang paid</td><td class="n">0 paid từ Search</td></tr>
+          <tr><td>YouTube Ads · Hằng</td><td>130K₫/ngày; chỉ 2 tệp Re-signup 30 ngày và Re-engagement 14 ngày, chỉ Tier 1; 2 creative mới về Ad Concept, 25–35s, vào thẳng kết quả trong 3s đầu</td><td>click, Sign Up</td><td class="n">0 Sign Up, 24 click; Ad01 hook 57%; remake 60s hook 22%</td></tr>
+          <tr><td>Meta Ads · Vy</td><td>30/11–1/12: tắt Sitcom, Interview, Remake và Pillar3/4, giữ Drama</td><td>Clone_Ad02 ≥ $20/ngày, ≤ $15 mỗi đăng ký</td><td class="n">Clone_Ad02 $12.25; $0.73–6.32/ngày 27–28/11</td></tr>
+          <tr><td>Meta Ads · Vy</td><td>1/12: đổi headline Clone_Ad02 sau BFCM; creative test mới 2 ad (Drama ≤ 20s, 1 biến thể Clone_Ad02), ~$12–14/ngày, đọc sau ~10–12 ngày</td><td>CTR ≥ 1%; chi phí mỗi đăng ký có ý định (dán link hoặc upload)</td><td class="n">Clone_Ad02 ≈ $42.87 mỗi đăng ký có ý định</td></tr>
+          <tr><td>Meta Ads · Vy</td><td>Trước 2/12: chốt chiến dịch STATIC B4 ($30/ngày, tổng Meta ~$60/ngày cần duyệt); test V4 week6 và V3 they trust (static từ test extension); kiểm tra luồng user 0 credit trước upload; gửi Subscribe qua CAPI</td><td>đăng ký có ý định, xem bảng giá, upload ÷ đăng ký</td><td class="n">GA4: 14 đăng ký → 5 dán link, 5 upload, 4 xem bảng giá; upload ÷ đăng ký 32%</td></tr>
+          <tr><td>Shopify ASO · Chị Na, Vy</td><td>Banner đợt 2 theme Christmas (6 banner) 1/12–20/12, đọc giữa kỳ 7/12; so với banner đợt 1, bỏ nhóm người xem không bao giờ cài</td><td>install / visit</td><td class="n">16–28/11: 24.7%; bấm Install đã loại nhóm không bấm 34%</td></tr>
+          <tr><td>Shopify App · Vy, Product, CS</td><td>Tối ưu paid: CS lọc hội thoại Crisp từ 8/11 (download, free, giá) để kiểm tra H1; Product gửi danh sách deploy 5–9/11 (H2) và lịch popup BFCM (H3)</td><td>bấm nâng cấp, paid shop mới</td><td class="n">Download → nâng cấp 26% (trước 8/11: 53%); xem bảng giá → nâng cấp 21%; paid shop mới 6.7%</td></tr>
+          <tr><td>Shopify Ads · Vy</td><td>Tăng tiền "ads" (bid $8–10) và "dropshipping"; giữ roposo cho thứ hạng organic, theo dõi CPI; ghi thay đổi Shopify Ads vào changelog</td><td>installs Search, CPI</td><td class="n">22 installs Search / 5 ngày, CPI $11.6; "roposo clout" $66 / 1 install</td></tr>
+          <tr><td>Meta Social · Long</td><td>6–8 reel: 2 reel cổ tích mới 40–50s, 1 reel Cyber Monday, 2 reel nỗi đau merchant ưu tiên Facebook kèm link UTM ở comment admin từng reel, đố vui "Which one is the real creator?" (30/11)</td><td>view Facebook, thời gian xem, sign-up theo UTM</td><td class="n">Aladdin 2 1,279 view FB, 19.4s; 5 sign-up từ FB + IG</td></tr>
+          <tr><td>Meta Social · Long</td><td>3 video cho team Ads từ Aladdin 2 + Cinderella 2 (15–30s); nghiên cứu công thức winning ad; 2/12 đọc lại 2 reel nỗi đau merchant, thời gian xem TB và skip rate</td><td>hook rate, CTR, chi phí mỗi sign-up</td><td class="n">Drama: hook 31%, giữ 43% (Clone_Ad02 28%, 35%)</td></tr>
+          <tr><td>Email · Hằng</td><td>Chờ product đẩy thuộc tính user và event để set luồng (dự kiến 02/12)</td><td>–</td><td class="n">chưa gửi email</td></tr>
+          <tr><td>Partnership · Hằng</td><td>Shoplazza: luồng merchant (Product xong 14/12, gửi partner 15/12), banner (Marketing), cách ghi nhận revenue</td><td>chốt luồng</td><td class="n">offer 90% tháng đầu gói Plus, commission 20%</td></tr>
+          <tr><td>Insight user · Hằng</td><td>Đổi câu hỏi và thời điểm hỏi của form feedback</td><td>tỷ lệ trả lời</td><td class="n">2/18 user trả lời</td></tr>
+        </tbody>
+      </table></div>
+      <h3>Mốc đã hẹn</h3>
       <ul class="tl">
-        <li><b>T7 28/11</b>Hết tuần báo cáo. Meta Ads chấm test trang đích Clone_Ad02 (định hướng) và creative test 7 ngày.</li>
-        <li><b>T2 30/11</b>Cyber Monday: Meta Social đăng 1 reel; Meta Ads tắt Pillar5 sau ngày này.</li>
-        <li><b>T3 1/12</b>Hết đợt 3 Meta Ads (từ 21/11).</li>
-        <li><b>T4 2/12</b>Google Ads chấm test value-based bidding sau 2 tuần, theo chi phí mỗi generate.</li>
-        <li><b>T5 3/12</b>SEO đọc số người bấm CTA đầu bài (shoe, beauty brands, fashion).</li>
-        <li><b>T7 5/12</b>Meta Ads quyết định test trang đích; đọc cohort trả phí 14 ngày của đợt 2.</li>
-        <li><b>CN 6/12</b>Shopify App hết thời gian giữ banner listing (từ 16/11), đọc install rate.</li>
-        <li><b>T2 7/12</b>SEO đo lại session AI vào trang creative WAL (lần sau: 21/12).</li>
+        <li><b>T2 30/11</b>Cyber Monday; hết ưu đãi BFCM: Google Ads gỡ promotion, Meta Ads tắt Sitcom, Interview, Remake.</li>
+        <li><b>T3 1/12</b>Shopify thay banner Christmas; Meta Ads đổi headline Clone_Ad02 và mở creative test mới; hết đợt 3 Meta Ads.</li>
+        <li><b>T4 2/12</b>Google Ads chốt test value-based bidding; Email dự kiến set luồng; Meta Social đọc lại 2 reel nỗi đau merchant; Meta Ads chốt STATIC B4.</li>
+        <li><b>T5 3/12</b>SEO đọc số người bấm CTA đầu bài.</li>
+        <li><b>T7 5/12</b>Meta Ads đọc cohort trả phí 14 ngày của đợt 2.</li>
+        <li><b>T2 7/12</b>Shopify đọc giữa kỳ banner Christmas; SEO đo lại session AI vào trang creative WAL.</li>
+        <li><b>14–15/12</b>Shoplazza: Product xong luồng merchant (14/12), gửi partner (15/12).</li>
       </ul>
     </section>
   </div>
@@ -494,20 +504,20 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
   <div class="block" id="seo">
     <section data-sid="seo-deck">
       <h2>SEO &amp; AI Search</h2>
-      <div class="chan-owner"><span class="chip">Hiền</span> Deck SEO tuần 22–28/11 chưa làm: cần GSC đủ số tới 28/11 (GSC trễ 2–3 ngày). Bảng dưới là số tạm tính 22–26/11 từ Promer Daily Control (GSC <span class="mono">sc-domain:promer.ai</span> và GA4), so với cùng kỳ 15–19/11.</div>
+      <div class="chan-owner"><span class="chip">Hiền</span> Deck SEO tuần 22–28/11 chưa làm. Bảng dưới là số cả tuần từ Promer Daily Control (GSC <span class="mono">sc-domain:promer.ai</span> và GA4), so với tuần 15–21/11.</div>
       <div class="tbl-wrap"><table>
-        <thead><tr><th>Chỉ số</th><th class="n">22–26/11</th></tr></thead>
+        <thead><tr><th>Chỉ số</th><th class="n">22–28/11</th></tr></thead>
         <tbody>
-          <tr><td>Click GSC</td><td class="n">701 <span class="prev">(742)</span></td></tr>
-          <tr><td>· Non-brand</td><td class="n">677 <span class="prev">(710)</span></td></tr>
-          <tr><td>· Brand (promer, alihunter)</td><td class="n">24 <span class="prev">(32)</span></td></tr>
-          <tr><td>Impressions GSC</td><td class="n">34,340 <span class="prev">(34,731)</span></td></tr>
-          <tr><td>CTR GSC</td><td class="n">2.0% <span class="prev">(2.1%)</span></td></tr>
-          <tr><td>Vị trí TB (thấp là tốt)</td><td class="n inv">7.7 <span class="prev">(7.4)</span></td></tr>
-          <tr><td>Sign-up Organic Search + AI Assistant (GA4)</td><td class="n">31 <span class="prev">(35)</span></td></tr>
+          <tr><td>Click GSC</td><td class="n">994 <span class="prev">(992)</span></td></tr>
+          <tr><td>· Non-brand</td><td class="n">959 <span class="prev">(954)</span></td></tr>
+          <tr><td>· Brand (promer, alihunter)</td><td class="n">35 <span class="prev">(38)</span></td></tr>
+          <tr><td>Impressions GSC</td><td class="n">51,936 <span class="prev">(46,266)</span></td></tr>
+          <tr><td>CTR GSC</td><td class="n">1.9% <span class="prev">(2.1%)</span></td></tr>
+          <tr><td>Vị trí TB (thấp là tốt)</td><td class="n inv">8.2 <span class="prev">(7.4)</span></td></tr>
+          <tr><td>Sign-up Organic Search + AI Assistant (GA4)</td><td class="n">66 <span class="prev">(42)</span></td></tr>
         </tbody>
       </table></div>
-      <div class="note">Cách đọc: cả tuần 15–21/11 có 992 click và 46,266 impressions. Bản này không so session Organic và AI vì từ 23/11 GA4 đổi cách tính session. Số theo trang (bài đã tối ưu, /tools/, trang creative WAL) chờ deck SEO.</div>
+      <div class="note">Cách đọc: GSC ngày cuối có thể còn tăng nhẹ. Không so session Organic và AI vì từ 23/11 GA4 đổi cách tính session. Số theo trang (bài đã tối ưu, /tools/, trang creative WAL) chờ deck SEO.</div>
     </section>
   </div>
 
@@ -515,43 +525,140 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
   <div class="block" id="gads">
     <section data-sid="gads-kpi">
       <h2>Google Ads</h2>
-      <div class="chan-owner"><span class="chip">Hằng</span> Chờ report W48 (22–28/11) của Hằng. Số tạm tính dưới đây lấy từ dashboard Google Ads của Hằng (sheet Promer - Google ads, tab Dashboard, đọc 27/11): kỳ <b>23–27/11</b> so với 18–22/11, chỉ Search, đơn vị VND. Kỳ này lệch 1 ngày so với tuần báo cáo, và 27/11 chưa hết ngày.</div>
+      <div class="chan-owner"><span class="chip">Hằng</span> Nguồn: report W48 (22–28/11) của Hằng, so với 15–21/11. Đơn vị VND. Sign Up theo Google Ads. Report chia Search (SEM) và YouTube / Demand Gen.</div>
       <div class="tbl-wrap"><table>
-        <thead><tr><th>Chỉ số</th><th class="n">Search 23–27/11</th></tr></thead>
+        <thead><tr><th>Chỉ số</th><th class="n">Search</th><th class="n">YouTube / Demand Gen</th></tr></thead>
         <tbody>
-          <tr><td>Chi phí</td><td class="n inv">6.91M₫ <span class="prev">(8.75M₫)</span></td></tr>
-          <tr><td>Click</td><td class="n">89 <span class="prev">(172)</span></td></tr>
-          <tr><td>CTR</td><td class="n">15.45% <span class="prev">(15.10%)</span></td></tr>
-          <tr><td>CPC</td><td class="n inv">77,595₫ <span class="prev">(50,890₫)</span></td></tr>
-          <tr><td>Signup</td><td class="n">28 <span class="prev">(87)</span></td></tr>
-          <tr><td>Chi phí mỗi Signup</td><td class="n inv">246,640₫ <span class="prev">(100,611₫)</span></td></tr>
-          <tr><td>Purchase</td><td class="n">0 <span class="prev">(1)</span></td></tr>
+          <tr><td>Chi phí</td><td class="n inv">10.17M₫ <span class="prev">(10.98M₫)</span></td><td class="n inv">1.23M₫ <span class="prev">(2.03M₫)</span></td></tr>
+          <tr><td>Click</td><td class="n">138 <span class="prev">(313)</span></td><td class="n">24 <span class="prev">(47)</span></td></tr>
+          <tr><td>CTR</td><td class="n">15.5% <span class="prev">(17.3%)</span></td><td class="n">0.6% <span class="prev">(0.7%)</span></td></tr>
+          <tr><td>CPC</td><td class="n inv">73,678₫ <span class="prev">(35,065₫)</span></td><td class="n">–</td></tr>
+          <tr><td>Tỷ lệ click → Sign Up</td><td class="n">36.2% <span class="prev">(43.1%)</span></td><td class="n">–</td></tr>
+          <tr><td>Sign Up</td><td class="n">50 <span class="prev">(135)</span></td><td class="n">0 <span class="prev">(2)</span></td></tr>
+          <tr><td>Chi phí mỗi Sign Up</td><td class="n inv">203K₫ <span class="prev">(81K₫)</span></td><td class="n">– <span class="prev">(1,014K₫)</span></td></tr>
+          <tr><td>Paid</td><td class="n">0 <span class="prev">(1)</span></td><td class="n">0 <span class="prev">(0)</span></td></tr>
         </tbody>
       </table></div>
-      <div class="note">Cách đọc: Signup trên dashboard = <span class="mono">Signup_success_email</span> + <span class="mono">Signup_success_google</span>. Mốc tuần 15–21/11 theo report W47: Search 10.98M₫, 313 click, 135 Sign Up, 81K₫ mỗi Sign Up, 1 paid.<br>
-      Promer Daily Control 22–26/11 (cùng kỳ 15–19/11): GA4 Paid Search 22 sign-up (96); chi Google Ads 355 USD (365 USD), trong đó YouTube / Demand Gen 34 USD (≈ 0.89M₫).</div>
+      <div class="chart viz" data-chart="gadsDaily"></div>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Ngày (Search)</th><th class="n">Chi phí</th><th class="n">Click</th><th class="n">Sign Up</th><th class="n">Mỗi Sign Up</th></tr></thead>
+        <tbody>
+          <tr><td>CN 22/11</td><td class="n">2.33M₫</td><td class="n">31</td><td class="n">13</td><td class="n">179K₫</td></tr>
+          <tr><td>T2 23/11</td><td class="n">1.99M₫</td><td class="n">15</td><td class="n">5</td><td class="n">399K₫</td></tr>
+          <tr><td>T3 24/11</td><td class="n">1.70M₫</td><td class="n">18</td><td class="n">6</td><td class="n">284K₫</td></tr>
+          <tr><td>T4 25/11</td><td class="n">1.31M₫</td><td class="n">23</td><td class="n">10</td><td class="n">131K₫</td></tr>
+          <tr><td>T5 26/11</td><td class="n">1.12M₫</td><td class="n">17</td><td class="n">5</td><td class="n">225K₫</td></tr>
+          <tr><td>T6 27/11</td><td class="n">830K₫</td><td class="n">17</td><td class="n">2</td><td class="n">415K₫</td></tr>
+          <tr><td>T7 28/11</td><td class="n">886K₫</td><td class="n">17</td><td class="n">9</td><td class="n">98K₫</td></tr>
+        </tbody>
+      </table></div>
+      <div class="note">Cách đọc: số trong ngoặc là tuần 15–21/11 theo report W47. Các dòng chi phí, CPC, chi phí mỗi Sign Up tô ngược màu: tăng là đỏ. Team ghi ngân sách giảm dần trong tuần và dồn vào C1 (CPC cao hơn), nên Sign Up giảm và chi phí mỗi Sign Up tăng; tỷ lệ click → Sign Up giữ 36% nhờ trang đích sign-up.<br>
+      Promer Daily Control 22–28/11: GA4 Paid Search 36 sign-up (126), 0 user trả phí đến lần đầu từ Paid Search/Social.</div>
+    </section>
+    <section data-sid="gads-findings">
+      <h3>Điểm chính Google Ads</h3>
+      <div class="cards ins">
+        <div class="card"><h4>Search: chi gần như giữ nhưng click giảm 56%, vì CPC tăng gấp đôi</h4><div class="big">73,678₫</div><div class="lbl">CPC Search (tuần trước 35,065₫)</div>
+          <ul><li>Ngân sách giảm dần từ 2.33M₫ (22/11) còn 0.83–0.89M₫ (27–28/11), dồn vào C1 AI Ad: C1 nhận 62% chi (51%).</li><li>Sign Up 135 → 50, chi phí mỗi Sign Up 81K₫ → 203K₫ (+150%), 0 paid (1).</li></ul></div>
+        <div class="card"><h4>Search: C3 và C2 vẫn ra Sign Up rẻ nhất, C1 đắt gấp 2.6 lần tuần trước</h4><div class="big">102K₫</div><div class="lbl">mỗi Sign Up C3 AI Video Generator (tuần trước 41K₫)</div>
+          <ul><li>C2 AI Video UGC 163K₫ (95K₫); C1 AI Ad 285K₫ (111K₫), 22 Sign Up; Brand 553K₫, 1 Sign Up.</li><li>Keyword "ai creative" chi 2.33M₫ (23% chi Search) ra 3 Sign Up (776K₫ mỗi Sign Up).</li></ul></div>
+        <div class="card"><h4>Search: Tier 2 giảm mạnh nhất, UK dẫn đầu Tier 1</h4><div class="big">31</div><div class="lbl">Sign Up Tier 2 (tuần trước 111), 154K₫ mỗi Sign Up</div>
+          <ul><li>Tier 1: 19 Sign Up (24), 283K₫. UK 10 Sign Up (175K₫), US 3 (493K₫), Canada 4 (307K₫).</li><li>Uganda 474K₫ cho 1 click, 0 Sign Up. Team thu hẹp location còn 7 nước từ tuần sau.</li></ul></div>
+        <div class="card"><h4>YouTube: chi giảm 39%, 0 Sign Up, creative giữ người xem như tuần trước</h4><div class="big">47.2%</div><div class="lbl">hook (xem 25%) YouTube (tuần trước 46.8%)</div>
+          <ul><li>Chi 1.23M₫ (2.03M₫), click 24 (47), view rate 12.3% (12.5%).</li><li>Engage 14 ngày có 17/24 click; nhóm 25–34 tuổi có 20/24 click, 3 tuần liên tiếp dẫn đầu.</li></ul></div>
+      </div>
     </section>
     <section data-sid="gads-campaigns">
-      <h3>Search theo campaign, 23–27/11: 4 nhánh test value-based nhận 50% chi phí</h3>
+      <h3>Search theo nhóm campaign, keyword, nước</h3>
       <div class="tbl-wrap"><table>
-        <thead><tr><th>Campaign</th><th>Nhánh</th><th class="n">Chi phí</th><th class="n">% chi</th><th class="n">Click</th><th class="n">Signup</th></tr></thead>
+        <thead><tr><th>Nhóm campaign</th><th class="n">Chi phí</th><th class="n">% chi</th><th class="n">Click</th><th class="n">CTR</th><th class="n">Sign Up</th><th class="n">Mỗi Sign Up</th></tr></thead>
         <tbody>
-          <tr><td>C1 AI Ad · Tier 2</td><td>thử (value)</td><td class="n">1.40M₫</td><td class="n">20%</td><td class="n">6</td><td class="n">0</td></tr>
-          <tr><td>C1 AI Ad · Tier 1</td><td>thử (value)</td><td class="n">1.23M₫</td><td class="n">18%</td><td class="n">7</td><td class="n">1</td></tr>
-          <tr><td>C1 AI Ad · Tier 1</td><td>gốc</td><td class="n">964K₫</td><td class="n">14%</td><td class="n">6</td><td class="n">2</td></tr>
-          <tr><td>C1 AI Ad · Tier 2</td><td>gốc</td><td class="n">595K₫</td><td class="n">9%</td><td class="n">12</td><td class="n">6</td></tr>
-          <tr><td>C3 AI Video Generator · Tier 2</td><td>thử (value)</td><td class="n">505K₫</td><td class="n">7%</td><td class="n">9</td><td class="n">3</td></tr>
-          <tr><td>C3 AI Video Generator · Tier 1</td><td>gốc</td><td class="n">491K₫</td><td class="n">7%</td><td class="n">11</td><td class="n">7</td></tr>
-          <tr><td>C2 AI Video UGC · Tier 1</td><td>gốc</td><td class="n">490K₫</td><td class="n">7%</td><td class="n">4</td><td class="n">1</td></tr>
-          <tr><td>Brand · Promer</td><td>gốc</td><td class="n">480K₫</td><td class="n">7%</td><td class="n">15</td><td class="n">1</td></tr>
-          <tr><td>C2 AI Video UGC · Tier 2</td><td>thử (value)</td><td class="n">324K₫</td><td class="n">5%</td><td class="n">7</td><td class="n">2</td></tr>
-          <tr><td>C2 AI Video UGC · Tier 2</td><td>gốc</td><td class="n">262K₫</td><td class="n">4%</td><td class="n">8</td><td class="n">4</td></tr>
-          <tr><td>C3 AI Video Generator · Tier 2</td><td>gốc</td><td class="n">166K₫</td><td class="n">2%</td><td class="n">4</td><td class="n">1</td></tr>
-          <tr><td><b>4 nhánh thử</b></td><td></td><td class="n"><b>3.46M₫</b></td><td class="n"><b>50%</b></td><td class="n"><b>29</b></td><td class="n"><b>6</b></td></tr>
-          <tr><td><b>7 campaign gốc</b></td><td></td><td class="n"><b>3.45M₫</b></td><td class="n"><b>50%</b></td><td class="n"><b>60</b></td><td class="n"><b>22</b></td></tr>
+          <tr><td>C1 · AI Ad (core)</td><td class="n">6.26M₫</td><td class="n">62%</td><td class="n">55</td><td class="n">18.0%</td><td class="n">22</td><td class="n inv">285K₫ <span class="prev">(111K₫)</span></td></tr>
+          <tr><td>C2 · AI Video UGC</td><td class="n">1.63M₫</td><td class="n">16%</td><td class="n">28</td><td class="n">12.2%</td><td class="n">10</td><td class="n inv">163K₫ <span class="prev">(95K₫)</span></td></tr>
+          <tr><td>C3 · AI Video Generator</td><td class="n">1.73M₫</td><td class="n">17%</td><td class="n">38</td><td class="n">16.2%</td><td class="n">17</td><td class="n inv">102K₫ <span class="prev">(41K₫)</span></td></tr>
+          <tr><td>Brand · Promer</td><td class="n">553K₫</td><td class="n">5%</td><td class="n">17</td><td class="n">13.8%</td><td class="n">1</td><td class="n inv">553K₫ <span class="prev">(70K₫)</span></td></tr>
         </tbody>
       </table></div>
-      <div class="note">Cách đọc: tên campaign rút gọn từ tên trên Google Ads. "thử (value)" là nhánh test value-based bidding (C1, C2, C3 Tier 2 từ 18/11; C1 Tier 1 từ 19/11), "gốc" là campaign chạy từ trước. Mỗi Signup: nhánh thử 576K₫, campaign gốc 157K₫. Nhóm C1 nhận 61% chi Search (tuần 15–21/11: 51%). Dashboard chưa có generate, nên chưa chấm được theo chi phí mỗi generate như team định ngày 02/12.</div>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Keyword (top theo Sign Up)</th><th class="n">Chi phí</th><th class="n">Click</th><th class="n">Sign Up</th><th class="n">Mỗi Sign Up</th></tr></thead>
+        <tbody>
+          <tr><td>ai ads</td><td class="n">666K₫</td><td class="n">10</td><td class="n">5</td><td class="n">133K₫</td></tr>
+          <tr><td>ai generator video</td><td class="n">532K₫</td><td class="n">14</td><td class="n">5</td><td class="n">106K₫</td></tr>
+          <tr><td>ai ads generator</td><td class="n">303K₫</td><td class="n">5</td><td class="n">4</td><td class="n">76K₫</td></tr>
+          <tr><td>ai ad creative generator</td><td class="n">248K₫</td><td class="n">5</td><td class="n">3</td><td class="n">83K₫</td></tr>
+          <tr><td>ai video ad generator</td><td class="n">582K₫</td><td class="n">7</td><td class="n">3</td><td class="n">194K₫</td></tr>
+          <tr><td>ai creative</td><td class="n">2.33M₫</td><td class="n">13</td><td class="n">3</td><td class="n">776K₫</td></tr>
+        </tbody>
+      </table></div>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Nhóm nước</th><th class="n">Chi phí</th><th class="n">% chi</th><th class="n">Click</th><th class="n">CTR</th><th class="n">Sign Up</th><th class="n">Mỗi Sign Up</th></tr></thead>
+        <tbody>
+          <tr><td>Tier 1</td><td class="n">5.38M₫</td><td class="n">53%</td><td class="n">62</td><td class="n">12.9%</td><td class="n">19 <span class="prev">(24)</span></td><td class="n">283K₫</td></tr>
+          <tr><td>Tier 2</td><td class="n">4.79M₫</td><td class="n">47%</td><td class="n">76</td><td class="n">18.5%</td><td class="n">31 <span class="prev">(111)</span></td><td class="n">154K₫</td></tr>
+        </tbody>
+      </table></div>
+      <ul class="plain">
+        <li>Theo nước: UK 1.75M₫, 10 Sign Up (175K₫); US 1.48M₫, 3 (493K₫); Canada 1.23M₫, 4 (307K₫); Indonesia 860K₫, 2 (430K₫); Uganda 474K₫, 1 click, 0; Australia 373K₫, 1; Philippines 365K₫, 6 (61K₫); Egypt 296K₫, 3 (99K₫).</li>
+        <li>Search term là tên tool AI khác: 3.5% chi phí search term (tuần trước 3.0%).</li>
+      </ul>
+    </section>
+    <section data-sid="gads-tests">
+      <h3>Test value-based bidding và paywall</h3>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Campaign</th><th>Nhánh</th><th class="n">Chi phí</th><th class="n">Click</th><th class="n">Sign Up</th><th class="n">Conv. value</th><th class="n">Value / chi phí</th><th>Kết luận sơ bộ của team</th></tr></thead>
+        <tbody>
+          <tr><td>C2 Tier 2</td><td>gốc</td><td class="n">350K₫</td><td class="n">11</td><td class="n">5</td><td class="n">50,000</td><td class="n">143‰</td><td></td></tr>
+          <tr><td>C2 Tier 2</td><td>thử (value)</td><td class="n">499K₫</td><td class="n">10</td><td class="n">3</td><td class="n">140,000</td><td class="n">280‰</td><td><span class="chip ok">thử tốt hơn (×2.0)</span></td></tr>
+          <tr><td>C3 Tier 2</td><td>gốc</td><td class="n">246K₫</td><td class="n">8</td><td class="n">1</td><td class="n">10,000</td><td class="n">41‰</td><td></td></tr>
+          <tr><td>C3 Tier 2</td><td>thử (value)</td><td class="n">645K₫</td><td class="n">12</td><td class="n">5</td><td class="n">50,000</td><td class="n">77‰</td><td><span class="chip ok">thử tốt hơn (×1.9)</span></td></tr>
+          <tr><td>C1 Tier 1</td><td>gốc</td><td class="n">1.38M₫</td><td class="n">9</td><td class="n">2</td><td class="n">20,000</td><td class="n">15‰</td><td></td></tr>
+          <tr><td>C1 Tier 1</td><td>thử (value)</td><td class="n">1.84M₫</td><td class="n">11</td><td class="n">3</td><td class="n">30,000</td><td class="n">16‰</td><td><span class="chip warn">ngang nhau</span></td></tr>
+          <tr><td>C1 Tier 2</td><td>gốc</td><td class="n">1.01M₫</td><td class="n">20</td><td class="n">11</td><td class="n">110,000</td><td class="n">108‰</td><td></td></tr>
+          <tr><td>C1 Tier 2</td><td>thử (value)</td><td class="n">2.03M₫</td><td class="n">15</td><td class="n">6</td><td class="n">60,000</td><td class="n">30‰</td><td><span class="chip warn">gốc đang tốt hơn</span></td></tr>
+        </tbody>
+      </table></div>
+      <div class="note">Cách đọc: value / chi phí = conv. value ÷ chi phí, tính theo phần nghìn. Nhánh thử chi 5.01M₫ (49% chi Search), 17 Sign Up; nhánh gốc của 4 campaign này chi 2.99M₫, 19 Sign Up. Team theo dõi tới 02/12 (hết test) rồi quyết định apply. Plan test ở tab "Plan testing" trong sheet Promer - Google ads.<br>
+      <b>Paywall test (25/11):</b> team ghi user thoát khi paywall xuất hiện, chưa có tín hiệu rõ; cần thêm data hoặc chỉnh thời điểm hiển thị.</div>
+    </section>
+    <section data-sid="gads-youtube">
+      <h3>YouTube / Demand Gen: tệp, creative, quốc gia (campaign Conversion)</h3>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Tệp</th><th class="n">Chi phí</th><th class="n">% chi</th><th class="n">Click</th><th class="n">CTR</th><th class="n">View rate</th><th>Team đánh giá</th></tr></thead>
+        <tbody>
+          <tr><td>Retarget · Engage 14 ngày webapp</td><td class="n">301K₫</td><td class="n">25%</td><td class="n">17</td><td class="n">1.0%</td><td class="n">13.6%</td><td>71% click, CTR cao nhất</td></tr>
+          <tr><td>Retarget · Sign-up webapp 60 ngày</td><td class="n">830K₫</td><td class="n">67%</td><td class="n">7</td><td class="n">0.3%</td><td class="n">10.6%</td><td>chi nhiều, CTR thấp</td></tr>
+          <tr><td>Retarget · Shopify merchant</td><td class="n">101K₫</td><td class="n">8%</td><td class="n">0</td><td class="n">0.0%</td><td class="n">24.6%</td><td>xem tốt, chưa click; tắt đầu tuần</td></tr>
+        </tbody>
+      </table></div>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Video</th><th class="n">Chi phí</th><th class="n">% chi</th><th class="n">CTR</th><th class="n">Xem 25%</th><th class="n">Xem 100%</th><th class="n">Click</th><th>Team đánh giá</th></tr></thead>
+        <tbody>
+          <tr><td>Ad01 · Chặn cây thông</td><td class="n">441K₫</td><td class="n">36%</td><td class="n">0.9%</td><td class="n">57.0%</td><td class="n">22.4%</td><td class="n">13</td><td>hook và CTR tốt nhất</td></tr>
+          <tr><td>Ad02 · Santa tissue</td><td class="n">369K₫</td><td class="n">30%</td><td class="n">0.3%</td><td class="n">50.5%</td><td class="n">21.4%</td><td class="n">4</td><td>hook tốt, CTR thấp</td></tr>
+          <tr><td>Ad06 · Just a link</td><td class="n">330K₫</td><td class="n">27%</td><td class="n">0.6%</td><td class="n">41.5%</td><td class="n">18.6%</td><td class="n">6</td><td>giữ</td></tr>
+          <tr><td>Remake Meta 16:9 (mới, 60s)</td><td class="n">93K₫</td><td class="n">8%</td><td class="n">0.2%</td><td class="n">21.9%</td><td class="n">8.3%</td><td class="n">1</td><td>hook yếu, video quá dài</td></tr>
+        </tbody>
+      </table></div>
+      <ul class="plain">
+        <li>Theo quốc gia: US 232K₫ (19% chi), 1 click; Morocco 164K₫, 0; Pakistan 132K₫, 6 click; UK 69K₫, 0; Algeria 52K₫, 2; Canada 48K₫, 0; Egypt 43K₫, 8 click (CTR 3.9%); Australia 42K₫, 1.</li>
+        <li>Theo tuổi: 25–34 chiếm 41% chi và 20/24 click; nhóm từ 45 tuổi 26% chi, 0 click. Theo giới: nữ 22% chi nhưng 13/24 click (CTR 1.4%), nam 75% chi, CTR 0.3%.</li>
+        <li>Impressions 4,204 (6,391), view rate 12.3% (12.5%), hook 47.2% (46.8%).</li>
+      </ul>
+    </section>
+    <section data-sid="gads-next">
+      <h3>Việc tiếp theo (team Google Ads đề xuất)</h3>
+      <div class="tbl-wrap"><table class="tk-next">
+        <thead><tr><th>Phần</th><th>Việc</th></tr></thead>
+        <tbody>
+          <tr><td>Search</td><td>Ngân sách 700K₫/ngày, focus nhóm AI Ad</td></tr>
+          <tr><td>Search</td><td>Test value-based bidding tới 02/12 thì có kết quả, quyết định apply</td></tr>
+          <tr><td>Search</td><td>Chỉ chạy United States, United Kingdom, France, Canada, Germany, Netherlands, Australia</td></tr>
+          <tr><td>Search</td><td>Không đổi nhóm keyword, ưu tiên exact, theo dõi thêm hành vi; "ai creative" chuyển exact / hạ bid</td></tr>
+          <tr><td>Search</td><td>Gỡ promotion BFCM (hết hạn 30/11)</td></tr>
+          <tr><td>YouTube</td><td>Giảm còn 130K₫/ngày, chỉ chạy 2 tệp Re-signup 30 ngày và Re-engagement 14 ngày, chỉ retarget Tier 1</td></tr>
+          <tr><td>YouTube</td><td>Làm thêm 2 creative giới thiệu Ad Concept, giữ 25–35s, mở bằng kết quả ngay 3 giây đầu</td></tr>
+        </tbody>
+      </table></div>
     </section>
   </div>
 
@@ -559,28 +666,126 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
   <div class="block" id="meta-ads">
     <section data-sid="meta-ads-kpi">
       <h2>Meta Ads</h2>
-      <div class="chan-owner"><span class="chip">Vy</span> Chờ report đợt 3 của Vy (21/11 → 1/12, qua Black Friday và Cyber Monday). Số tạm tính 22–26/11 lấy từ Promer Daily Control (Graph API, cả tài khoản act 8478843415526188, giờ VN), so với cùng kỳ 15–19/11 của đợt 2.</div>
+      <div class="chan-owner"><span class="chip">Vy</span> Nguồn: report Meta Ads tuần 22–28/11 của Vy (Meta Ads API act 8478843415526188 và GA4, kéo 30/11). Từ tuần này report tính theo tuần lịch 22–28/11 (giờ VN), so với 15–21/11; chỉ ad set ADV-LAL có chi tiêu. Chuyển đổi theo Meta (7 ngày click + 1 ngày xem).</div>
       <div class="kpis5">
-        <div><b>$344</b><span>chi 22–26/11 · cùng kỳ $383 · khoảng $69/ngày</span></div>
-        <div><b>81</b><span>click link · cùng kỳ 161 <span class="down">▼ 50%</span></span></div>
-        <div><b>17</b><span>đăng ký theo pixel (7 ngày click + 1 ngày xem) · cùng kỳ 25 <span class="down">▼ 32%</span></span></div>
-        <div><b>$20.22</b><span>mỗi đăng ký theo pixel · cùng kỳ $15.32 <span class="down">▲ 32%</span></span></div>
-        <div><b>11</b><span>sign-up GA4 Paid Social · cùng kỳ 18 <span class="down">▼ 39%</span></span></div>
+        <div><b>$396.40</b><span>chi tiêu · tuần trước $488.42 <span class="up">▼ 19%</span></span></div>
+        <div><b>19</b><span>đăng ký theo Meta · tuần trước 34 <span class="down">▼ 44%</span> · GA4 14 người</span></div>
+        <div><b>$20.86</b><span>mỗi đăng ký · tuần trước $14.37 <span class="down">▲ 45%</span></span></div>
+        <div><b>6</b><span>upload sản phẩm · tuần trước 17 <span class="down">▼ 65%</span></span></div>
+        <div><b>0 · 0</b><span>generate · Subscribe · tuần trước 10 · 0</span></div>
       </div>
-      <h3>Kế hoạch đợt 3 trong tuần (từ report đợt 2 của Vy)</h3>
+      <h3>Phễu: phần trước click làm chi phí tăng, phần sau click tốt hơn</h3>
+      <div class="tbl-wrap"><table class="wrap">
+        <thead><tr><th>Bước</th><th class="n">22–28/11</th><th class="n">15–21/11</th><th class="n">GA4 tuần này</th><th class="n">GA4 tuần trước</th><th>Đánh giá của Vy</th></tr></thead>
+        <tbody>
+          <tr><td>Chi tiêu</td><td class="n">$396.40</td><td class="n">$488.42</td><td class="n">–</td><td class="n">–</td><td></td></tr>
+          <tr><td>Hiển thị</td><td class="n">7,137</td><td class="n">12,397</td><td class="n">–</td><td class="n">–</td><td></td></tr>
+          <tr><td>Người tiếp cận · tần suất</td><td class="n">4,515 · 1.58</td><td class="n">6,308 · 1.97</td><td class="n">–</td><td class="n">–</td><td></td></tr>
+          <tr><td>CPM</td><td class="n">$55.54</td><td class="n">$39.40</td><td class="n">–</td><td class="n">–</td><td><span class="chip bad">cần cải thiện</span></td></tr>
+          <tr><td>Click link · tỷ lệ</td><td class="n">87 · 1.22%</td><td class="n">205 · 1.65%</td><td class="n">–</td><td class="n">–</td><td><span class="chip bad">cần cải thiện</span></td></tr>
+          <tr><td>Landing page view</td><td class="n">61 · 70% click</td><td class="n">147 · 72% click</td><td class="n">71 user mới</td><td class="n">161</td><td></td></tr>
+          <tr><td>Đăng ký</td><td class="n">19 · $20.86</td><td class="n">34 · $14.37</td><td class="n">14</td><td class="n">25</td><td><span class="chip warn">theo dõi</span></td></tr>
+          <tr><td>Đăng ký ÷ LPV</td><td class="n">31%</td><td class="n">23%</td><td class="n">–</td><td class="n">–</td><td><span class="chip ok">tốt</span></td></tr>
+          <tr><td>Dán link sản phẩm</td><td class="n">–</td><td class="n">–</td><td class="n">5</td><td class="n">10</td><td></td></tr>
+          <tr><td>Upload sản phẩm</td><td class="n">6 · $66.07</td><td class="n">17 · $28.73</td><td class="n">5</td><td class="n">11</td><td><span class="chip bad">cần cải thiện</span></td></tr>
+          <tr><td>Generate</td><td class="n">0</td><td class="n">10 · $48.84</td><td class="n">0</td><td class="n">7</td><td><span class="chip gray">chưa đo được</span></td></tr>
+          <tr><td>Xem bảng giá</td><td class="n">–</td><td class="n">–</td><td class="n">4</td><td class="n">9</td><td></td></tr>
+          <tr><td>Vào trang thanh toán</td><td class="n">–</td><td class="n">–</td><td class="n">1</td><td class="n">0</td><td></td></tr>
+          <tr><td>Subscribe</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td><span class="chip gray">chưa đo được</span></td></tr>
+        </tbody>
+      </table></div>
+      <div class="note">Cách đọc: số Meta là sự kiện pixel; GA4 là số user có lượt truy cập đầu tiên từ các ad này, theo giờ Mỹ (PT), nên lệch Meta 1–5 đơn vị mỗi bước. Vy tách chi phí mỗi đăng ký ×1.45: CPM tăng làm chi phí ×1.41, tỷ lệ click giảm ×1.36, LPV ÷ click ×1.02, còn đăng ký ÷ LPV kéo xuống ×0.74.<br>
+      <b>Nếu bỏ 4 video test</b>, các ad còn lại (Clone_Ad02, Clone_Ad01, ad cũ) tiêu $222.33 cho 17 đăng ký = $13.08 mỗi đăng ký, CPM $43.46, CTR 1.51%, thấp hơn cả tuần trước (ước tính của Vy).<br>
+      <b>Sau đăng ký chưa đo được:</b> generate = 0 với mọi ad từ 21/11 (Meta và GA4), trùng với thay đổi 20/11 "Credit free user về 0". Upload ÷ đăng ký 32% (6/19) so với 50% (17/34). Với tỷ lệ trả tiền nền khoảng 1.3% số đăng ký web, 19 đăng ký chỉ kỳ vọng khoảng 0.25 Subscribe (ước tính của Vy).</div>
+    </section>
+
+    <section data-sid="meta-ads-creative">
+      <h3>Theo ad: Clone_Ad02 ra 14/19 đăng ký; 4 video test nhận 44% chi tiêu</h3>
+      <div class="chart viz" data-chart="metaSpend"></div>
+      <div class="tbl-wrap"><table class="wrap">
+        <thead><tr><th>Ad</th><th class="n">Chi tiêu</th><th class="n">CPM</th><th class="n">Xem 3s · giữ 15s</th><th class="n">Click link</th><th class="n">Đăng ký</th><th class="n">Upload</th><th class="n">GA4 ĐK · ý định · bảng giá</th><th>Vy đề xuất</th></tr></thead>
+        <tbody>
+          <tr><td>Clone_Ad02 · đối chứng</td><td class="n">$171.47 (43%)</td><td class="n">$40.24</td><td class="n">28% · 35%</td><td class="n">72 · 1.69%</td><td class="n">14 · $12.25</td><td class="n">2</td><td class="n">11 · 4 · 2</td><td><span class="chip ok">giữ</span></td></tr>
+          <tr><td>Clone_Ad01 · ad cũ</td><td class="n">$49.63 (13%)</td><td class="n">$60.08</td><td class="n">27% · 15%</td><td class="n">5 · 0.61%</td><td class="n">3 · $16.54</td><td class="n">3</td><td class="n">1 · 1 · 1</td><td><span class="chip warn">theo dõi</span></td></tr>
+          <tr><td>Drama_Ad01 · test C</td><td class="n">$41.88 (11%)</td><td class="n">$65.85</td><td class="n">30% · 37%</td><td class="n">2 · 0.31%</td><td class="n">1 · $41.88</td><td class="n">1</td><td class="n">1 · 1 · 1</td><td><span class="chip warn">cắt bản ngắn</span></td></tr>
+          <tr><td>Clone_Ad02_Remake · test A</td><td class="n">$46.33 (12%)</td><td class="n">$81.71</td><td class="n">25% · 27%</td><td class="n">5 · 0.88%</td><td class="n">0</td><td class="n">0</td><td class="n">0 · 0 · 0</td><td><span class="chip bad">tắt</span></td></tr>
+          <tr><td>Interview_Ad01 · test D</td><td class="n">$42.06 (11%)</td><td class="n">$98.27</td><td class="n">24% · 22%</td><td class="n">2 · 0.47%</td><td class="n">1 · $42.06</td><td class="n">0</td><td class="n">1 · 0 · 0</td><td><span class="chip bad">tắt</span></td></tr>
+          <tr><td>Sitcom_Ad01 · test B</td><td class="n">$43.80 (11%)</td><td class="n">$114.36</td><td class="n">22% · 24%</td><td class="n">1 · 0.26%</td><td class="n">0</td><td class="n">0</td><td class="n">0 · 0 · 0</td><td><span class="chip bad">tắt</span></td></tr>
+          <tr><td><b>4 video test</b></td><td class="n"><b>$174.07</b></td><td class="n">$86.43</td><td class="n"></td><td class="n">10 · 0.50%</td><td class="n">2 · $87.03</td><td class="n">1</td><td class="n"></td><td></td></tr>
+          <tr><td><b>Ad set ADV-LAL</b></td><td class="n"><b>$396.40</b></td><td class="n">$55.54</td><td class="n"></td><td class="n">87 · 1.22%</td><td class="n">19 · $20.86</td><td class="n">6</td><td class="n">14 · – · 4</td><td></td></tr>
+        </tbody>
+      </table></div>
+      <div class="note">Cách đọc: xem 3s = lượt xem 3 giây ÷ hiển thị; giữ 15s = ThruPlay ÷ lượt xem 3 giây. GA4 "ý định" = số user đã dán link hoặc upload sản phẩm (mức tối thiểu). Ad cũ Pillar3/Pillar4 tiêu $1.23, không đưa vào bảng.<br>
+      <b>Creative test 22–29/11:</b> 22/11 00:56 thêm 4 video vào ADV-LAL qua Creative test của Meta (A Remake, B Sitcom, C Drama, D Interview), ngân sách test cố định $28/ngày, so bằng chi phí mỗi đăng ký. Cả 4 dùng headline "Create Ads From $0.2 Each" và trang app.promer.ai/sign-up, khác Clone_Ad02 ("Up to 50% Off", trang chủ), nên chưa tách được phần nào do video. Meta kết luận chưa có ad thắng. CTR 0.50% so với 1.69% của Clone_Ad02 (p &lt; 0.0001, ước tính thống kê của Vy). Drama là tín hiệu duy nhất đáng theo dõi: giữ 15s 37% (Clone_Ad02 35%), user đăng ký đi tiếp tới bấm chọn gói (n = 1).</div>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Ngày</th><th class="n">Clone_Ad02</th><th class="n">4 video test</th><th class="n">Ad khác</th><th class="n">Cả ad set</th><th class="n">Đăng ký</th></tr></thead>
+        <tbody>
+          <tr><td>22/11</td><td class="n">$57.04</td><td class="n">$28.03</td><td class="n">$5.30</td><td class="n">$90.37</td><td class="n">3</td></tr>
+          <tr><td>23/11</td><td class="n">$21.72</td><td class="n">$22.12</td><td class="n">$5.37</td><td class="n">$49.21</td><td class="n">3</td></tr>
+          <tr><td>24/11</td><td class="n">$9.52</td><td class="n">$29.94</td><td class="n">$9.78</td><td class="n">$49.24</td><td class="n">1</td></tr>
+          <tr><td>25/11</td><td class="n">$39.60</td><td class="n">$29.08</td><td class="n">$12.36</td><td class="n">$81.04</td><td class="n">7</td></tr>
+          <tr><td>26/11</td><td class="n">$36.54</td><td class="n">$27.72</td><td class="n">$9.66</td><td class="n">$73.92</td><td class="n">3</td></tr>
+          <tr><td>27/11</td><td class="n">$6.32</td><td class="n">$27.27</td><td class="n">$5.48</td><td class="n">$39.07</td><td class="n">1</td></tr>
+          <tr><td>28/11</td><td class="n">$0.73</td><td class="n">$9.91</td><td class="n">$2.90</td><td class="n">$13.54</td><td class="n">1</td></tr>
+        </tbody>
+      </table></div>
+      <div class="note">13/19 đăng ký rơi vào 3 ngày Clone_Ad02 được chi nhiều (22, 25, 26/11). Ngân sách ad set $70 → $30 từ 26/11 11:17, nhưng creative test vẫn giữ $28/ngày, nên 4 video chiếm 70–73% chi ngày 27–28/11.</div>
+    </section>
+
+    <section data-sid="meta-ads-clone">
+      <h3>Clone_Ad02: trước đăng ký giữ nguyên, phần giảm nằm ở chi tiêu và sau đăng ký</h3>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Clone_Ad02</th><th class="n">15–21/11</th><th class="n">22–28/11</th></tr></thead>
+        <tbody>
+          <tr><td>Chi tiêu (tỷ trọng ad set)</td><td class="n">$431.19 (88%)</td><td class="n">$171.47 (43%)</td></tr>
+          <tr><td>CPM</td><td class="n">$38.62</td><td class="n">$40.24</td></tr>
+          <tr><td>Tỷ lệ click link</td><td class="n">1.72%</td><td class="n">1.69%</td></tr>
+          <tr><td>Đăng ký ÷ LPV</td><td class="n">23%</td><td class="n">27%</td></tr>
+          <tr><td>Đăng ký · chi phí</td><td class="n">31 · $13.91</td><td class="n">14 · $12.25</td></tr>
+          <tr><td>Upload ÷ đăng ký (Meta)</td><td class="n">15/31 · 48%</td><td class="n">2/14 · 14%</td></tr>
+          <tr><td>Generate (Meta)</td><td class="n">9</td><td class="n">0</td></tr>
+          <tr><td>GA4: đăng ký → dán link · upload · generate</td><td class="n">22 → 9 · 9 · 6</td><td class="n">11 → 4 · 3 · 0</td></tr>
+          <tr><td>GA4: xem bảng giá · trang thanh toán</td><td class="n">7 · 0</td><td class="n">2 · 1</td></tr>
+        </tbody>
+      </table></div>
+      <div class="note">Upload ÷ đăng ký của Clone_Ad02 giảm 48% → 14% (p ≈ 0.03, ước tính thống kê của Vy). Ad, headline và trang đích không đổi giữa hai tuần, còn thay đổi credit 0 bắt đầu từ 20/11. Chưa tách được nguyên nhân: cần xem user 0 credit có bị chặn trước bước upload không.</div>
+    </section>
+
+    <section data-sid="meta-ads-changes">
+      <h3>Thay đổi trong tuần và kết quả</h3>
+      <div class="tbl-wrap"><table class="tk-next">
+        <thead><tr><th>Ngày</th><th>Thay đổi</th><th>Bước phễu</th><th>Kết quả tuần này</th></tr></thead>
+        <tbody>
+          <tr><td>14/11</td><td>[Meta Ads] Chạy đợt 2 (changelog)</td><td>Đăng ký</td><td>Chạy tiếp. Clone_Ad02 $12.25 mỗi đăng ký (tuần trước $13.91).</td></tr>
+          <tr><td>20/11</td><td>[App] Credit user free web về 0, hiện paywall khi dùng tính năng (changelog)</td><td>Upload, generate</td><td>Generate 0 cả tuần (10). Upload ÷ đăng ký 50% → 32%.</td></tr>
+          <tr><td>21/11</td><td>[Meta Ads] Testing creative, mục tiêu tối ưu lower funnel sau signup (changelog)</td><td>Trước click → sau đăng ký</td><td>Chưa đo được mục tiêu (generate 0). 4 video: 2 đăng ký, $87.03 mỗi đăng ký.</td></tr>
+          <tr><td>22/11 00:56</td><td>Creative test của Meta, ngân sách test cố định $28/ngày (chưa có trong changelog)</td><td>Phân bổ ngân sách</td><td>Test chiếm 44% chi tiêu tuần.</td></tr>
+          <tr><td>24/11</td><td>Tắt chiến dịch RTG; tạo chiến dịch STATIC B4 (5 ảnh, $70/ngày, đăng ký, US/UK/CA/AU), tắt 28/11 19:48, ngân sách về $30 (chưa có trong changelog)</td><td>Retarget, trước click</td><td>RTG không phân phối từ đầu (tệp quá nhỏ). STATIC B4 $0 trong tuần.</td></tr>
+          <tr><td>26/11 11:17</td><td>Ngân sách ADV-LAL $70 → $30/ngày. Changelog ghi ngày 27/11: "[Meta Ads] Giảm budget 57%", chuẩn bị cho product v2</td><td>Phân bổ ngân sách</td><td>27–28/11 test chiếm 70–73% chi; 28/11 ad set chỉ tiêu $13.54.</td></tr>
+          <tr><td>~30/11</td><td>Ưu đãi BFCM hết, headline "Up to 50% Off" của Clone_Ad02 hết hiệu lực (Vy ghi cần xác nhận ngày)</td><td>Trước click</td><td>Đo tuần sau.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section data-sid="meta-ads-next">
+      <h3>Bài học và việc tiếp theo (Vy đề xuất)</h3>
+      <div class="cards ins">
+        <div class="card"><h4>L1 · Ngân sách test phải tính theo ngân sách ad set</h4><div class="big">70–73%</div><div class="lbl">chi tiêu ngày 27–28/11 vào 4 video test, sau khi ad set giảm còn $30</div>
+          <ul><li>Với ad set $70, test chiếm 31–61%/ngày. Clone_Ad02 tiêu $36.54 (26/11) → $6.32 → $0.73.</li><li>Meta gợi ý test ≤ 20% ngân sách; với $30/ngày thì quá chậm để đọc, nên chọn: test khoảng 40–45% trong 10–12 ngày, hoặc tăng ngân sách.</li></ul></div>
+        <div class="card"><h4>L2 · 4 video mới chưa đạt mức Clone_Ad02 ở bước trước click</h4><div class="big">0.50%</div><div class="lbl">CTR link 4 video test (Clone_Ad02 1.69%), CPM $86.43 ($40.24)</div>
+          <ul><li>Sau click ngang nhau: 7 LPV → 2 đăng ký (29%), Clone_Ad02 27%.</li><li>Report creative 27/11: video nói rõ chủ đề trong 3 giây đầu và ngắn ≤ 20 giây được bấm nhiều hơn.</li></ul></div>
+        <div class="card"><h4>L3 · Lower funnel cần chỉ số thay cho generate</h4><div class="big">14 → 5</div><div class="lbl">GA4: đăng ký → dán link (5 upload, 4 xem bảng giá, 1 vào trang thanh toán)</div>
+          <ul><li>Khi user web có 0 credit, generate không còn dùng để so creative. Vy đề xuất dùng "đăng ký có ý định" (dán link hoặc upload trong 24 giờ), xem bảng giá và vào trang thanh toán. Subscribe cần khoảng 150–250 đăng ký Meta mới đọc được.</li></ul></div>
+      </div>
       <div class="tbl-wrap"><table class="tk-next">
         <thead><tr><th>Khi nào</th><th>Việc</th><th>Đo bằng</th></tr></thead>
         <tbody>
-          <tr><td>21/11</td><td>Chấm ADV-LAL sau 7 ngày: ≤ $56 mỗi generate thì giữ nguyên, tăng ngân sách 20% ($70 → $84). Không sửa tệp, vị trí, event</td><td>$ / generate, $ / đăng ký cộng dồn</td></tr>
-          <tr><td>21–27/11</td><td>Test trang đích Clone_Ad02: homepage so với /tools/ai-ugc-video-generator, $30/ngày, 2 bản nhân bản chỉ khác URL</td><td>generate / đăng ký, LPV → sign-up</td></tr>
-          <tr><td>21/11</td><td>Creative testing ~$20/ngày, 7 ngày: Pillar4, Pillar5 (tới 30/11), Pillar3 cắt 15–20s. Nếu không chạy được 2 bài test cùng lúc thì ưu tiên test trang đích</td><td>CTR, xem ≥ 25%, đăng ký, generate</td></tr>
-          <tr><td>21–24/11</td><td>Retarget: 2 ảnh offer BFCM → /pricing, $5/ngày. Sản xuất 2 concept mới cho 25–44</td><td>tần suất, người xem bảng giá, nâng gói</td></tr>
-          <tr><td>27–30/11</td><td>Black Friday → Cyber Monday: ADV-LAL vẫn ≤ $56 mỗi generate thì tăng thêm 20%. Tắt Pillar5 sau 30/11</td><td>$ / generate theo ngày</td></tr>
-          <tr><td>28/11</td><td>Chấm test trang đích (định hướng) và creative test 7 ngày</td><td>rule creative test</td></tr>
-          <tr><td>5/12</td><td>Quyết định cuối test trang đích; cohort 14 ngày của đợt 2</td><td>GA4 + database</td></tr>
+          <tr><td>30/11 – 1/12</td><td>Tắt Sitcom, Interview, Remake (test kết thúc 29/11 nhưng 4 ad vẫn bật) và Pillar3/Pillar4; giữ Drama</td><td>Clone_Ad02 quay lại ≥ $20/ngày, ≤ $15 mỗi đăng ký</td></tr>
+          <tr><td>1/12</td><td>Nhân bản Clone_Ad02 với headline mới sau BFCM; thêm Drama bản ≤ 20 giây và 1 biến thể Clone_Ad02 (đổi ngành hàng mẫu), cùng lúc để learning chỉ reset một lần; creative test mới 2 ad, ~$12–14/ngày, đọc ở ~1,500 hiển thị mỗi ad (~10–12 ngày)</td><td>CTR ≥ 1% để đi tiếp; chi phí mỗi đăng ký có ý định so với Clone_Ad02 (≈ $42.87)</td></tr>
+          <tr><td>Trước 2/12</td><td>Chốt chiến dịch STATIC B4 ($30/ngày, 5 ảnh, US/UK/CA/AU); nếu chạy, tổng Meta ~$60/ngày, cần duyệt ngân sách</td><td>cùng KPI đăng ký có ý định</td></tr>
+          <tr><td>Tuần 1–7/12</td><td>Kiểm tra luồng user 0 credit (có bị chặn trước upload không); gửi Subscribe qua CAPI, đối chiếu email user Meta với Stripe; bổ sung các dòng chưa có vào changelog</td><td>upload ÷ đăng ký, Subscribe</td></tr>
         </tbody>
       </table></div>
-      <div class="note">Report đợt 2 ghi ngân sách đợt 3 khoảng $125–140/ngày và tuần BFCM cần duyệt ngân sách mới. Chi thực tế 22–26/11 khoảng $69/ngày, gần bằng đợt 2 ($70/ngày); chưa rõ lý do. Changelog 21/11 ghi creative testing với 4 creative mới (Drama ads, Sitcom ad, Podcast ad, Remake best practice ad), khác danh sách Pillar trong plan.</div>
     </section>
   </div>
 
@@ -588,15 +793,115 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
   <div class="block" id="shopify">
     <section data-sid="shopify-kpi">
       <h2>Shopify App</h2>
-      <div class="chan-owner"><span class="chip">Vy</span><span class="chip">Hằng</span> Chờ bản tóm tắt Shopify App tuần 22–28/11 của Vy. Số tạm tính 22–26/11 từ Promer Daily Control (Shopify Partner, GA4 listing đã loại impact và extension, App Store Ads), so với cùng kỳ 15–19/11. Daily Control đếm khác bản tóm tắt của Vy (tuần 15–21/11: 118 install Partner, Vy 98 installs mọi nguồn), nên chỉ so trong cùng nguồn.</div>
+      <div class="chan-owner"><span class="chip">Vy</span><span class="chip">Hằng</span> Nguồn: bản tóm tắt Shopify App tuần 22–28/11 của Vy, ngày 30/11 (GA4 app listing 494109069, GA4 webapp 517415274 theo shop, Shopify App Ads BigQuery đồng bộ tới 26/11, changelog đọc 30/11). Số trong ngoặc là tuần 15–21/11; TB = trung bình 13/9–24/10. Traffic thật = đã loại Impact và expu.</div>
       <div class="kpis5">
-        <div><b>280</b><span>listing sessions · cùng kỳ 392 <span class="down">▼ 29%</span></span></div>
-        <div><b>79</b><span>install (Partner) · cùng kỳ 85 <span class="down">▼ 7%</span></span></div>
-        <div><b>26.1%</b><span>bấm Add App / listing session · cùng kỳ 24.7%</span></div>
-        <div><b>25</b><span>install từ App Store Ads · cùng kỳ 23 · CPI $13.71 ($17.03) <span class="up">▼ 19%</span></span></div>
-        <div><b>5</b><span>shop trả phí lần đầu · cùng kỳ 7 · mẫu nhỏ</span></div>
+        <div><b>102</b><span>installs, mọi nguồn · tuần trước 98 <span class="up">▲ 4%</span> · TB 125</span></div>
+        <div><b>329</b><span>visit listing · tuần trước 434 <span class="down">▼ 24%</span> · TB 498, thấp nhất 11 tuần</span></div>
+        <div><b>29.8%</b><span>install / visit · tuần trước 21.0% <span class="up">▲</span> · TB 24.9%</span></div>
+        <div><b>7.7%</b><span>shop mới bấm nâng cấp · tuần trước 12.2% <span class="down">▼</span> · TB 12.7%</span></div>
+        <div><b>5</b><span>shop trả phí trong tuần · tuần trước 14 <span class="down">▼ 64%</span> · TB 12.0, thấp nhất 11 tuần</span></div>
       </div>
-      <div class="note">Uninstall 57 (cùng kỳ 49). Chi App Store Ads $344.12 ($391.60). Changelog 24/11 ghi extension chuyển traffic sang test 5 static ads, team dự kiến traffic Shopify app giảm (NaNa). Mốc tuần 15–21/11 theo Vy: 434 visit, 20.5% session bấm Install, 98 installs, 14 shop trả phí trong tuần. Task của tuần xem ở tab Shopify App trong mục Task.</div>
+      <h3>Funnel listing → install → trả phí</h3>
+      <div class="tbl-wrap"><table class="wrap">
+        <thead><tr><th>Bước</th><th class="n">22–28/11</th><th class="n">Tỷ lệ từ bước trước</th><th class="n">TB</th><th>Đọc</th></tr></thead>
+        <tbody>
+          <tr><td>Visit (sessions xem listing)</td><td class="n">329 <span class="prev">(434)</span></td><td class="n">–</td><td class="n">498</td><td>Phần mất chủ yếu là người xem không cài, Category Ads (dừng 27/11) và roposo.</td></tr>
+          <tr><td>Bấm Install (sessions)</td><td class="n">96 <span class="prev">(89)</span></td><td class="n">29.2% <span class="prev">(20.5%)</span></td><td class="n">25.7%</td><td>Cao nhất 11 tuần: bớt người xem không cài, thêm merchant tìm app từ admin Shopify.</td></tr>
+          <tr><td>Install (traffic thật)</td><td class="n">98 <span class="prev">(91)</span></td><td class="n">102.1% <span class="prev">(102.2%)</span></td><td class="n">96.9%</td><td>Trên 100% vì một số install nằm ở session không ghi bấm Install.</td></tr>
+          <tr><td>Mở app (shop mới)</td><td class="n">91 <span class="prev">(90)</span></td><td class="n">89.2% <span class="prev">(91.8%)</span></td><td class="n">85.3%</td><td>Ổn định, cao hơn TB.</td></tr>
+          <tr><td>Generate trong 3 ngày đầu</td><td class="n">39 <span class="prev">(41)</span></td><td class="n">42.9% <span class="prev">(46.7%)</span></td><td class="n">36.2%</td><td>Shop mới dùng thử app nhiều hơn bình thường.</td></tr>
+          <tr><td>Bấm nâng cấp trong 3 ngày đầu</td><td class="n">7 <span class="prev">(11)</span></td><td class="n">17.9% <span class="prev">(26.2%)</span></td><td class="n">35.1%</td><td>Shop cài 22–25/11 như các tuần trước; shop cài 26–28/11 gần như không ai bấm (1/36).</td></tr>
+          <tr><td>Trả phí trong 3 ngày đầu</td><td class="n">3 <span class="prev">(7)</span></td><td class="n">42.9% <span class="prev">(63.6%)</span></td><td class="n">49.4%</td><td>Chưa tới một nửa shop bấm nâng cấp trả phí, thấp nhất 5 tuần.</td></tr>
+          <tr><td>Paid trong tuần (mọi cohort)</td><td class="n">5 <span class="prev">(14)</span></td><td class="n">–</td><td class="n">12.0</td><td>3 shop mới, 2 shop cũ; không shop nào trả phí trong 3 ngày lễ 26–28/11.</td></tr>
+        </tbody>
+      </table></div>
+      <div class="note">Cách đọc: Bấm Install = số session có <span class="mono">add_to_cart</span> trên listing (tuần này 102 lần bấm ở 96 session). Các bước trong app tính theo cohort shop mới (đã loại 26 store test), đếm trong ngày 0–2; cohort 27–28/11 chưa đủ 3 ngày. Install/visit cao hơn tuần trước rõ ràng (+8.8 ± 6.3 điểm); so với TB chưa chắc chắn (+4.9 ± 5.2), ước tính thống kê của Vy. Số tuần trước lấy theo bản tóm tắt này, có thể lệch vài đơn vị so với báo cáo 15–21/11 vì số được kéo lại.</div>
+    </section>
+
+    <section data-sid="shopify-sources">
+      <h3>Visit theo nguồn: 93/105 visit mất đến từ 3 nhóm</h3>
+      <div class="chart viz" data-chart="shopSources"></div>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>Nhóm</th><th class="n">15–21/11</th><th class="n">22–28/11</th><th class="n">Chênh</th><th>Đối chiếu changelog</th></tr></thead>
+        <tbody>
+          <tr><td>Direct không bao giờ bấm Install (landing "(not set)", chỉ có tham số locale hoặc Impact, không tham số)</td><td class="n">115</td><td class="n">61</td><td class="n">−54</td><td>Không có dòng nào. Nguồn "(not set)" 100% desktop, 13–22% session có tương tác.</td></tr>
+          <tr><td>Category Ads trả tiền</td><td class="n">43</td><td class="n">21</td><td class="n">−22</td><td>27/11 "[Shopify Ads] Stop Category ads – Sales channel"; chi Category $31.3 → $20.5/ngày từ 22/11 chưa có trong changelog.</td></tr>
+          <tr><td>Search Ads · roposo</td><td class="n">59</td><td class="n">42</td><td class="n">−17</td><td>"roposo clout" broad $66 → 1 install (22–26/11).</td></tr>
+          <tr><td>Cross App (Ali Reviews, Zopi…)</td><td class="n">56</td><td class="n">47</td><td class="n">−9</td><td>Zopi push-product 0 session từ 22/11.</td></tr>
+          <tr><td>Category organic</td><td class="n">16</td><td class="n">9</td><td class="n">−7</td><td>18/11 ticket featured app: chưa có session từ hạng mục featured.</td></tr>
+          <tr><td>Khác</td><td class="n">23</td><td class="n">16</td><td class="n">−7</td><td></td></tr>
+          <tr><td>Search organic</td><td class="n">48</td><td class="n">47</td><td class="n">−1</td><td>16/11 thay banner listing: gần như không đổi.</td></tr>
+          <tr><td>Search Ads · keyword khác</td><td class="n">35</td><td class="n">38</td><td class="n">+3</td><td>Bid "ads" exact $5 → $6 (18–23/11), chưa có trong changelog.</td></tr>
+          <tr><td>Shopify admin search</td><td class="n">39</td><td class="n">48</td><td class="n">+9</td><td>18/11 tích hợp Sidekick (không trực tiếp): 0 session từ Sidekick; tăng từ 25–31/10.</td></tr>
+          <tr><td><b>Tổng (traffic thật)</b></td><td class="n">434</td><td class="n">329</td><td class="n">−105</td><td></td></tr>
+        </tbody>
+      </table></div>
+      <div class="note">Cách đọc: hai nhóm đầu gần như không mang lại install, nên install vẫn tăng (91 → 98). Năm 2025, tuần Thanksgiving có visit và tỷ lệ bấm Install không đổi so với tuần trước (588 so với 572 visit), nên Vy cho rằng mùa lễ không phải lý do chính (suy luận). Khi so giữa các tuần, bỏ nhóm không bao giờ cài thì tỷ lệ bấm Install là 27% → 34%. Hai dòng extension (24/11, 27/11) chỉ tác động nguồn expu, không làm tăng Direct.</div>
+    </section>
+
+    <section data-sid="shopify-findings">
+      <h3>Điểm chính</h3>
+      <div class="cards ins">
+        <div class="card"><h4>① Visit giảm nhưng không mất install</h4><div class="big">434 → 329</div><div class="lbl">visit listing; installs traffic thật 91 → 98</div>
+          <ul><li>Gần 90% lượt xem mất đến từ người xem không bao giờ bấm Install, Category Ads (team chủ động giảm rồi dừng 27/11) và roposo.</li><li>Vy kết luận không cần kéo lại phần lượt xem đã mất.</li></ul></div>
+        <div class="card"><h4>② Shopify Ads rẻ hơn mỗi install nhờ "ads" và "dropshipping"</h4><div class="big">$13.2</div><div class="lbl">mỗi install từ Shopify Ads 22–26/11 ($357.6 → 27 installs; tuần trước $16.9)</div>
+          <ul><li>"ads" exact $48 → 6 installs, "dropshipping" broad $60 → 9, "roposo clout" broad $66 → 1. Category $20.5/ngày (tuần trước $31.3).</li><li>Roposo chưa có shop trả phí từ 13/9, nhưng giữ lượt cài cho thứ hạng organic, nên không đánh giá bằng paid.</li></ul></div>
+        <div class="card"><h4>③ Ít shop nâng cấp: 3 ngày lễ gần như không ai nâng cấp, và mức nâng cấp đã thấp từ 8/11</h4><div class="big">1/36</div><div class="lbl">shop cài 26–28/11 bấm nâng cấp, 0 paid</div>
+          <ul><li>Toàn bộ shop Shopify: xem bảng giá → bấm nâng cấp 19–24% tới 25/11, còn 9% trong 26–28/11. Popup BFCM: 13/55 shop mới (22–25/11), 2/36 (26–28/11).</li><li>Loại trừ: Crisp không tự mở (18/11) và credit web về 0 (20/11), vì điểm gãy xảy ra trước. Chưa rõ nguyên nhân, cần Product xác nhận lịch popup BFCM.</li></ul></div>
+      </div>
+    </section>
+
+    <section data-sid="shopify-paid">
+      <h3>Tối ưu paid: shop mới rơi ở bước xem bảng giá → bấm nâng cấp</h3>
+      <div class="chart viz" data-chart="shopCohort"></div>
+      <div class="tbl-wrap"><table class="wrap">
+        <thead><tr><th>Bước · shop mới, 3 ngày đầu</th><th class="n">Cài 25/10–7/11 (169 shop)</th><th class="n">Cài 8–21/11 (193 shop)</th><th class="n">Cài 22–28/11 (91 shop)</th><th>Đọc</th></tr></thead>
+        <tbody>
+          <tr><td>Generate</td><td class="n">42%</td><td class="n">43%</td><td class="n">43%</td><td>không đổi</td></tr>
+          <tr><td>Bấm Download (gặp paywall)</td><td class="n">21%</td><td class="n">22%</td><td class="n">25%</td><td>không đổi</td></tr>
+          <tr><td>Xem bảng giá</td><td class="n">55%</td><td class="n">51%</td><td class="n">53%</td><td>không đổi</td></tr>
+          <tr><td>Xem bảng giá → bấm nâng cấp</td><td class="n">41% (38/93)</td><td class="n">21% (21/98)</td><td class="n">15% (7/48)</td><td>giảm một nửa từ shop cài 8/11: đây là bước rơi</td></tr>
+          <tr><td>· trong đó bấm Download → bấm nâng cấp</td><td class="n">53% (19/36)</td><td class="n">26% (11/43)</td><td class="n">9% (2/23)</td><td>nhóm muốn tải ad về giảm mạnh nhất</td></tr>
+          <tr><td>Bấm nâng cấp → trả phí</td><td class="n">55%</td><td class="n">62%</td><td class="n">43% (3/7)</td><td>không đổi tới 21/11</td></tr>
+          <tr><td>Trả phí / shop mới</td><td class="n">12%</td><td class="n">7%</td><td class="n">3%</td><td>giảm theo bước bấm nâng cấp</td></tr>
+          <tr><td>Quay lại app ngày 1–2</td><td class="n">21%</td><td class="n">15%</td><td class="n">10%</td><td>giảm dần; tuần cuối chưa đủ ngày</td></tr>
+          <tr><td>Shop cũ: xem bảng giá → bấm nâng cấp</td><td class="n">14%</td><td class="n">21%</td><td class="n">19%</td><td>không giảm, nên vấn đề nằm ở shop mới</td></tr>
+        </tbody>
+      </table></div>
+      <div class="tbl-wrap"><table class="tk-next">
+        <thead><tr><th>Giả thuyết</th><th>Bằng chứng</th><th>Kiểm tra tuần này</th><th>Mức tin (Vy)</th></tr></thead>
+        <tbody>
+          <tr><td><b>H1</b> · Listing đổi gói Free thành "Free Forever · 30 free credits" (6/11), merchant cài với kỳ vọng dùng miễn phí, gặp paywall khi tải ad về thì bỏ</td><td>Chỉ shop mới giảm; giảm ở mọi nguồn; giảm đúng ở bước tải về (53% → 26%); bắt đầu từ shop cài 8/11. Ngược lại: 18 shop cài 6–7/11 vẫn nâng cấp bình thường (7/18)</td><td>CS lọc hội thoại Crisp từ 8/11 có nhắc download, free, price. Nếu đúng: đưa "Download trên gói trả phí" lên đầu card Free, bỏ chữ Forever</td><td>trung bình</td></tr>
+          <tr><td><b>H2</b> · App có thay đổi cho shop mới quanh 7–8/11 chưa ghi vào changelog</td><td>Điểm gãy rõ theo ngày cài: 6–7/11 có 7/18 shop bấm nâng cấp, 8/11 có 0/15; shop cũ không bị ảnh hưởng</td><td>Product gửi danh sách deploy 5–9/11; chạy lại luồng Download → bảng giá → nâng cấp trên store test</td><td>trung bình</td></tr>
+          <tr><td><b>H3</b> · Ưu đãi BFCM kéo nâng cấp yếu dần và gần như tắt trong tuần lễ</td><td>Shop thấy popup BFCM: 45% bấm nâng cấp trước 8/11, 24% sau 8/11; shop cài 26–28/11 chỉ 2/36 thấy popup</td><td>Product xác nhận lịch, điều kiện hiện popup và hạn giá BFCM</td><td>giải thích tuần 22–28/11</td></tr>
+          <tr><td><b>H4</b> · Shop ít quay lại app hơn nên ít lần thứ hai gặp bảng giá</td><td>Quay lại ngày 1–2: 21% → 15% → 10%; có thể là hệ quả của H1, H2</td><td>Theo dõi tiếp; nếu H1, H2 sai thì thử nhắc quay lại ngày 1</td><td>thấp</td></tr>
+        </tbody>
+      </table></div>
+      <div class="note">Đã loại (suy luận của Vy): cơ cấu nguồn traffic (giảm ở mọi nguồn), số shop đến bảng giá và generate (không đổi), duyệt thanh toán sau khi bấm nâng cấp (55–62%, không đổi), Crisp 18/11 và credit web 20/11 (điểm gãy xảy ra trước).</div>
+    </section>
+
+    <section data-sid="shopify-tests">
+      <h3>Testing tuần này</h3>
+      <div class="tbl-wrap"><table class="tk-next">
+        <thead><tr><th>Testing</th><th>Kết quả</th><th>Đánh giá</th><th>Next step</th></tr></thead>
+        <tbody>
+          <tr><td><b>T15</b> · Thay banner listing (brand identity mới, "ads that sell"), 16/11–28/11</td><td>Install/visit 24.7% (16–28/11) so với 22.6% (9–15/11); bấm Install 24.0% so với 24.3%. Nhóm từ khóa "ads": 5 shop cài (tuần trước 0).</td><td><span class="chip gray">trung tính, đã chốt</span> +2.2 ± 4.9 điểm, chưa đủ chắc. Tuần 22–28/11 cao (29.8%) chủ yếu vì bớt người xem không cài, không phải nhờ banner (suy luận).</td><td>Thay banner đợt 2 theme Christmas từ 1/12; so với banner đợt 1 (24.7%).</td></tr>
+          <tr><td><b>T18</b> · Extension đẩy traffic sang test static ads trên landing (24–27/11), bật lại về listing 27/11</td><td>2 vòng chia ngẫu nhiên, mỗi vòng 5 static, 470–565 người xem mỗi bản. Vòng 2: V4 week6 26.1% ở lại trên 10 giây, V5 died 2 weeks 23.6%, A4 product link 22.7%, V3 they trust 20.8%, V9 notes UGC 19.8%. Đăng ký vòng 2: V3 3, V4/V5/V9 mỗi bản 1, A4 0. Listing: expu 4 installs (7).</td><td><span class="chip ok">chọn được 2 static</span> Traffic extension gần như không đăng ký (khoảng 0.1%), nên chọn theo mức quan tâm trên trang: V4 week6 giữ người xem tốt nhất (+4.4 ± 4.3 điểm) và nhiều lượt bấm CTA nhất (9); V3 they trust nhiều đăng ký nhất.</td><td>Test V4 week6 và V3 they trust trên Meta ads; đánh giá bằng hành vi sau đăng ký, CTR chỉ để lọc.</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section data-sid="shopify-next">
+      <h3>Ưu tiên tuần 29/11–5/12</h3>
+      <div class="tbl-wrap"><table class="tk-next">
+        <thead><tr><th>Mục tiêu</th><th>Việc</th><th>Phụ trách</th><th>Mốc tuần 22–28/11</th></tr></thead>
+        <tbody>
+          <tr><td>Tối ưu install rate</td><td>Banner listing đợt 2 theme Christmas (bộ 6 banner) 1/12–20/12, đọc giữa kỳ 7/12; đọc riêng desktop, mobile, bỏ nhóm người xem không bao giờ cài khi so giữa các tuần</td><td>Chị Na · Vy</td><td class="n">install/visit 16–28/11: 24.7%; bấm Install đã loại nhóm không bấm 34%</td></tr>
+          <tr><td>Tối ưu paid</td><td>Kiểm tra H1 và H2 (CS lọc hội thoại Crisp, Product gửi danh sách deploy 5–9/11 và chạy lại luồng trên store test), hỏi Product lịch popup BFCM (H3). Nếu H1 đúng: sửa card Free trên listing</td><td>Vy · Product · CS</td><td class="n">Download → nâng cấp 26% (trước 8/11: 53%); xem bảng giá → nâng cấp 21%; paid shop mới 6.7%</td></tr>
+          <tr><td>Duy trì visit</td><td>Tăng tiền cho "ads" (bid $8–10) và "dropshipping"; giữ roposo cho thứ hạng organic, theo dõi chi phí mỗi install; ghi các thay đổi Shopify Ads còn thiếu vào changelog</td><td>Vy</td><td class="n">22 installs Search / 5 ngày, CPI $11.6; "roposo clout" $66 / 1 install</td></tr>
+        </tbody>
+      </table></div>
+      <div class="note">Promer Daily Control cả tuần: App Store Ads $492.36 ($540.61), 37 installs, CPI $13.20; install Partner 111 (118). Cách đếm khác bản tóm tắt của Vy, chỉ dùng để đối chiếu.</div>
     </section>
   </div>
 
@@ -604,15 +909,81 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
   <div class="block" id="meta-social">
     <section data-sid="meta-social-summary">
       <h2>Meta Social (organic)</h2>
-      <div class="chan-owner"><span class="chip">Long</span><span class="chip">Vy</span> Chờ report Meta Social 23–29/11 của team (tuần T2→CN, IG Insights từng reel). Số dưới đây là số cấp trang 22–26/11 từ Promer Daily Control (Graph API), so với cùng kỳ 15–19/11. Số cấp trang tính mọi bài đăng, không cùng cách đếm theo reel trong report của team.</div>
+      <div class="chan-owner"><span class="chip">Long</span><span class="chip">Vy</span> Instagram @promeraiofficial + Facebook Promer · nguồn: report Meta Social 23–29/11 của team, tab Báo cáo (số đọc 30/11; IG số từng reel, FB trang Reels; web GA4 22–28/11). Report của team tính tuần <b>T2→CN 23–29/11</b>, lệch 1 ngày so với tuần của báo cáo; số trong ngoặc là tuần 16–22/11 của team.</div>
       <div class="kpis5">
-        <div><b>7,774</b><span>view Facebook · cùng kỳ 11,795 <span class="down">▼ 34%</span></span></div>
-        <div><b>129</b><span>tương tác Facebook · cùng kỳ 282 <span class="down">▼ 54%</span></span></div>
-        <div><b>3</b><span>follow Facebook mới · cùng kỳ 7</span></div>
-        <div><b>2,530</b><span>view Instagram · cùng kỳ 2,739 <span class="down">▼ 8%</span></span></div>
-        <div><b>34</b><span>tương tác Instagram · cùng kỳ 82 <span class="down">▼ 59%</span></span></div>
+        <div><b>6</b><span>reel + 1 bài ảnh · tuần trước 9 reel; thời gian còn lại làm video cho team Ads và SEO</span></div>
+        <div><b>3,270</b><span>view Facebook · tuần trước 2,860 <span class="up">▲ 14%</span> · 2 reel vượt 1,000</span></div>
+        <div><b>3,664</b><span>view Instagram · tuần trước 8,548 <span class="down">▼ 57%</span> · reel 29/11 chưa tới 1 ngày lúc đọc số</span></div>
+        <div><b>19.4s</b><span>thời gian xem TB cao nhất, Aladdin 2 (video 50s)</span></div>
+        <div><b>53</b><span>session web từ Facebook + Instagram organic · tuần trước 177 <span class="down">▼ 70%</span> · 5 sign-up (8), tỷ lệ 9.4% (4.5%)</span></div>
       </div>
-      <div class="note">Mốc tuần 16–22/11 theo report của team: 9 reel, 3,791 người xem Instagram, 2 follow từ reel. GA4 15–21/11: 177 session và 8 sign-up từ Facebook + Instagram organic. Kế hoạch tuần 23–29/11 xem ở tab Meta Social trong mục Task.</div>
+      <div class="note">Cách đọc: từ 23/11 GA4 đổi session timeout lên 1 giờ và loại referral đăng nhập, nên số session không so thẳng với tuần trước. Team kết luận: series cổ tích là điểm sáng của tuần; traffic web từ social ít hơn nhưng đúng tệp hơn, tỷ lệ sign-up tăng gấp đôi.</div>
+    </section>
+    <section data-sid="meta-social-findings">
+      <h3>Điểm chính Meta Social</h3>
+      <div class="cards ins">
+        <div class="card"><h4>Cổ tích là format Facebook phản hồi tốt nhất</h4><div class="big">3/3</div><div class="lbl">reel cổ tích liên tiếp vượt 1,000 view Facebook</div>
+          <ul><li>Cinderella 1 (tuần trước) 1,008, Cinderella 2 1,085, Aladdin 2 1,279. Các reel khác trong tuần dưới 420 view Facebook.</li></ul></div>
+        <div class="card"><h4>Kể chuyện 50s giữ người xem lâu gấp đôi</h4><div class="big">19.4s</div><div class="lbl">thời gian xem TB Aladdin 2; Aladdin 1 16.2s</div>
+          <ul><li>"I'm a cat" (43s) 13.2s; reel nói thẳng về sản phẩm 5–10s. Team giữ độ dài 40–50s cho reel kể chuyện.</li></ul></div>
+        <div class="card"><h4>Aladdin tiếp cận người lạ tốt nhất trên Instagram</h4><div class="big">1,222</div><div class="lbl">tài khoản tiếp cận Aladdin 1 (33 like, 3 save); Aladdin 2 1,159 (19 like)</div>
+          <ul><li>Cao nhất tuần.</li></ul></div>
+        <div class="card"><h4>Cần đo sign-up theo từng reel</h4><div class="big">5</div><div class="lbl">sign-up từ Facebook + Instagram organic (GA4 22–28/11), tuần trước 8</div>
+          <ul><li>Sign-up tuần này đến qua link Facebook chưa gắn UTM, chưa biết reel nào mang về. Tuần tới gắn link UTM ở comment admin từng reel.</li></ul></div>
+      </div>
+    </section>
+    <section data-sid="meta-social-tests">
+      <h3>Thử nghiệm tuần 23–29/11 (team Meta Social chạy)</h3>
+      <div class="tbl-wrap"><table class="wrap">
+        <thead><tr><th>Thử nghiệm</th><th>Kết quả</th><th>Kết luận của team</th><th>Trạng thái</th></tr></thead>
+        <tbody>
+          <tr><td>Series cổ tích có Promer làm nhân vật (Cinderella 2, Aladdin 1, Aladdin 2)</td><td>Mỗi bản Aladdin tiếp cận hơn 1,150 tài khoản Instagram, cao nhất tuần. Aladdin 2 1,279 view Facebook, Cinderella 2 1,085.</td><td>Đúng. Cổ tích thành series chính, 2 reel/tuần với nhân vật mới.</td><td><span class="chip ok">có tín hiệu tốt</span></td></tr>
+          <tr><td>Bản dài 45–60s cho reel kể chuyện (Aladdin 50s, "I'm a cat" 43s)</td><td>Aladdin giữ người xem TB 16–19s, cao nhất tuần; "I'm a cat" 13s; reel nói thẳng về sản phẩm 5–10s.</td><td>Đúng với dạng kể chuyện. Giữ độ dài 40–50s.</td><td><span class="chip ok">có tín hiệu tốt</span></td></tr>
+          <tr><td>Nói thẳng nỗi đau merchant, ưu tiên Facebook ("DO NOT try Promer", "I need to warn you")</td><td>Reel mới nhất đăng tối 29/11, chưa đủ 72 giờ lúc đọc số.</td><td>Chưa đủ số để kết luận. Đọc lại thứ 4 2/12.</td><td><span class="chip warn">chưa đủ ngày</span></td></tr>
+        </tbody>
+      </table></div>
+    </section>
+    <section data-sid="meta-social-reels">
+      <h3>Reel có số trong report</h3>
+      <div class="tbl-wrap"><table class="wrap">
+        <thead><tr><th>Reel / bài</th><th>Nhóm</th><th class="n">View Facebook</th><th class="n">Tiếp cận IG</th><th class="n">Thời gian xem TB</th><th>Ghi chú</th></tr></thead>
+        <tbody>
+          <tr><td>Aladdin 2 · "unlimited wishes don't come with customers" (50s)</td><td>cổ tích</td><td class="n">1,279</td><td class="n">1,159</td><td class="n">19.4s</td><td>gấp 4 lần view Facebook bản 1; 19 like</td></tr>
+          <tr><td>Cinderella 2 · tình huống "perfect fit"</td><td>cổ tích</td><td class="n">1,085</td><td class="n">–</td><td class="n">–</td><td>+8% so với Cinderella 1 (1,008)</td></tr>
+          <tr><td>Aladdin 1 (50s)</td><td>cổ tích</td><td class="n">321</td><td class="n">1,222</td><td class="n">16.2s</td><td>33 like, 3 save</td></tr>
+          <tr><td>"I'm a cat" · thú cưng làm creator (43s)</td><td>format mới</td><td class="n" colspan="2">1,022 view IG + FB</td><td class="n">13.2s</td><td>1 link sản phẩm ra 3 video UGC</td></tr>
+          <tr><td>"DO NOT try Promer", "I need to warn you"</td><td>nỗi đau merchant, nói ngược</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td>đăng cuối tuần, đọc lại 2/12</td></tr>
+          <tr><td>"Please act impressed" (bài ảnh meme)</td><td>format mới</td><td class="n">–</td><td class="n">–</td><td class="n">–</td><td></td></tr>
+        </tbody>
+      </table></div>
+      <div class="note">Cách đọc: file gửi chỉ có tab Báo cáo; số từng reel ở tab Số reel chưa có, nên bảng chỉ gồm số team ghi trong báo cáo. Đố vui "Which one is the real creator?" đăng 30/11, tính vào tuần sau.</div>
+    </section>
+    <section data-sid="meta-social-work">
+      <h3>Khối lượng việc tuần 23–29/11</h3>
+      <div class="tbl-wrap"><table class="tk-next">
+        <thead><tr><th>Đầu việc</th><th>Chi tiết</th><th>Kết quả</th></tr></thead>
+        <tbody>
+          <tr><td>Video theo order team Ads: 4 video test format mới</td><td>Drama, Sitcom (con mèo + 1 link sản phẩm), Interview, Remake Clone_Ad02; chạy 22–25/11, khoảng $27 mỗi video</td><td>Drama hook 31%, giữ người xem 43%, đều cao hơn Clone_Ad02 (28%, 35%), 1 sign-up và 1 upload; Interview 1 sign-up. Giữ Drama, tối ưu phần CTA. Report Meta Ads của Vy tính cả tuần: Drama xem 3s 30%, giữ 15s 37%.</td></tr>
+          <tr><td>Video theo order team Ads: format và kích thước khác</td><td>Clone 1:1 ad podcast "Delusional", bản 16:9 có / không logo + end card (25/11); kịch bản phỏng vấn đường phố "ChatGPT or Canva?" chuyển sang Promer (23/11); 1 ảnh tĩnh UGC 1:1 (29/11)</td><td>Đã bàn giao team Ads</td></tr>
+          <tr><td>Thử format mới trên organic</td><td>"I'm a cat"; nói ngược "DO NOT try Promer", "I need to warn you"; meme "Please act impressed"; đố vui "Which one is the real creator?" (30/11)</td><td>"I'm a cat" 1,022 view IG + FB, giữ 13.2s. Nói ngược và đố vui đọc lại 2/12.</td></tr>
+          <tr><td>Nhân bản video tốt tuần trước</td><td>Cinderella 1 → Cinderella 2 (giữ khung chuyện, đổi tình huống); Aladdin 1 → Aladdin 2 (giữ nhân vật, đổi thông điệp)</td><td>Cinderella 2 +8% view Facebook; Aladdin 2 gấp 4 lần Aladdin 1, giữ 19.4s (16.2s)</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+    <section data-sid="meta-social-next">
+      <h3>Việc tiếp theo tuần 30/11–6/12 (team Meta Social đề xuất)</h3>
+      <div class="tbl-wrap"><table class="tk-next">
+        <thead><tr><th>Việc</th><th>Vì sao</th><th>Đo bằng</th></tr></thead>
+        <tbody>
+          <tr><td>2 reel cổ tích mới (nhân vật mới), Promer vào sau giây 5, bản 40–50s</td><td>nhóm dẫn đầu cả view Facebook và thời gian xem</td><td>view Facebook, người xem, thời gian xem TB</td></tr>
+          <tr><td>1 reel Cyber Monday lồng vào series, ưu đãi chỉ ở CTA</td><td>tuần cuối mùa mua sắm của merchant</td><td>người xem, share + save</td></tr>
+          <tr><td>2 reel nói thẳng nỗi đau merchant, ưu tiên Facebook, link UTM ở comment admin từng reel</td><td>đo được sign-up theo từng reel</td><td>view Facebook, comment Facebook, session và sign-up GA4</td></tr>
+          <tr><td>Đố vui "Which one is the real creator? Comment 1, 2, 3 or 4" (30/11)</td><td>kéo comment, tăng tương tác</td><td>số comment, người xem</td></tr>
+          <tr><td>3 video cho team Ads từ Aladdin 2 + Cinderella 2, bản 15–30s, hook → proof chặt</td><td>format đã có tín hiệu thật trên cả Facebook và Instagram</td><td>hook rate, CTR, chi phí mỗi sign-up (team Ads đọc)</td></tr>
+          <tr><td>Nghiên cứu công thức winning ad: ad chạy lâu của đối thủ trên Meta Ad Library, ad thắng cùng ngành, đối chiếu series cổ tích</td><td>rút công thức riêng cho Promer (merchant mới, proof là sản phẩm → angle → ad)</td><td>1 công thức có bằng chứng, áp dụng vào 3 video Ads</td></tr>
+          <tr><td>Thứ 4 2/12: đọc lại 2 reel nỗi đau merchant, thời gian xem TB và skip rate trong app Instagram</td><td>chọn reel đề xuất team Ads</td><td>điểm reel</td></tr>
+        </tbody>
+      </table></div>
     </section>
   </div>
 
@@ -620,7 +991,7 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
   <div class="block" id="youtube">
     <section data-sid="youtube-summary">
       <h2>YouTube</h2>
-      <div class="chan-owner"><span class="chip">Hằng</span><span class="chip">Tiến</span> YouTube organic tạm bỏ qua như tuần 15–21/11 (Daily Control có số YouTube Analytics tới 24/11). YouTube Ads nằm ở mục <a href="#gads">Google Ads</a>.</div>
+      <div class="chan-owner"><span class="chip">Hằng</span><span class="chip">Tiến</span> YouTube organic tạm bỏ qua như tuần 15–21/11. YouTube Ads nằm ở mục <a href="#gads">Google Ads</a>.</div>
     </section>
   </div>
 
@@ -628,11 +999,10 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
   <div class="block" id="email">
     <section data-sid="email-summary">
       <h2>Email marketing</h2>
-      <div class="chan-owner"><span class="chip">Hằng</span> Nguồn: Promer GTM 2026, cột Week 23/11–29/11 (đọc 27/11); chờ report W48 của Hằng. Chưa gửi email nào, nên chưa có số đo.</div>
+      <div class="chan-owner"><span class="chip">Hằng</span> Nguồn: report W48 của Hằng, phần C. Chưa gửi email nào, nên chưa có số đo.</div>
       <ul class="plain">
-        <li><b>Đã làm:</b> verify domain, dựng các mẫu email cần gửi; đã mua tài khoản Customer.io (tuần trước đang trial 14 ngày); chia vai trò từng loại email, email giao dịch gửi từ hệ thống.</li>
-        <li><b>Vướng:</b> còn thiếu event, dev cần đẩy thêm và lookback data.</li>
-        <li><b>Tuần sau:</b> dev chốt event, đẩy data 30 ngày cho nhóm sign-up và 3 tháng cho nhóm paid; chạy luồng.</li>
+        <li><b>Đang chờ:</b> product đẩy đủ thuộc tính user và event để set luồng, dự kiến 02/12.</li>
+        <li><b>Đã làm (GTM tuần 23–29/11):</b> verify domain, dựng mẫu email, mua tài khoản Customer.io, chia vai trò từng loại email (email giao dịch gửi từ hệ thống).</li>
       </ul>
     </section>
   </div>
@@ -640,22 +1010,32 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
   <div class="block" id="partnership">
     <section data-sid="partnership-summary">
       <h2>Partnership</h2>
-      <div class="chan-owner"><span class="chip">Hằng</span> Nguồn: Promer GTM 2026, cột Week 23/11–29/11 (đọc 27/11).</div>
+      <div class="chan-owner"><span class="chip">Hằng</span> Nguồn: report W48 của Hằng, phần D (Shoplazza).</div>
       <ul class="plain">
-        <li><b>Partnership:</b> theo dõi partner. Báo cáo 15–21/11 ghi Shoplazza hẹn phản hồi thứ 2 hoặc thứ 3 tuần này, sau họp nội bộ; trao đổi qua Slack.</li>
-        <li><b>Affiliate:</b> tạm dừng (Pending).</li>
+        <li><b>Đã chốt với Shoplazza:</b> merchant Shoplazza được giảm 90% tháng đầu gói Plus; commission 20% cho Shoplazza.</li>
+        <li><b>Tiêu chí App Store listing:</b> Repeat Paid Users ≥ 25 (chính), First-time Paid Users ≥ 60 (phụ).</li>
+        <li><b>Thanh toán:</b> dùng phương thức thanh toán của Promer (Shoplazza đang thêm Visa/Mastercard); đăng ký bằng Google vẫn phù hợp merchant.</li>
+        <li><b>Quảng bá:</b> Shoplazza thông báo cho merchant trong app và treo banner Promer ở homepage.</li>
       </ul>
+      <div class="tbl-wrap"><table class="tk-next">
+        <thead><tr><th>Việc tiếp theo (gửi partner 15/12, Product xong 14/12)</th><th>Phụ trách</th></tr></thead>
+        <tbody>
+          <tr><td>Luồng merchant Shoplazza: Sign up (email / Google) → Claim Offer (về Billing, tự áp mã) → Checkout gói Plus → Add product (store URL / ảnh) → Generate creative đầu tiên → Download / Publish. User phải thêm thẻ và trả 10% phí gói Plus mới dùng được</td><td>Product</td></tr>
+          <tr><td>Thiết kế banner chữ nhật (headline dưới 100 ký tự, text dưới 450 ký tự)</td><td>Marketing</td></tr>
+          <tr><td>Thống nhất cách ghi nhận revenue từ nguồn Shoplazza</td><td>–</td></tr>
+        </tbody>
+      </table></div>
     </section>
   </div>
 
   <div class="block" id="user-insight">
     <section data-sid="user-insight-summary">
       <h2>Insight user</h2>
-      <div class="chan-owner"><span class="chip">Hằng</span> Nguồn: Promer GTM 2026, mục New insight audience, cột Week 23/11–29/11 (đọc 27/11).</div>
+      <div class="chan-owner"><span class="chip">Hằng</span> Nguồn: report W48 của Hằng, phần E.</div>
       <ul class="plain">
-        <li><b>Feedback về tính năng:</b> đã set-up ngày 25/11, chờ data đổ về.</li>
-        <li><b>ICP:</b> hai câu hỏi là làm sao để shop trả tiền, và trả tiếp qua các tháng. Team ghi 65% shop mua gói là shop nhỏ, churn cao vì không trụ được trên Shopify.</li>
-        <li><b>Đang kiểm tra:</b> store lâu năm dùng tính năng gì chính (ảnh sản phẩm cho landing page hay creative chạy ads), vì sao ít chạy Meta Ads. Giả thuyết của team: ICP là shop mới có doanh thu, đang bắt đầu chạy ads; shop lâu năm đã có quy trình làm creative ổn định nên chỉ đổi khi tool tốt hơn hẳn.</li>
+        <li><b>Form feedback</b> (set-up 25/11): 2/18 user trả lời ("Yes: I am just trying it out for the first time"), còn lại bỏ qua.</li>
+        <li><b>Team kết luận:</b> đa số user đang ở giai đoạn dùng thử; cần câu hỏi và thời điểm hỏi phù hợp hơn để tăng tỷ lệ trả lời.</li>
+        <li><b>ICP:</b> report W48 chưa có phần này. GTM tuần 23–29/11 ghi 65% shop mua gói là shop nhỏ, churn cao; đang kiểm tra giả thuyết ICP là shop mới có doanh thu, đang bắt đầu chạy ads.</li>
       </ul>
     </section>
   </div>
@@ -665,16 +1045,14 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
       <h2>Dữ liệu còn thiếu</h2>
       <div class="missing">
         <ul class="plain">
-          <li><b>Cả tuần 22–28/11:</b> tuần kết thúc thứ 7 28/11. Bảng GA4 theo kênh (517415274), chart và GSC kéo sau ngày này; GSC trễ 2–3 ngày.</li>
           <li><b>SEO:</b> deck SEO tuần 22–28/11, số theo trang cho 4 task SEO.</li>
-          <li><b>Google Ads:</b> report W48 (22–28/11) của Hằng. Dashboard đang xem 23–27/11, lệch 1 ngày với tuần báo cáo; chưa có generate cho test value-based bidding.</li>
-          <li><b>Meta Ads:</b> report đợt 3 của Vy (21/11 → 1/12, kỳ khác tuần báo cáo), kết quả chấm test trang đích và creative test ngày 28/11. Lý do chi 22–26/11 chỉ khoảng $69/ngày so với plan $125–140/ngày.</li>
-          <li><b>Shopify App:</b> bản tóm tắt tuần 22–28/11 của Vy (visit theo nguồn listing, funnel install → paid), số charge backend.</li>
-          <li><b>Meta Social:</b> report 23–29/11 của team (tuần T2→CN); thời gian xem TB và skip rate (còn thiếu từ tuần trước).</li>
+          <li><b>GA4 theo kênh:</b> bảng sessions, click-to-webapp, sign-up, nâng gói theo channel group (517415274) chưa kéo. Từ 23/11 GA4 đổi session timeout và loại referral đăng nhập, nên cột Sessions không so thẳng với tuần 15–21/11.</li>
+          <li><b>Google Ads:</b> report W48 chưa có generate cho test value-based (team chấm 02/12 theo value) và số GA4 theo nhóm nước.</li>
+          <li><b>Meta Ads:</b> chưa đo được sau đăng ký (generate 0 do credit 0). Test trang đích Clone_Ad02 (plan 21–27/11) không có trong report.</li>
+          <li><b>Shopify App:</b> Shopify App Ads mới có dữ liệu tới 26/11 (5 ngày); bản đầy đủ <span class="mono">Promer_Shopify_App_Report_Tuan_22-28_11_2026.html</span> chưa gửi; cohort 27–28/11 chưa đủ 3 ngày.</li>
+          <li><b>Meta Social:</b> tab Số reel (số từng reel) chưa có trong file; 2 reel nỗi đau merchant và đố vui đọc lại 2/12; reel Black Friday 27/11 không có trong report.</li>
           <li><b>YouTube organic:</b> tạm bỏ qua như tuần trước.</li>
-          <li><b>Email, Partnership, Insight user:</b> report W48 của Hằng.</li>
-          <li><b>Cách đo đổi trong tuần:</b> từ 23/11 GA4 đổi session timeout lên 1 giờ và loại referral đăng nhập Google/Microsoft. Khi kéo số cả tuần, cột Sessions không so thẳng với tuần 15–21/11.</li>
-          <li><b>Đã có câu trả lời:</b> Direct / Unassigned tăng từ 16/11 (câu hỏi ở báo cáo 15–21/11) là do bản update extension tự mở tab app.promer.ai 16–18/11; sign-up Direct/Unassigned là user extension, kênh paid và organic không bị lệch (ghi chú trong Promer Daily Control, 23/11).</li>
+          <li><b>Insight user:</b> report W48 chưa có phần ICP.</li>
         </ul>
       </div>
     </section>
@@ -685,10 +1063,12 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
     <section data-sid="method">
       <h2>Nguồn &amp; cách tính</h2>
       <ul class="plain">
-        <li><b>Số tạm tính 22–26/11</b>: sheet Promer Daily Control 2026 (<span class="mono">14sRZqaoN460lrq8P3EPvJFqJhk0FmkYzu18ZL0xsWjQ</span>), tab Weekly, đọc 27/11. Cột "Tuần này (CN→hôm qua)" = 22–26/11, "Cùng kỳ tuần trước" = 15–19/11, giờ VN. Nguồn trong sheet: GA4 517415274 (đã loại Vietnam và nguồn extension, impact, expu, cross-app), Search Console <span class="mono">sc-domain:promer.ai</span>, Google Ads (quy đổi 1₫ = 0.000038 USD), Meta Ads act 8478843415526188, Shopify Partner và GA4 listing (qua Promer_Keyword_Tracking), App Store Ads (extension Promer Ads Sync), Facebook / Instagram Graph API. Các mốc đổi cách đo lấy từ tab Config (ANNOTATIONS, SPIKE_DAYS).</li>
-        <li><b>Google Ads tạm tính</b>: sheet Promer - Google ads của Hằng, tab Dashboard, đọc 27/11: kỳ 23–27/11 so với 18–22/11, kênh SEM (Search), VND. Signup = <span class="mono">Signup_success_email</span> + <span class="mono">Signup_success_google</span>.</li>
-        <li><b>Task và thử nghiệm</b>: báo cáo tuần 15–21/11 (v7: bảng "Thử nghiệm tuần 22–28/11", plan đợt 3 Meta Ads, ưu tiên Shopify App); Promer GTM 2026 (<span class="mono">1N_c-GhHpAmUT2tMbCtQFi2ahJifF5k_K4-1V7i9YlZo</span>, tab Direction &amp; Planning, cột "Week: 23/11 - 29/11" và phần Next của Meta Social); [Promer] Product x Growth Changelog (<span class="mono">1Hl3hZYw8B9lXv0F8vyrUhnnXSKbyCCLmp4HjcaoM_dg</span>, tab Change Log, dòng 20–24/11). Đọc ngày 27/11.</li>
-        <li><b>Mốc tuần 15–21/11</b>: lấy nguyên số trong báo cáo tuần 15–21/11.</li>
+        <li><b>Google Ads, Email, Partnership, Insight user</b>: file "Report GG W48 (22-28.11)" của Hằng (phần A YouTube / Demand Gen, B Search, C Email, D Partnership, E Insight user). Đơn vị VND. Tuần trước theo report W47.</li>
+        <li><b>Meta Ads</b>: file "promer_meta_weekly_22_28_11_2026.html" của Vy, kéo 30/11: Meta Ads API act 8478843415526188 (ad set ADV-LAL, cấp ad, theo ngày, activity log, Creative test 2354928615319395; giờ VN), attribution 7 ngày click + 1 ngày xem. GA4 517415274 theo giờ PT, lọc theo tên ad của user đến lần đầu.</li>
+        <li><b>Shopify App</b>: file "Promer_Shopify_App_Tom_Tat_Tuan_22-28_11_2026.html" của Vy, ngày 30/11: GA4 app listing 494109069 (traffic thật, loại Impact và expu), GA4 webapp 517415274 theo shop (loại 26 store test, đếm ngày 0–2), Shopify App Ads BigQuery đồng bộ tới 26/11, changelog đọc 30/11. TB = 13/9–24/10.</li>
+        <li><b>Meta Social</b>: file "Promer Meta Social Report 23-29_11_2026", tab Báo cáo (IG số từng reel, FB trang Reels, số đọc 30/11; web GA4 22–28/11). Tuần T2→CN.</li>
+        <li><b>Số tổng, SEO, sign-up GA4 theo nguồn</b>: sheet Promer Daily Control 2026 (<span class="mono">14sRZqaoN460lrq8P3EPvJFqJhk0FmkYzu18ZL0xsWjQ</span>), tab Weekly, cột "Tuần 22/11–28/11", đọc 30/11. GA4 517415274 đã loại Vietnam và nguồn extension, impact, expu, cross-app; GSC <span class="mono">sc-domain:promer.ai</span>; mốc đổi cách đo theo tab Config.</li>
+        <li><b>Task và thử nghiệm</b>: báo cáo tuần 15–21/11 (bảng "Thử nghiệm tuần 22–28/11"), Promer GTM 2026 (<span class="mono">1N_c-GhHpAmUT2tMbCtQFi2ahJifF5k_K4-1V7i9YlZo</span>, cột "Week: 23/11 - 29/11"), [Promer] Product x Growth Changelog (<span class="mono">1Hl3hZYw8B9lXv0F8vyrUhnnXSKbyCCLmp4HjcaoM_dg</span>, tab Change Log, đọc lại 30/11).</li>
       </ul>
     </section>
   </div>
@@ -698,7 +1078,8 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
     <section data-sid="changelog">
       <h2>Changelog</h2>
       <ul class="changelog plain">
-        <li><span class="mono">2026-11-27</span> · v1, bản nháp tuần 22–28/11, dựng khi tuần chưa kết thúc. Có: số tạm tính 22–26/11 so với cùng kỳ (Promer Daily Control) và Search 23–27/11 theo campaign (dashboard Google Ads của Hằng); 24 task của tuần kèm mốc tuần 15–21/11; lịch mốc đã hẹn tới 7/12; Email, Partnership, Insight user theo GTM. Bảng GA4 theo kênh, chart, deck SEO và report từng kênh làm khi có số cả tuần.</li>
+        <li><span class="mono">2026-11-30</span> · v2, làm lại theo report cả tuần của team: Google Ads từ report W48 của Hằng (Search và YouTube, Sign Up theo ngày, nhóm campaign, keyword, nước, test value-based và paywall, tệp / creative / quốc gia YouTube, việc tiếp theo); Meta Ads từ report tuần của Vy (phễu, theo ad, chi tiêu theo ngày, Clone_Ad02, thay đổi trong tuần, bài học, việc tiếp theo); Shopify App từ bản tóm tắt 22–28/11 (5 chỉ số, funnel, visit theo nguồn, 3 điểm chính, funnel paid và 4 giả thuyết, T15 và T18, ưu tiên 29/11–5/12); Meta Social từ report 23–29/11. Email, Partnership, Insight user theo phần C, D, E của report W48. Tổng quan đổi sang số cả tuần theo kênh (bỏ số tạm tính 22–26/11), thêm Điểm chính, kết quả 24 task, bảng thử nghiệm tuần 29/11–5/12. SEO cập nhật số cả tuần từ Daily Control, deck chưa làm.</li>
+        <li><span class="mono">2026-11-27</span> · v1, bản nháp tuần 22–28/11, dựng khi tuần chưa kết thúc: số tạm tính 22–26/11 (Promer Daily Control) và Search 23–27/11 (dashboard Google Ads của Hằng); 24 task của tuần kèm mốc tuần 15–21/11; lịch mốc đã hẹn tới 7/12.</li>
       </ul>
     </section>
   </div>
@@ -722,8 +1103,23 @@ tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <script>
-/* ---------- chart data: bản v1 chưa có chart, thêm khi có số cả tuần ---------- */
-const CHARTS={};
+/* ---------- chart data (all numbers from the tables in this page) ---------- */
+const CHARTS={
+  signupSource:{type:'barh',title:'Sign-up web theo nguồn',sub:'GA4 qua Promer Daily Control · 22–28/11 so với 15–21/11',
+    cats:['Organic Search + AI','Paid Search (Google Ads)','Paid Social (Meta Ads)','Nguồn khác'],
+    series:[{name:'22–28/11',c:'--s1',v:[66,36,12,129]},{name:'15–21/11',c:'--prev',v:[42,126,22,219]}],
+    notes:{'Nguồn khác':'15–21/11 có đợt extension tự mở tab app (16–18/11)'}},
+  gadsDaily:{type:'line',title:'Sign Up Search theo ngày · 22–28/11 so với 15–21/11',sub:'Google Ads, report W48 (tuần này) và W47 (tuần trước) của Hằng',labels:['CN','T2','T3','T4','T5','T6','T7'],
+    series:[{name:'22–28/11',c:'--s1',v:[13,5,6,10,5,2,9]},{name:'15–21/11',c:'--s2',v:[6,26,29,30,13,11,20]}]},
+  metaSpend:{type:'barh',title:'Chi tiêu Meta Ads theo nhóm ad (USD)',sub:'ad set ADV-LAL · 22–28/11 so với 15–21/11, report tuần của Vy',
+    cats:['Clone_Ad02','4 video test','Clone_Ad01 + ad cũ'],
+    series:[{name:'22–28/11',c:'--s1',v:[171.47,174.07,50.86]},{name:'15–21/11',c:'--prev',v:[431.19,0,57.23]}]},
+  shopSources:{type:'barh',title:'Visit listing theo nguồn',sub:'GA4 app listing, traffic thật · 22–28/11 so với 15–21/11',
+    cats:['Direct / unknown','Search organic','Cross App','Search Ads · roposo','Search Ads · keyword khác','Category (ads + organic)','Khác'],
+    series:[{name:'22–28/11',c:'--s1',v:[109,47,47,42,38,30,16]},{name:'15–21/11',c:'--prev',v:[154,48,56,59,35,59,23]}]},
+  shopCohort:{type:'cols',title:'Shop mới bấm nâng cấp trong 3 ngày đầu, theo cohort ngày cài',sub:'GA4 webapp, theo shop · bản tóm tắt Shopify App của Vy',c:'--s2',
+    labels:['1–7/11','8–14/11','18–21/11','22–25/11','26–28/11'],v:[22.8,9.7,14.3,10.9,2.8],fmt:v=>v.toFixed(1)+'%'}
+};
 
 /* ---------- tiny SVG chart kit ---------- */
 (function(){
