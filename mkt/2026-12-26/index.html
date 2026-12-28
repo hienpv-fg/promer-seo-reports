@@ -1,0 +1,1015 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Promer · MKT Report · tuần 20–26/12/2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F7F7F9; --surface:#FFFFFF; --ink:#0B0B12; --ink-2:#4A4A57; --muted:#8A8A98;
+  --line:#E6E6EC; --accent:#5B4BF0; --accent-soft:#EEEBFF; --warn:#B45309; --warn-soft:#FEF3C7;
+  --hover:rgba(91,75,240,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E0E14; --surface:#16161F; --ink:#ECECF2; --ink-2:#B4B4C2; --muted:#7C7C8C;
+    --line:#2A2A36; --accent:#8B7FFF; --accent-soft:#25214A; --warn:#F5B65A; --warn-soft:#3A2A10;
+    --hover:rgba(139,127,255,.08);color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E0E14; --surface:#16161F; --ink:#ECECF2; --ink-2:#B4B4C2; --muted:#7C7C8C;
+  --line:#2A2A36; --accent:#8B7FFF; --accent-soft:#25214A; --warn:#F5B65A; --warn-soft:#3A2A10;
+  --hover:rgba(139,127,255,.08);color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+a{color:var(--accent)}
+.layout{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100vh}
+aside{border-right:1px solid var(--line);padding:24px 18px;position:sticky;top:0;height:100vh;overflow:auto;background:var(--surface)}
+.brand{font-weight:700;font-size:15px;margin-bottom:2px}
+.brand-sub{color:var(--muted);font-size:12px;margin-bottom:22px}
+.nav-h{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:18px 0 6px}
+nav a{display:block;padding:5px 8px;border-radius:6px;color:var(--ink-2);text-decoration:none;font-size:14px}
+nav a:hover{background:var(--hover);color:var(--ink)}
+nav a.cur{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.arch{font-size:13px}
+main{padding-block:28px 120px;padding-left:max(40px,env(safe-area-inset-left,0px));padding-right:max(40px,env(safe-area-inset-right,0px));max-width:1480px;min-width:0}
+.topbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:8px}
+.eyebrow{font-size:12px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:28px;line-height:1.25;margin:4px 0 6px}
+.period{color:var(--ink-2);font-size:14px}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:6px 12px;border-radius:8px;cursor:pointer}
+button:hover{border-color:var(--accent);color:var(--accent)}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+button.primary:hover{opacity:.9;color:#fff}
+.badge{display:inline-block;min-width:18px;padding:0 6px;border-radius:9px;background:var(--accent);color:#fff;font-size:11px;line-height:18px;text-align:center;margin-left:4px}
+h2{font-size:20px;margin:0 0 4px}
+h3{font-size:15px;margin:14px 0 6px}
+.chan-owner{font-size:13px;color:var(--muted);margin-bottom:10px}
+.chip{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;background:var(--accent-soft);color:var(--accent);margin-right:4px;font-weight:500}
+.chip.gray{background:var(--line);color:var(--ink-2)}
+.chip.warn{background:var(--warn-soft);color:var(--warn)}
+.block{margin:34px 0 0}
+[data-sid]{position:relative}
+[data-sid]+[data-sid]{margin-top:28px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.card h4{margin:0 0 6px;font-size:15px;line-height:1.35}
+.card .big{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}
+.card .lbl{font-size:12px;color:var(--muted);margin-bottom:6px}
+.card ul{margin:6px 0 0;padding-left:18px;color:var(--ink-2);font-size:14px}
+.card ul li{margin:2px 0}
+.tbl-wrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;white-space:nowrap}
+th{font-weight:600;color:var(--ink-2);font-size:12px;background:var(--bg)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+td .prev{color:var(--muted);font-size:12px}
+tr:last-child td{border-bottom:none}
+.note{font-size:13px;color:var(--ink-2);margin-top:8px}
+.note b{color:var(--ink)}
+.missing{border:1px dashed var(--warn);background:var(--warn-soft);border-radius:12px;padding:12px 16px;font-size:14px}
+.missing b{color:var(--warn)}
+ul.plain{margin:6px 0;padding-left:20px}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:8px;font-size:13px;opacity:0;transition:opacity .2s;z-index:80;pointer-events:none}
+#toast.show{opacity:1}
+.changelog li{margin:4px 0;font-size:14px}
+/* insights as rows */
+.cards.ins{grid-template-columns:minmax(0,1fr);gap:0;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.cards.ins .card{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);column-gap:24px;border:none;border-radius:0;border-top:1px solid var(--line);background:none;padding:16px 18px}
+.cards.ins .card:first-child{border-top:none}
+.cards.ins .card h4{grid-column:1/-1;margin-bottom:8px}
+.cards.ins .card .big{grid-column:1;font-size:24px}
+.cards.ins .card .lbl{grid-column:1}
+.cards.ins .card ul{grid-column:2;grid-row:2/span 2;margin:0}
+@media (max-width:860px){.cards.ins .card{grid-template-columns:minmax(0,1fr)}.cards.ins .card ul{grid-column:1;grid-row:auto;margin-top:6px}}
+/* SEO funnel (motif of the SEO deck) */
+.fx{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:16px;align-items:start}
+.fun{padding:16px}
+.fun-legend{display:flex;flex-wrap:wrap;gap:16px;font-size:12px;font-weight:600;margin-bottom:12px}
+.fun-legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.fun-legend i.o{background:var(--accent)} .fun-legend i.a{background:var(--ink)}
+.frow+.frow{margin-top:12px}
+.frow{display:grid;grid-template-columns:132px minmax(0,1fr);align-items:center;gap:12px}
+.flab{text-align:right;line-height:1.25}
+.flab b{display:block;font-size:13.5px}
+.flab span{font-size:11px;color:var(--muted)}
+.fbar{margin:0 auto;display:flex;border-radius:8px;overflow:hidden;min-height:56px}
+.seg{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6px 8px;line-height:1.2;min-width:0}
+.seg b{font-size:20px;font-weight:700}
+.seg span{font-size:11px;opacity:.85}
+.seg em{font-style:normal;font-size:11px;color:var(--muted);margin-top:2px}
+.seg.o em,.seg.a em{color:inherit;opacity:.7}
+.seg.soft{background:var(--accent-soft);color:var(--ink)}
+.seg.o{background:var(--accent);color:#fff}
+.seg.a{background:var(--ink);color:var(--bg)}
+.seg.ol{background:color-mix(in srgb,var(--down) 12%,var(--surface));color:var(--down);box-shadow:inset 0 0 0 1.5px var(--down)}
+.seg.ol em{color:var(--down);opacity:.85}
+.fun-legend i.ol{background:color-mix(in srgb,var(--down) 15%,var(--surface));box-shadow:inset 0 0 0 1.5px var(--down)} .fun-legend i.z{background:var(--line)}
+.seg.z{background:var(--line);color:var(--ink-2)}
+.frate{margin:6px 0 6px 144px;text-align:center;font-size:12.5px;color:var(--ink-2)}
+.frate b{color:var(--ink)} .frate .ro b{color:var(--accent)}
+.frate .ro{color:var(--accent);font-weight:500} .frate .ra{color:var(--ink);font-weight:500}
+.frate s{color:var(--muted);margin-left:6px;text-decoration:none}
+
+.fside{display:flex;flex-direction:column;gap:10px}
+.fside .card{font-size:13.5px;line-height:1.55}
+.fside .warnc{background:var(--warn-soft);border-color:transparent}
+.fside .warnc b{color:var(--warn)}
+.src summary{cursor:pointer;font-size:12.5px;color:var(--ink-2)}
+.src .note{margin-top:6px}
+@media (max-width:860px){.fx{grid-template-columns:minmax(0,1fr)}.frow{grid-template-columns:96px minmax(0,1fr)}.frate{margin-left:108px}.fbar{width:100%!important}}
+/* week-over-week colour: up green, down red */
+:root{--up:#0F7B3E;--down:#C0262D}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--up:#4ADE80;--down:#F87171}}
+:root[data-theme="dark"]{--up:#4ADE80;--down:#F87171}
+.dv{font-weight:600}
+.dv.up{color:var(--up)} .dv.down{color:var(--down)}
+.chip.ok{background:color-mix(in srgb,var(--up) 14%,var(--surface));color:var(--up)}
+.chip.bad{background:color-mix(in srgb,var(--down) 12%,var(--surface));color:var(--down)}
+.tk-legend{margin:8px 0 4px}
+.tabs{display:flex;gap:2px;margin:2px 0 12px;border-bottom:1px solid var(--line)}
+.tabs button{border:none;border-bottom:2px solid transparent;border-radius:0;background:none;padding:8px 14px;color:var(--muted);font-weight:500;margin-bottom:-1px}
+.tabs button[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.tabp[hidden]{display:none}
+.tabs{flex-wrap:wrap}
+.ins-sum td{vertical-align:top}
+.ins-sum td:nth-child(4),.ins-sum td:nth-child(5){white-space:normal}
+.ins-sum td:nth-child(4){min-width:170px;max-width:220px}
+.ins-sum td:nth-child(5){min-width:360px}
+.ins-sum td.muted{color:var(--muted);font-size:12.5px}
+.ins-sum .chip{white-space:nowrap}
+.cards.ins .card{grid-template-columns:minmax(0,260px) minmax(0,1fr)}
+table.wrapnote{width:100%}
+table.wrapnote th:last-child,table.wrapnote td:last-child{white-space:normal;width:48%;min-width:220px}
+table.tk-next{table-layout:fixed;width:100%}
+table.tk-next th,table.tk-next td{white-space:normal;text-align:left;vertical-align:top}
+table.tk-next th:nth-child(1){width:16%}table.tk-next th:nth-child(2){width:38%}table.tk-next th:nth-child(3){width:20%}
+.tk-ch{margin:20px 0 8px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.cards.ins.tk .card .lbl .chip{margin-top:6px}
+.cards.ins.tk .card ul li b{color:var(--ink)}
+.dv i{font-style:normal;font-size:9px;margin-right:3px;vertical-align:1px}
+/* feedback comments */
+[data-sid]:hover{outline:1px solid color-mix(in srgb,var(--accent) 35%,transparent);outline-offset:6px;border-radius:6px}
+[data-sid].has-c{outline:1px solid color-mix(in srgb,var(--accent) 55%,transparent);outline-offset:6px;border-radius:6px}
+.cbtn{position:absolute;top:-2px;right:-2px;z-index:5;height:28px;min-width:28px;padding:0 8px;border-radius:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);font-size:13px;line-height:26px;opacity:0;transition:opacity .12s;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+[data-sid]:hover>.cbtn,.cbtn.on,.cbtn:focus-visible{opacity:1}
+.cbtn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.pop{position:absolute;z-index:70;width:380px;max-width:calc(100vw - 32px);background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.18);padding:14px;display:flex;flex-direction:column;gap:10px}
+.pop.drag{outline:2px dashed var(--accent);outline-offset:-6px}
+.pop .sidl{font-size:11px;color:var(--muted);font-family:"JetBrains Mono",monospace}
+.pop textarea,.pop input[type=text]{width:100%;font:inherit;font-size:14px;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--bg);color:var(--ink)}
+.pop textarea{min-height:84px;resize:vertical}
+.pop .row{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.pop .hint{font-size:11.5px;color:var(--muted)}
+.cm{border-left:2px solid var(--accent);padding:2px 0 2px 10px;font-size:13.5px}
+.cm .meta{font-size:11px;color:var(--muted);display:flex;justify-content:space-between;gap:8px}
+.cm .meta button{border:none;background:none;padding:0;color:var(--muted);font-size:11px}
+.cm .txt{white-space:pre-wrap;color:var(--ink)}
+.atts{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.atts:empty{display:none}
+.att{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:8px;padding:3px 6px;font-size:11.5px;max-width:100%;background:var(--bg)}
+.att img{width:44px;height:44px;object-fit:cover;border-radius:5px;display:block}
+.att a{display:flex;align-items:center;gap:6px;color:inherit;text-decoration:none}
+.cm .st{font-size:11px;color:var(--muted);margin-left:6px}
+.att span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:150px}
+.att button{border:none;background:none;padding:0 2px;color:var(--muted)}
+#panel{position:fixed;top:0;right:0;width:400px;max-width:100%;height:100%;background:var(--surface);border-left:1px solid var(--line);transform:translateX(100%);transition:transform .2s;z-index:80;display:flex;flex-direction:column}
+#panel.open{transform:none;box-shadow:-12px 0 32px rgba(0,0,0,.12)}
+#panel header{padding:16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:8px}
+#panel header input{flex:1;min-width:0;font:inherit;font-size:13px;border:1px solid var(--line);border-radius:8px;padding:6px 8px;background:var(--bg);color:var(--ink)}
+#plist{overflow:auto;padding:8px 16px;flex:1;display:flex;flex-direction:column;gap:14px}
+.pgrp .sid{font-size:11px;color:var(--accent);font-family:"JetBrains Mono",monospace;cursor:pointer;margin-bottom:4px}
+#panel footer{padding:12px 16px;border-top:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap}
+@media (max-width:860px){.cbtn{opacity:.9}}
+.deck{padding:0;overflow:hidden;aspect-ratio:16/9;max-width:100%}
+.deck iframe{display:block;width:100%;height:100%;border:0}
+/* meta ads blocks */
+.kpis5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:6px}
+.kpis5>div{background:var(--surface);padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.kpis5 b{font-size:24px;line-height:1.15;font-variant-numeric:tabular-nums}
+.kpis5 span{font-size:12px;color:var(--muted);line-height:1.35}
+.grid3{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:start}
+.grid3 th,.grid3 td{padding:8px 10px}
+.grid2+.tbl-wrap{margin-top:12px}
+.sub{font-size:11.5px;color:var(--muted);font-weight:400}
+.fmt{display:inline-block;font-size:10.5px;font-weight:600;border-radius:5px;padding:0 6px;margin-left:4px;vertical-align:1px}
+.fmt.v{background:var(--accent-soft);color:var(--accent)} .fmt.i{background:var(--line);color:var(--ink-2)}
+.adt td:nth-child(3){min-width:170px;font-variant-numeric:tabular-nums}
+.sbar{display:inline-block;height:8px;border-radius:4px;background:var(--accent);margin-right:8px;vertical-align:0;max-width:110px}
+.sbar.s{background:var(--muted)}
+.adt td:nth-child(3) .sbar{width:calc(var(--w,0) * 1px)}
+.tl{list-style:none;margin:6px 0 0;padding:0 0 0 18px;border-left:2px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.tl li{position:relative;font-size:14px;line-height:1.5;color:var(--ink-2)}
+.tl li::before{content:"";position:absolute;left:-24px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--surface);border:2px solid var(--accent)}
+.tl b{color:var(--ink);margin-right:6px}
+@media (max-width:860px){.kpis5{grid-template-columns:repeat(2,minmax(0,1fr))}.grid3{grid-template-columns:minmax(0,1fr)}}
+/* charts */
+.viz{--s1:#2a78d6;--s2:#eb6834;--s3:#1baf7a;--s4:#eda100;--prev:#bdbbb3;--grid:#e1e0d9;--axis:#c3c2b7;--tx:#52514e;--tx-m:#898781}
+@media (prefers-color-scheme: dark){:root:where(:not([data-theme="light"])) .viz{--s1:#3987e5;--s2:#d95926;--s3:#199e70;--s4:#c98500;--prev:#55554f;--grid:#2c2c2a;--axis:#383835;--tx:#c3c2b7;--tx-m:#898781}}
+:root[data-theme="dark"] .viz{--s1:#3987e5;--s2:#d95926;--s3:#199e70;--s4:#c98500;--prev:#55554f;--grid:#2c2c2a;--axis:#383835;--tx:#c3c2b7;--tx-m:#898781}
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px 10px;margin:10px 0}
+.chart-t{font-size:14px;font-weight:600;margin-bottom:2px}
+.chart-s{font-size:12px;color:var(--muted);margin-bottom:8px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--ink-2);margin-bottom:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart svg text{font-family:Inter,system-ui,sans-serif}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:12px}
+.grid2 .chart{margin:0}
+#tip{position:fixed;z-index:90;pointer-events:none;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.14);padding:8px 10px;font-size:12px;line-height:1.5;opacity:0;transition:opacity .08s;max-width:260px}
+#tip b{font-weight:600}
+#tip .sw{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px}
+@media (max-width:860px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  main{min-width:0;max-width:100%}
+  h1{font-size:22px}
+  .note,.chan-owner,.period,ul.plain,.card,h1,h2,h3{overflow-wrap:anywhere}
+  body{overflow-x:hidden}
+  aside{position:static;height:auto;border-right:none;border-bottom:1px solid var(--line);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+  main{padding-block:20px 100px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+}
+table.wrap th,table.wrap td{white-space:normal}table.wrap td:first-child{min-width:220px}
+/* v1 2026-11-28: interim rows and kpi markers */
+tr.grp td{background:var(--bg);color:var(--ink-2);font-size:12px;font-weight:600;padding-top:10px}
+.cmp{color:var(--muted);font-size:12px}
+.kpis5 .up{color:var(--up)} .kpis5 .down{color:var(--down)}
+@media (max-width:860px){table.interim td:first-child{white-space:normal;min-width:150px}table.interim th:last-child,table.interim td:last-child{min-width:180px}}</style>
+</head>
+<body>
+<div class="layout">
+<aside>
+  <div class="brand">Promer · MKT Report</div>
+  <div class="brand-sub">Báo cáo marketing theo kênh</div>
+  <div class="nav-h">Kỳ này</div>
+  <nav id="toc">
+    <a href="#overview">Tổng quan</a>
+    <a href="#insights">Điểm chính</a>
+    <a href="#tasks">Task → kết quả</a>
+    <a href="#seo">SEO &amp; AI Search</a>
+    <a href="#gads">Google Ads</a>
+    <a href="#meta-ads">Meta Ads</a>
+    <a href="#shopify">Shopify App</a>
+    <a href="#meta-social">Meta Social</a>
+    <a href="#youtube">YouTube</a>
+    <a href="#email">Email marketing</a>
+    <a href="#partnership">Partnership</a>
+    <a href="#user-insight">Insight user</a>
+    <a href="#gaps">Dữ liệu còn thiếu</a>
+    <a href="#method">Nguồn &amp; cách tính</a>
+    <a href="#changelog">Changelog</a>
+  </nav>
+  <div class="nav-h">Lưu trữ</div>
+  <nav class="arch">
+    <a class="cur" href="#">Tuần 20–26/12/2026</a>
+    <a href="../2026-12-12/">Tuần 6–12/12/2026</a>
+    <a href="../2026-12-05/">Tuần 29/11–5/12/2026</a>
+    <a href="../2026-11-28/">Tuần 22–28/11/2026</a>
+    <a href="../2026-11-21/">Tuần 15–21/11/2026</a>
+    <a href="../2026-11-14/">Tuần 8–14/11/2026</a>
+    <a href="../2026-11-07/">Tuần 1–7/11/2026</a>
+    <a href="../">Tất cả các tuần →</a>
+  </nav>
+</aside>
+
+<main id="report" data-report="mkt-2026-12-26" data-file="reports/mkt-hub/2026-12-26/index.html" data-api="https://script.google.com/macros/s/AKfycbyYfYKow93G7q5pjY9P8IG69jdNWe7QHxmPP-L_JLiV11_h6Wq1EaOz9WarqLVb89JsuQ/exec">
+  <div class="topbar">
+    <div class="eyebrow">Báo cáo tuần · v1</div>
+    <div class="btns">
+      <button id="bCopyAll">Copy md toàn bộ</button>
+      <button id="bPanel" class="primary">Comment <span class="badge" id="cCount">0</span></button>
+    </div>
+  </div>
+  <h1>Marketing Promer · tuần 20–26/12/2026</h1>
+  <div class="period">So với tuần 13–19/12/2026. Rê chuột vào một khối rồi bấm 💬 để góp ý, có thể dán ảnh hoặc đính kèm file. Góp ý được lưu chung, mọi người mở report đều thấy.</div>
+
+  <!-- OVERVIEW -->
+  <div class="block" id="overview">
+    <section data-sid="overview-table">
+      <h2>Tổng quan theo kênh</h2>
+      <div class="tabs" role="tablist"><button data-tab="web" aria-selected="true">Theo kênh</button><button data-tab="shopify" aria-selected="false">Shopify App</button></div>
+      <div class="tabp" data-tab="web" data-label="Theo kênh">
+      <div class="chan-owner">Số cả tuần 20–26/12 theo report của từng kênh; SEO và Meta Social là sign-up GA4. Số trong ngoặc là tuần 13–19/12.</div>
+      <div class="tbl-wrap"><table><thead><tr><th>Kênh</th><th class="n">Phụ trách</th><th class="n">Chi phí</th><th class="n">Kết quả chính</th><th class="n">Chi phí mỗi kết quả</th><th class="n">Paid</th></tr></thead><tbody>
+<tr><td>SEO · Organic Search + AI</td><td class="">Hiền</td><td class="n">–</td><td class="n">35 sign-up <span class="prev">(51)</span></td><td class="n">–</td><td class="n">–</td></tr>
+<tr><td>Google Ads · Search</td><td class="">Hằng</td><td class="n">–</td><td class="n">tạm dừng từ 11/12; chưa có report tuần</td><td class="n">–</td><td class="n">–</td></tr>
+<tr><td>Google Ads · YouTube</td><td class="">Hằng</td><td class="n">–</td><td class="n">tạm dừng từ 2/12</td><td class="n">–</td><td class="n">–</td></tr>
+<tr><td>Meta Ads</td><td class="">Growth</td><td class="n">–</td><td class="n">chưa chạy; workplan: bắt đầu chạy 4/1/2027</td><td class="n">–</td><td class="n">–</td></tr>
+<tr><td>Shopify App</td><td class="">Vy, Na</td><td class="n">–</td><td class="n">chưa có report tuần; Shopify Ads chỉnh 17–25/12</td><td class="n">–</td><td class="n">–</td></tr>
+<tr><td>Meta Social</td><td class="">Long, Vy</td><td class="n">–</td><td class="n">0 sign-up <span class="prev">(0)</span></td><td class="n">–</td><td class="n">–</td></tr>
+</tbody></table></div>
+      <div class="note">Cách đọc: tăng tô xanh, giảm tô đỏ. Kết quả chính: SEO và Meta Social là sign-up GA4 (Organic Search + AI Assistant, Organic Social).<br>
+      Tuần này các kênh trả tiền vẫn dừng: Google Ads tạm dừng hết từ 11/12 chờ luồng onboarding V2; Meta Ads chưa chạy lại (Growth đang làm luồng onboard mới, dự kiến chạy 4/1/2027); YouTube Ads tạm dừng từ 2/12. Tuần này có Giáng sinh.</div>
+      <div class="chart viz" data-chart="signupSource"></div>
+      <div class="note">Cách đọc: sign-up web theo GA4 (517415274), cùng cách lọc với Promer Daily Control: loại Vietnam và nguồn extension, impact, expu. Sign-up = event app cũ + <span class="mono">sign_up</span> app mới (apps.promer.ai). Trong 94 sign-up có 48 từ app mới: Organic Search 29, Direct 12, AI Assistant 6, Unassigned 1. Paid (nâng gói + purchase) 7 người (16), đều Direct hoặc Unassigned: tracking app mới chưa gán được nguồn.</div>
+      </div>
+      <div class="tabp" data-tab="shopify" data-label="Shopify App" hidden>
+      <div class="chan-owner">Chưa có bản tóm tắt Shopify App tuần 20–26/12 của Vy, nên tab này chưa có số. Thay đổi Shopify Ads trong tuần (Changelog, Na) ở mục <a href="#shopify">Shopify App</a>.</div>
+      </div>
+    </section>
+  </div>
+
+  <!-- INSIGHTS -->
+  <div class="block" id="insights">
+    <section data-sid="insights">
+      <h2>Điểm chính tuần này</h2>
+      <div class="chan-owner">Chỉ ghi số đo được. Nguyên nhân chưa chứng minh được ghi là nhận định.</div>
+      <div class="tabs" role="tablist" data-group="ins"><button data-tab="all" aria-selected="true">Tổng</button><button data-tab="seo" aria-selected="false">SEO</button><button data-tab="meta" aria-selected="false">Meta Ads</button><button data-tab="social" aria-selected="false">Meta Social</button><button data-tab="shop" aria-selected="false">Shopify App</button></div>
+      <div class="tabp" data-group="ins" data-tab="all" data-label="Tổng"><div class="tbl-wrap"><table class="ins-sum"><thead><tr><th>Kênh</th><th>Phụ trách</th><th class="n">Số chính</th><th>Đo gì (tuần trước)</th><th>Điểm chính</th><th>Xu hướng</th></tr></thead><tbody>
+<tr><td><a href="#seo">SEO</a></td><td>Hiền</td><td class="n"><b>485</b></td><td class="muted">click GSC (629)</td><td>Click giảm tuần thứ 4 liên tiếp (930 → 804 → 629 → 485). Nhận định: hết mùa Black Friday và tuần Giáng sinh (Google Trends năm ngoái cũng giảm 25–36%), cộng core update 2–18/12. Sign-up Organic + AI 51 → 35, giảm theo lượt vào; tỷ lệ vẫn khoảng 5 sign-up / 100 lượt vào.</td><td><span class="chip bad">giảm</span></td></tr>
+<tr><td><a href="#gads">Google Ads · Search</a></td><td>Hằng</td><td class="n"><b>–</b></td><td class="muted">chưa có report</td><td>Tạm dừng toàn bộ camp từ 11/12 chờ luồng onboarding V2. GA4 Paid Search: 1 session (1), 0 sign-up (0).</td><td><span class="chip gray">tạm dừng</span></td></tr>
+<tr><td><a href="#" class="ins-go" data-go="meta">Meta Ads</a></td><td>Growth</td><td class="n"><b>2/9</b></td><td class="muted">việc xong trong workplan</td><td>Đã chốt hướng campaign (18/12) và brief luồng onboard (24/12). Đang làm 12 video chọn 6, Product làm luồng onboard cho paid đến 31/12. Set-up ads 31/12, bắt đầu chạy 4/1.</td><td><span class="chip gray">chưa chạy</span></td></tr>
+<tr><td><a href="#" class="ins-go" data-go="shop">Shopify App</a></td><td>Vy, Na</td><td class="n"><b>1.3</b></td><td class="muted">install từ ads / ngày, 10–24/12 (T10: 8.4)</td><td>Na ghi lý do: chủ yếu do cắt click. 17–21/12 thử đẩy install lại chưa ra install; 25/12 mở lại volume ra toàn cầu, chấp nhận lỗ để có install cho V2.</td><td><span class="chip gray">chưa đo được</span></td></tr>
+<tr><td><a href="#" class="ins-go" data-go="social">Meta Social</a></td><td>Long, Vy</td><td class="n"><b>510</b></td><td class="muted">view Facebook (3,204)</td><td>4 reel (6), tuần team dồn sức set up social ads. Reel cảm xúc giữ người xem IG 26.5s, cao nhất tuần. Link riêng từng reel 6 session (1), 0 sign-up.</td><td><span class="chip bad">giảm</span></td></tr>
+</tbody></table></div><div class="note">Cách đọc: bấm tên kênh hoặc tab bên trên để xem chi tiết. Số trong ngoặc là tuần 13–19/12. YouTube Ads tạm dừng từ 2/12 nên không có dòng riêng.</div></div>
+      <div class="tabp" data-group="ins" data-tab="seo" data-label="SEO" hidden><div class="cards ins"><div class="card"><h4>Click Google giảm tuần thứ 4 liên tiếp</h4><div class="big">485</div><div class="lbl">click GSC (629)</div><ul><li>Nhận định, có bằng chứng: mùa vụ. black-friday-ad-examples 110 → 4 click (2 tuần cuối T11 so với 2 tuần gần nhất). Google Trends năm ngoái giảm 25–36% tuần Giáng sinh, hồi khoảng 18–24/01.</li><li>Nhận định: core update 2–18/12. ai-in-advertising-examples vị trí 10.8 → 23.7, /ad-prompt 5.6 → 8.3.</li></ul></div>
+<div class="card"><h4>Sign-up giảm theo lượt vào, tỷ lệ giữ nguyên</h4><div class="big">35</div><div class="lbl">sign-up Organic + AI, cách lọc Daily Control (51)</div><ul><li>Lượt vào từ Google + Bing 886 → 659 (−26%). Khoảng 5 sign-up / 100 lượt vào, như tuần trước.</li><li>Trang chủ mất nhiều nhất: lượt vào từ Google 87 → 38, Vietnam 21 → 4, India 13 → 4.</li></ul></div>
+<div class="card"><h4>Việc team đã làm cho từng lý do</h4><div class="big">16</div><div class="lbl">landing page làm lại 25/12, giữ URL</div><ul><li>Core update: viết lại nội dung 16 trang (25/12), tối ưu 3 bài tụt vị trí (28/12). Đo lại 22/01 và 25/01.</li><li>Mùa vụ: bài mới valentines-day-ad-examples (21/12). Đo lại 18/01.</li></ul></div></div></div>
+      <div class="tabp" data-group="ins" data-tab="meta" data-label="Meta Ads" hidden><div class="cards ins"><div class="card"><h4>Workplan chạy lại Meta Ads: 2/9 việc xong</h4><div class="big">4/1</div><div class="lbl">ngày dự kiến bắt đầu chạy ads (workplan Growth)</div><ul><li>Xong: chốt hướng plan, audience, message (18/12); Growth brief luồng onboard (24/12).</li><li>Đang làm: 12 video chọn 6 (đến 31/12); Product làm luồng onboard cho paid (đến 31/12); tracking customer.io + V2 + GTM (28–29/12); media plan + top-up ngân sách (29/12).</li></ul></div></div></div>
+      <div class="tabp" data-group="ins" data-tab="social" data-label="Meta Social" hidden><div class="cards ins"><div class="card"><h4>Tuần ưu tiên set up social ads, organic chậm lại</h4><div class="big">4</div><div class="lbl">reel (6)</div><ul><li>View FB 510 (3,204), view IG 746 (5,619). 0 reel vượt 1,000 view FB (1).</li><li>Pinocchio 281 view FB, chiếm 55% view FB cả tuần.</li></ul></div>
+<div class="card"><h4>Reel cảm xúc giữ người xem IG lâu nhất</h4><div class="big">26.5s</div><div class="lbl">xem TB IG, "To everyone secretly building a business" (video 107s)</div><ul><li>Reel 26/12 cùng kiểu: 23.6s. Cả tuần trước cao nhất 22.6s.</li><li>Trên FB 2 reel này chỉ 74 và 73 view; team sẽ cắt bản 20–30s cho FB.</li></ul></div>
+<div class="card"><h4>Link riêng từng reel ra 6 session, chưa có sign-up</h4><div class="big">6</div><div class="lbl">session web từ link organic FB + IG (1)</div><ul><li>Đều từ link riêng trên FB; link bio chưa ghi nhận session.</li><li>GA4 Organic Social cả kênh: 28 session (43), 0 sign-up (0).</li></ul></div></div></div>
+      <div class="tabp" data-group="ins" data-tab="shop" data-label="Shopify App" hidden><div class="cards ins"><div class="card"><h4>Install từ Shopify Ads gần như dừng; mở lại volume 25/12</h4><div class="big">1.3</div><div class="lbl">install từ ads / ngày 10–24/12 (T10: 8.4/ngày), Changelog</div><ul><li>Na ghi: chủ yếu do cắt click; 17/12 giá gợi ý đã tăng vượt bid.</li><li>25/12: mở 51528 [ads]+[ad] ra toàn cầu, tạo 93089 Sales Channels PaidPlans, chấp nhận lỗ để có install cho V2.</li></ul></div></div></div>
+    </section>
+  </div>
+
+  <!-- TASKS -->
+  <div class="block" id="tasks">
+    <section data-sid="tasks-done">
+      <h2>Task đã làm → chỉ số sau đó</h2>
+      <div class="chan-owner">Task lấy từ worklog SEO, workplan Growth (Report growth), [Promer] Product x Growth Changelog và cột "Week: 21/12 - 27/12" của <b>Promer GTM 2026</b>, đối chiếu report từng kênh tuần 20–26/12. Tuần 13–19/12 không có báo cáo MKT.</div>
+      <div class="tk-legend"><span class="chip ok">có tín hiệu tốt</span><span class="chip bad">chưa đạt</span><span class="chip warn">chưa đủ ngày</span><span class="chip gray">chưa đo được</span></div>
+      <div class="tabs" role="tablist" data-group="tk"><button data-tab="seo" aria-selected="true">SEO (4)</button><button data-tab="meta" aria-selected="false">Meta Ads (2)</button><button data-tab="shop" aria-selected="false">Shopify App (4)</button><button data-tab="social" aria-selected="false">Meta Social (4)</button></div>
+      <div class="tabp" data-group="tk" data-tab="seo" data-label="SEO">
+<h3 class="tk-ch">SEO <span class="chip">Hiền</span></h3>
+<div class="cards ins tk"><div class="card"><h4>Nút "Clone" trên từng ad ở Winning Ad Library (21/12)</h4><div class="big">10</div><div class="lbl">người bấm Clone → 2 sign-up · <span class="chip warn">chưa đủ ngày</span></div><ul><li><b>Vì sao:</b> tăng sign-up từ Library.</li><li><b>Sau đó:</b> mới chạy 7 ngày, chưa đủ dữ liệu để kết luận; 2 người đăng ký chưa tạo ad. Đo lại 18/01.</li></ul></div>
+<div class="card"><h4>Viết lại nội dung 16 landing page trên CMS, giữ URL (25/12)</h4><div class="big">1.7</div><div class="lbl">sign-up / ngày nhóm 16 trang (1.6) · <span class="chip warn">chưa đủ ngày</span></div><ul><li><b>Vì sao:</b> nội dung cũ không hợp với Google core update.</li><li><b>Sau đó:</b> mới 3 ngày. Đo lại 22/01.</li></ul></div>
+<div class="card"><h4>Bài mới valentines-day-ad-examples (21/12)</h4><div class="big">1</div><div class="lbl">click GSC tuần đầu · <span class="chip warn">chưa đủ ngày</span></div><ul><li><b>Vì sao:</b> đón mùa Valentine: "valentine's day ads" lên khoảng 2,900 lượt tìm/tháng vào tháng 2.</li><li><b>Sau đó:</b> đo lại 18/01.</li></ul></div>
+<div class="card"><h4>Gỡ link AI Ad Spy ở 4 bài blog (22/12)</h4><div class="big">4</div><div class="lbl">bài đã sửa · <span class="chip gray">chưa đo được</span></div><ul><li><b>Vì sao:</b> AI Ad Spy chưa có trên app V2.</li><li><b>Sau đó:</b> đo lại 19/01.</li></ul></div></div></div>
+<div class="tabp" data-group="tk" data-tab="meta" data-label="Meta Ads" hidden>
+<h3 class="tk-ch">Meta Ads <span class="chip">Growth</span></h3>
+<div class="cards ins tk"><div class="card"><h4>Chốt định hướng plan, audience, message của campaign</h4><div class="big">18/12</div><div class="lbl">xong · <span class="chip ok">đã làm</span></div><ul><li><b>Vì sao:</b> chuẩn bị chạy lại Meta Ads cùng luồng onboard mới.</li><li><b>Sau đó:</b> đang sản xuất 12 video, chọn 6 để chạy (đến 31/12).</li></ul></div>
+<div class="card"><h4>Growth brief luồng onboard</h4><div class="big">24/12</div><div class="lbl">xong · <span class="chip ok">đã làm</span></div><ul><li><b>Vì sao:</b> luồng onboard mới cho người dùng từ ads.</li><li><b>Sau đó:</b> Product triển khai luồng onboard cho paid đến 31/12.</li></ul></div></div></div>
+<div class="tabp" data-group="tk" data-tab="shop" data-label="Shopify App" hidden>
+<h3 class="tk-ch">Shopify App <span class="chip">Na</span></h3>
+<div class="cards ins tk"><div class="card"><h4>Đẩy install lại (17/12): tạo 92193, bật lại 65063 cap $20, hạ bid 91636</h4><div class="big">0</div><div class="lbl">install từ 65063, 17–21/12 ($84, 18 click) · <span class="chip bad">chưa đạt</span></div><ul><li><b>Vì sao:</b> có lại install sau khi ads gần như ngừng phân phối.</li><li><b>Sau đó:</b> 21/12 pause 65063: chiếm 83% spend 19–21/12, 0 install.</li></ul></div>
+<div class="card"><h4>Pause 4 ad theo rule review và 1 ad sai intent (19/12)</h4><div class="big">5</div><div class="lbl">ad tắt · <span class="chip warn">chưa đủ ngày</span></div><ul><li><b>Vì sao:</b> bắt đầu đo halo khi tắt Dropship, bỏ ad không phân phối.</li><li><b>Sau đó:</b> đo halo 19/12–2/1.</li></ul></div>
+<div class="card"><h4>Viết lại phần Pricing listing (EN) theo bảng giá V2 (19/12)</h4><div class="big">–</div><div class="lbl"><span class="chip gray">chưa đo được</span></div><ul><li><b>Vì sao:</b> tăng Add App rate và paid/install; listing cũ lệch bảng giá gốc.</li><li><b>Sau đó:</b> chưa có số tuần.</li></ul></div>
+<div class="card"><h4>Mở lại volume đợt 1 (25/12): 51528 ra toàn cầu, tạo 93089</h4><div class="big">1.3</div><div class="lbl">install từ ads / ngày 10–24/12 (T10: 8.4) · <span class="chip warn">chưa đủ ngày</span></div><ul><li><b>Vì sao:</b> tăng install từ store trả phí, chấp nhận lỗ để có install cho V2.</li><li><b>Sau đó:</b> mới 2 ngày.</li></ul></div></div></div>
+<div class="tabp" data-group="tk" data-tab="social" data-label="Meta Social" hidden>
+<h3 class="tk-ch">Meta Social <span class="chip">Long</span></h3>
+<div class="cards ins tk"><div class="card"><h4>Scale series cảnh phim kinh điển</h4><div class="big">82</div><div class="lbl">view FB reel "The first rule of Ad Club" (21/12) · <span class="chip bad">chưa đạt</span></div><ul><li><b>Vì sao:</b> cảnh phim ai cũng biết giúp merchant dừng lại xem.</li><li><b>Sau đó:</b> Ad Club 66 view IG, xem TB 4.8s. Tuần trước Forrest 1,169 view FB. Team: lần tới chọn cảnh có câu thoại ai cũng nhớ.</li></ul></div>
+<div class="card"><h4>Reel cảm xúc và cổ tích mùa Christmas</h4><div class="big">26.5s</div><div class="lbl">xem TB IG cao nhất tuần · <span class="chip ok">có tín hiệu tốt</span></div><ul><li><b>Vì sao:</b> nói đúng nỗi lòng người làm shop thì họ ở lại xem.</li><li><b>Sau đó:</b> Pinocchio 281 view FB (55% view FB tuần). Reel cảm xúc trên FB cần bản ngắn.</li></ul></div>
+<div class="card"><h4>Gắn link riêng cho mọi reel</h4><div class="big">6</div><div class="lbl">session web (1), 0 sign-up · <span class="chip warn">chưa đủ ngày</span></div><ul><li><b>Vì sao:</b> biết reel nào đẩy người sang web.</li><li><b>Sau đó:</b> đều từ link riêng trên FB; link bio chưa ghi nhận session.</li></ul></div>
+<div class="card"><h4>Phối hợp set up social ads</h4><div class="big">4</div><div class="lbl">reel organic (6) · <span class="chip gray">đang làm</span></div><ul><li><b>Vì sao:</b> ưu tiên chính của tuần.</li><li><b>Sau đó:</b> nhịp organic giảm từ 6 xuống 4 reel.</li></ul></div></div></div>
+
+    </section>
+
+    <section data-sid="tasks-next">
+      <h2>Thử nghiệm tuần 27/12–2/1 và chỉ số sẽ đo</h2>
+      <div class="chan-owner">Từ deck SEO, workplan Growth, report Meta Social 21/12–27/12, Changelog và cột "Week: 28/12 - 3/1" của GTM. Mỗi thử nghiệm có một mốc từ tuần này để báo cáo tuần sau so lại.</div>
+      <div class="tbl-wrap"><table class="tk-next"><thead><tr><th>Kênh · PIC</th><th>Thử nghiệm</th><th>Mục tiêu</th><th>Mốc tuần 20–26/12</th></tr></thead><tbody>
+<tr><td>SEO · Hiền</td><td>Viết lại title + mô tả trên Google cho bài shoe, perfume</td><td>tỷ lệ bấm (CTR)</td><td class="n">shoe 4.3%, perfume 7.1%</td></tr>
+<tr><td>SEO · Hiền</td><td>Xem CRO 16 trang mới, áp cách làm cho các landing page còn lại</td><td>sign-up</td><td class="n">/tools 8 sign-up/tuần; toàn site 4.7 sign-up / 100 lượt vào</td></tr>
+<tr><td>SEO · Hiền</td><td>Xem kết quả Google từ khoá "promer" ở Vietnam, India</td><td>lượt vào trang chủ</td><td class="n">38/tuần từ Google</td></tr>
+<tr><td>Growth</td><td>Hoàn thiện tracking luồng onboard mới: customer.io, tracking V2, GTM (28–29/12)</td><td>sự kiện bắn đủ</td><td class="n">–</td></tr>
+<tr><td>Growth</td><td>Media plan Meta + top-up ngân sách (29/12), set-up ads (31/12), bắt đầu chạy (4/1)</td><td>ads chạy đúng lịch</td><td class="n">GA4 Paid Social tuần này 0 session</td></tr>
+<tr><td>Growth</td><td>Luồng email customer.io cho luồng onboard mới và email cũ (30–31/12)</td><td>email gửi được</td><td class="n">chưa gửi email</td></tr>
+<tr><td>Product</td><td>Triển khai luồng onboard cho paid (đến 31/12)</td><td>luồng chạy trên app</td><td class="n">–</td></tr>
+<tr><td>Product · dev</td><td>Sửa tracking app mới để paid có nguồn kênh</td><td>paid theo kênh</td><td class="n">paid 7 người, đều Direct hoặc Unassigned</td></tr>
+<tr><td>Shopify Ads · Na</td><td>Đọc halo khi tắt Dropship (19/12–2/1) và đợt mở volume 25/12</td><td>install từ ads / ngày</td><td class="n">1.3/ngày (10–24/12)</td></tr>
+<tr><td>Meta Social · Long</td><td>2–3 reel streamer: hook ngắn, vào thẳng tình huống</td><td>view FB + IG sau 72h, xem TB</td><td class="n">reel 28/12: 686 view FB ngày đầu</td></tr>
+<tr><td>Meta Social · Long</td><td>Cắt 2 reel cảm xúc thành bản 20–30s cho FB</td><td>view FB, xem TB so với bản dài</td><td class="n">bản dài: 74 và 73 view FB</td></tr>
+<tr><td>Meta Social · Long</td><td>1–2 reel cảnh phim có câu thoại ai cũng nhớ hoặc cổ tích</td><td>view FB + IG, xem TB</td><td class="n">Pinocchio 281 view FB</td></tr>
+<tr><td>Meta Social · Long</td><td>Kiểm tra tracking link bio, gắn link riêng cho mọi reel</td><td>session + sign-up theo link</td><td class="n">6 session, 0 sign-up</td></tr>
+<tr><td>Meta Social · Long</td><td>Creative theo order team Ads, 5 video/batch; đề xuất reel Forrest</td><td>số batch; hook rate, CTR (team Ads đọc)</td><td class="n">Forrest 1,169 view FB, 2,192 view IG</td></tr>
+</tbody></table></div>
+      <div class="missing">Cột "Week: 28/12 - 3/1" trong GTM mới có nội dung ở dòng Meta Social. Chưa có next step của Google Ads (Hằng) và Shopify App (Vy).</div>
+      <h3>Mốc đã hẹn</h3>
+      <ul class="tl">
+        <li><b>T3 29/12</b>Growth: xong tracking luồng onboard mới, media plan Meta + top-up ngân sách.</li>
+        <li><b>T5 31/12</b>Product xong luồng onboard cho paid; xong 12 video, chọn 6; set-up Meta Ads.</li>
+        <li><b>T7 2/1</b>Shopify: hết đợt đo halo khi tắt Dropship.</li>
+        <li><b>T2 4/1</b>Bắt đầu chạy Meta Ads.</li>
+        <li><b>T2 18/1</b>SEO đo lại nút "Clone" và bài Valentine's.</li>
+        <li><b>T6 22/1</b>SEO đo lại 16 landing page.</li>
+        <li><b>T2 25/1</b>SEO đo lại 3 bài tối ưu sau core update.</li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- SEO -->
+  <div class="block" id="seo">
+    <section data-sid="seo-deck">
+      <h2>SEO &amp; AI Search</h2>
+      <div class="chan-owner"><span class="chip">Hiền</span> Deck SEO tuần 20–26/12/2026 (8 slide). Bấm vào slide hoặc dùng phím ← → để chuyển slide. <a href="seo/index.html" target="_blank" rel="noopener">Mở deck toàn màn hình ↗</a></div>
+      <div class="deck chart" data-md="**Deck SEO &amp; AI Search tuần 20–26/12/2026** (8 slide): trong report mkt/2026-12-26/seo/">
+        <iframe id="seoDeck" src="seo/index.html#1" title="Deck SEO &amp; AI Search tuần 20–26/12/2026" loading="lazy"></iframe>
+      </div>
+      <div class="tbl-wrap"><table><thead><tr><th>Chỉ số</th><th class="n">20–26/12</th></tr></thead><tbody>
+<tr><td>Click GSC</td><td class="n">485 <span class="prev">(629)</span></td></tr>
+<tr><td>Impressions GSC</td><td class="n">44,807 <span class="prev">(42,860)</span></td></tr>
+<tr><td>CTR GSC</td><td class="n">1.08% <span class="prev">(1.47%)</span></td></tr>
+<tr><td>Vị trí TB (thấp là tốt)</td><td class="n inv">9.6 <span class="prev">(9.2)</span></td></tr>
+<tr><td>Sign-up Organic Search + AI Assistant (GA4, cách lọc Daily Control, app cũ + app mới)</td><td class="n">35 <span class="prev">(51)</span></td></tr>
+<tr><td>click-to-webapp Organic Search (deck)</td><td class="n">63 <span class="prev">(92)</span></td></tr>
+</tbody></table></div>
+      <div class="note">Comment ở khối này sẽ tự ghi kèm số slide đang mở. click-to-webapp tuần trước gồm 13/12, khi GTM chưa sửa. Deck không loại Vietnam nên sign-up trong deck (Organic 31, AI 6) khác số ở bảng tổng quan.</div>
+    </section>
+  </div>
+
+  <!-- GOOGLE ADS -->
+  <div class="block" id="gads">
+    <section data-sid="gads-kpi">
+      <h2>Google Ads</h2>
+      <div class="chan-owner"><span class="chip">Hằng</span> Chưa có report Google Ads tuần 20–26/12. Theo report W50, toàn bộ camp tạm dừng từ 11/12 chờ luồng onboarding V2; YouTube Ads tạm dừng từ 2/12.</div>
+      <ul class="plain">
+        <li><b>GA4 Paid Search</b> (cách lọc Daily Control) 20–26/12: 1 session (1), 0 sign-up (0).</li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- META ADS -->
+  <div class="block" id="meta-ads">
+    <section data-sid="meta-ads-kpi">
+      <h2>Meta Ads</h2>
+      <div class="chan-owner"><span class="chip">Growth</span> Chưa chạy ads tuần 20–26/12. Nguồn: file "Report growth" (workplan luồng onboard mới và chạy Meta Ads), đọc 28/12. Tiến độ 2/9 việc xong.</div>
+      <div class="tbl-wrap"><table class="wrap"><thead><tr><th>Việc</th><th class="n">PIC</th><th class="n">Thời gian</th><th class="n">Trạng thái</th></tr></thead><tbody>
+<tr><td>Chốt định hướng plan, audience và message của campaign</td><td class="">Growth + Creative</td><td class="">đến 18/12</td><td class=""><span class="chip ok">Xong</span></td></tr>
+<tr><td>Research, brief và sản xuất video: 12 video, chọn 6 tốt nhất để chạy</td><td class="">Growth + Creative</td><td class="">21–31/12</td><td class=""><span class="chip warn">Đang làm</span></td></tr>
+<tr><td>Growth brief luồng onboard</td><td class="">Growth</td><td class="">17–24/12</td><td class=""><span class="chip ok">Xong</span></td></tr>
+<tr><td>Product triển khai luồng onboard cho paid</td><td class="">Product</td><td class="">24–31/12</td><td class=""><span class="chip warn">Đang làm</span></td></tr>
+<tr><td>Hoàn thiện tracking luồng onboard mới: bắn thêm sự kiện lên customer.io, gắn lại tracking theo V2, gắn lại GTM</td><td class="">Growth</td><td class="">28–29/12</td><td class=""><span class="chip warn">Đang làm</span></td></tr>
+<tr><td>Hoàn thiện media plan Meta + top-up ngân sách</td><td class="">Growth</td><td class="">29/12</td><td class=""><span class="chip warn">Đang làm</span></td></tr>
+<tr><td>Set-up ads</td><td class="">Growth</td><td class="">31/12</td><td class=""><span class="chip gray">Chưa bắt đầu</span></td></tr>
+<tr><td>Bắt đầu chạy ads</td><td class="">Growth</td><td class="">4/1/2027</td><td class=""><span class="chip gray">Chưa bắt đầu</span></td></tr>
+<tr><td>Luồng email marketing trên customer.io cho luồng onboard mới và các email cũ</td><td class="">Growth</td><td class="">30–31/12</td><td class=""><span class="chip gray">Chưa bắt đầu</span></td></tr>
+</tbody></table></div>
+      <div class="note">GA4 Paid Social (cách lọc Daily Control) 20–26/12: 0 session (0).</div>
+    </section>
+  </div>
+
+  <!-- SHOPIFY APP -->
+  <div class="block" id="shopify">
+    <section data-sid="shopify-kpi">
+      <h2>Shopify App</h2>
+      <div class="chan-owner"><span class="chip">Vy</span><span class="chip">Na</span> Chưa có bản tóm tắt Shopify App tuần 20–26/12. Dưới đây là các thay đổi Shopify Ads và listing ghi trong Changelog (Na) từ 17/12, đọc 28/12.</div>
+      <div class="tbl-wrap"><table class="wrap"><thead><tr><th>Ngày</th><th class="n">Thay đổi</th><th class="n">Mục tiêu và số team ghi</th></tr></thead><tbody>
+<tr><td>17/12</td><td class="">Tạo 92193 (ai - easy ads, All plans), pause 91692, bật lại 65063 Sales Channels cap $20, hạ bid 91636 $3.50 → $2.50</td><td class="">Có lại install từ ads sau khi ads gần như ngừng phân phối (17/12 $0; 16/12 $19, 0 install). Lý do team ghi: giá gợi ý tăng vượt bid, không phải budget.</td></tr>
+<tr><td>19/12</td><td class="">Pause 4 ad theo rule review: 57930 Dropship, 91691 Gap_UGC_LT, 91636 Home, 90935 Category</td><td class="">Bắt đầu đo halo khi tắt Dropship (19/12–2/1), bỏ ad không phân phối. 57930: 10–17/12 $66, 3 install.</td></tr>
+<tr><td>19/12</td><td class="">Pause 61200 POD/dropship exact (sai intent)</td><td class="">$0 spend từ 8/2026, không ảnh hưởng đo halo.</td></tr>
+<tr><td>19/12</td><td class="">Viết lại phần Pricing listing (EN) theo bảng giá V2</td><td class="">Tăng Add App rate, paid/install; listing cũ còn ghi gói Pro và hỗ trợ không có trong bảng giá.</td></tr>
+<tr><td>21/12</td><td class="">Pause 65063 Sales Channels</td><td class="">17–21/12: $84, 18 click, 0 install; 83% spend toàn tài khoản 19–21/12.</td></tr>
+<tr><td>25/12</td><td class="">Mở lại volume đợt 1: 51528 [ads]+[ad] ra toàn cầu, tạo 93089 Sales Channels PaidPlans</td><td class="">Tăng install từ store trả phí, chấp nhận lỗ để có install cho V2. Install từ ads 1.3/ngày (10–24/12) so với 8.4/ngày (T10).</td></tr>
+</tbody></table></div>
+    </section>
+  </div>
+
+  <!-- META SOCIAL -->
+  <div class="block" id="meta-social">
+    <section data-sid="meta-social-summary">
+      <h2>Meta Social (organic)</h2>
+      <div class="chan-owner"><span class="chip">Long</span><span class="chip">Vy</span> Instagram @promeraiofficial + Facebook Promer · nguồn: report Meta Social 21/12–27/12 của Long (số đọc 28/12); tuần trước lấy từ report 14/12–20/12 trong GTM. Tuần T2→CN, lệch report 1 ngày.</div>
+      <div class="tbl-wrap"><table><thead><tr><th>Chỉ số (theo tuần đăng)</th><th class="n">21/12–27/12</th></tr></thead><tbody>
+<tr><td>Số reel</td><td class="n">4 <span class="prev">(6)</span></td></tr>
+<tr><td>View Facebook</td><td class="n">510 <span class="prev">(3,204)</span></td></tr>
+<tr><td>View Instagram</td><td class="n">746 <span class="prev">(5,619)</span></td></tr>
+<tr><td>Thời gian xem TB cao nhất / reel</td><td class="n">26.5s <span class="prev">(22.6s)</span></td></tr>
+<tr><td>Reel vượt 1,000 view FB</td><td class="n">0 <span class="prev">(1)</span></td></tr>
+<tr><td>Session web từ link organic FB + IG</td><td class="n">6 <span class="prev">(1)</span></td></tr>
+<tr><td>Sign-up từ link organic</td><td class="n">0 <span class="prev">(0)</span></td></tr>
+<tr><td>GA4 Organic Social 20–26/12: sign-up (session 28, tuần trước 43)</td><td class="n">0 <span class="prev">(0)</span></td></tr>
+</tbody></table></div>
+      <div class="note">Tuần này team dồn sức set up social ads nên chỉ đăng 4 reel. Session web đều từ link riêng từng reel trên FB; link bio chưa ghi nhận session. Sign-up đã tính cả event app cũ và app mới. Reel 26/12 chưa đủ 72h lúc đọc số.</div>
+    </section>
+    <section data-sid="meta-social-tests">
+      <h3>Thử nghiệm tuần 21/12–27/12 (team Meta Social chạy)</h3>
+      <div class="tbl-wrap"><table class="wrap"><thead><tr><th>Thử nghiệm</th><th class="n">Kết quả</th><th class="n">Kết luận của team</th></tr></thead><tbody>
+<tr><td>Reel cảm xúc về người âm thầm làm business (24/12, 26/12)</td><td class="">Giữ người xem IG 26.5s và 23.6s; 362 và 140 view IG; trên FB 74 và 73 view.</td><td class="">Đúng về giữ người xem trên IG. Video dài hơn 105s, cần bản 20–30s cho FB.</td></tr>
+<tr><td>Cổ tích mùa Christmas: Pinocchio (23/12, 39s)</td><td class="">281 view FB, 178 view IG, xem TB IG 12.3s.</td><td class="">Đi tốt nhất trên FB. Giữ mỗi tuần 1 reel.</td></tr>
+<tr><td>Cảnh phim kinh điển: "The first rule of Ad Club" (21/12, 27s)</td><td class="">82 view FB, 66 view IG, xem TB IG 4.8s.</td><td class="">Chưa kéo được view. Lần tới chọn cảnh có câu thoại ai cũng nhớ.</td></tr>
+<tr><td>Dạng streamer (đăng 28/12)</td><td class="">686 view FB trong ngày đầu (team ghi).</td><td class="">Chưa kết luận, đọc lại sau 72h.</td></tr>
+<tr><td>Link riêng từng reel</td><td class="">6 session, đều từ link FB; link bio 0. Chưa có sign-up.</td><td class="">Đo được theo reel, lượng bấm còn nhỏ. Cần CTA rõ hơn.</td></tr>
+</tbody></table></div>
+    </section>
+    <section data-sid="meta-social-reels">
+      <h3>Reel trong tuần</h3>
+      <div class="tbl-wrap"><table class="wrap"><thead><tr><th>Ngày</th><th class="n">Reel</th><th class="n">View FB</th><th class="n">View IG</th><th class="n">Tiếp cận IG</th><th class="n">Xem TB IG</th><th class="n">Độ dài</th></tr></thead><tbody>
+<tr><td>21/12</td><td class="">The first rule of Ad Club</td><td class="n">82</td><td class="n">66</td><td class="n">62</td><td class="n">4.8s</td><td class="n">27s</td></tr>
+<tr><td>23/12</td><td class="">Pinocchio: a tiny toy shop, a nose that won't stop growing</td><td class="n">281</td><td class="n">178</td><td class="n">153</td><td class="n">12.3s</td><td class="n">39s</td></tr>
+<tr><td>24/12</td><td class="">To everyone secretly building a business after their family goes to sleep</td><td class="n">74</td><td class="n">362</td><td class="n">327</td><td class="n">26.5s</td><td class="n">107s</td></tr>
+<tr><td>26/12</td><td class="">To the guy working a 9 to 5 and quietly building his own business</td><td class="n">73</td><td class="n">140</td><td class="n">127</td><td class="n">23.6s</td><td class="n">112s</td></tr>
+</tbody></table></div>
+      <div class="note">Tab "Số reel" của Long, đọc 28/12. Reel 26/12 chưa đủ 72h lúc đọc số.</div>
+    </section>
+    <section data-sid="meta-social-work">
+      <h3>Khối lượng việc tuần 21/12–27/12</h3>
+      <div class="tbl-wrap"><table class="wrap"><thead><tr><th>Đầu việc</th><th class="n">Chi tiết</th><th class="n">Kết quả</th></tr></thead><tbody>
+<tr><td>Set up social ads</td><td class="">Phối hợp set up cho phía social ads</td><td class="">Ưu tiên chính của tuần</td></tr>
+<tr><td>4 reel organic</td><td class="">2 reel cảm xúc, 1 cổ tích (Pinocchio), 1 cảnh phim (Ad Club)</td><td class="">Reel cảm xúc giữ người xem lâu nhất; Pinocchio cao nhất FB</td></tr>
+<tr><td>Video cảm xúc 3D</td><td class="">"Nobody Has To Know", 2 bản (21–22/12)</td><td class="">2 video</td></tr>
+<tr><td>Video streamer</td><td class="">Bản Jax (24/12), bản Devin (25/12)</td><td class="">2 video, đã đăng 1 (28/12)</td></tr>
+<tr><td>Video giới thiệu tính năng và UGC</td><td class="">Aura, "How Do I Sell It", Power Bank, "No Creators" (UGC), Same Hoodie</td><td class="">5 video</td></tr>
+<tr><td>Video kể chuyện</td><td class="">"Why Him?", "Cat CEO" (24/12), kịch bản Pinocchio (22/12)</td><td class="">2 video + 1 kịch bản</td></tr>
+<tr><td>Tracking và báo cáo</td><td class="">Gắn link riêng từng reel, tổng hợp công thức reel organic (21/12), báo cáo tuần</td><td class="">Đo được organic → web theo từng reel</td></tr>
+</tbody></table></div>
+    </section>
+    <section data-sid="meta-social-next">
+      <h3>Việc tiếp theo tuần 28/12–3/1 (team Meta Social đề xuất)</h3>
+      <div class="tbl-wrap"><table class="wrap"><thead><tr><th>Việc</th><th class="n">Vì sao</th><th class="n">Đo bằng</th></tr></thead><tbody>
+<tr><td>Trở lại nhịp 6 reel; 2–3 reel streamer: hook ngắn, vào thẳng tình huống</td><td class="">Reel 28/12 đạt 686 view FB ngày đầu, cần thêm reel để xác nhận</td><td class="">View FB + IG sau 72h, xem TB</td></tr>
+<tr><td>Cắt 2 reel cảm xúc thành bản 20–30s cho FB</td><td class="">Câu chuyện giữ người xem IG 23–26s, bản hiện tại quá dài cho FB</td><td class="">View FB, xem TB so với bản dài</td></tr>
+<tr><td>1–2 reel cảnh phim có câu thoại ai cũng nhớ, hoặc cổ tích</td><td class="">Pinocchio có view FB cao nhất tuần</td><td class="">View FB + IG, xem TB</td></tr>
+<tr><td>Kiểm tra tracking link bio, gắn link riêng cho mọi reel</td><td class="">Link bio chưa ghi nhận session tuần này</td><td class="">Session + sign-up theo link</td></tr>
+<tr><td>Creative theo order team Ads, 5 video/batch; đề xuất reel Forrest</td><td class="">Forrest đạt 1,169 view FB và 2,192 view IG</td><td class="">Số batch bàn giao; hook rate, CTR (team Ads đọc)</td></tr>
+</tbody></table></div>
+    </section>
+  </div>
+
+  <!-- YOUTUBE -->
+  <div class="block" id="youtube">
+    <section data-sid="youtube-summary">
+      <h2>YouTube</h2>
+      <div class="chan-owner"><span class="chip">Hằng</span><span class="chip">Tiến</span> Chưa có report tuần này. YouTube organic tạm bỏ qua như các tuần trước; YouTube Ads tạm dừng từ 2/12.</div>
+    </section>
+  </div>
+
+  <!-- EMAIL -->
+  <div class="block" id="email">
+    <section data-sid="email-summary">
+      <h2>Email marketing</h2>
+      <div class="chan-owner"><span class="chip">Growth</span> Theo workplan Growth: tạo luồng email marketing trên customer.io cho luồng onboard mới và các email cũ, 30–31/12 (chưa bắt đầu). Chưa gửi email nào.</div>
+    </section>
+  </div>
+
+  <!-- PARTNERSHIP -->
+  <div class="block" id="partnership">
+    <section data-sid="partnership-summary">
+      <h2>Partnership</h2>
+      <div class="chan-owner"><span class="chip">Hằng</span> Chưa có report tuần này (Shoplazza).</div>
+    </section>
+  </div>
+
+  <!-- USER INSIGHT -->
+  <div class="block" id="user-insight">
+    <section data-sid="user-insight-summary">
+      <h2>Insight user</h2>
+      <div class="chan-owner"><span class="chip">Hằng</span> Chưa có report tuần này; cột GTM tuần 21/12 và 28/12 trống.</div>
+    </section>
+  </div>
+
+  <div class="block" id="gaps">
+    <section data-sid="gaps">
+      <h2>Dữ liệu còn thiếu</h2>
+      <div class="missing">
+        <ul class="plain">
+          <li><b>Google Ads (Hằng):</b> chưa có report tuần 20–26/12; camp tạm dừng từ 11/12.</li>
+          <li><b>Shopify App (Vy):</b> chưa có bản tóm tắt tuần 20–26/12 (visit, install, paid). Chỉ có thay đổi Shopify Ads trong Changelog.</li>
+          <li><b>Promer Daily Control:</b> chưa có file tuần này. Sign-up GA4 theo kênh kéo trực tiếp từ GA4 với cùng cách lọc.</li>
+          <li><b>Tracking app mới:</b> paid 7 người tuần này đều rơi vào Direct hoặc Unassigned, chưa gán được kênh. Cần dev sửa.</li>
+          <li><b>Email, Partnership, Insight user:</b> chưa có report tuần này.</li>
+          <li><b>GTM:</b> cột "Week: 21/12 - 27/12" và "Week: 28/12 - 3/1" mới có ở Meta Social.</li>
+          <li><b>YouTube organic:</b> tạm bỏ qua.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <!-- METHOD -->
+  <div class="block" id="method">
+    <section data-sid="method">
+      <h2>Nguồn &amp; cách tính</h2>
+      <ul class="plain">
+        <li><b>Meta Social</b>: file "Promer Meta Social Report 21_12-27_12_2026.xlsx" của Long, tab Báo cáo và Số reel (số đọc 28/12). Tuần trước: phần REPORT 14/12 - 20/12 trong GTM (số đọc 28/12). Tuần T2→CN.</li>
+        <li><b>Meta Ads, Email</b>: file "Report growth.xlsx" (workplan luồng onboard mới và chạy Meta Ads), đọc 28/12.</li>
+        <li><b>Shopify App</b>: [Promer] Product x Growth Changelog, các dòng Shopify Ads và Shopify ASO của Na từ 17/12.</li>
+        <li><b>Sign-up GA4 theo kênh</b>: GA4 517415274, <span class="mono">sessionPrimaryChannelGroup</span>, sign-up = session có complete_sign_up_google / email (app cũ) hoặc <span class="mono">sign_up</span> (app mới apps.promer.ai), cùng cách lọc Daily Control (loại Vietnam và nguồn khớp <span class="mono">expu|^ext|impact|^ah$|^ar$|^ah-|^ar-</span>). Kéo 28/12 cho cả 2 tuần. Script <span class="mono">reports/mkt-hub/2026-12-26/src/pull_ga4.py</span>.</li>
+        <li><b>SEO</b>: deck <span class="mono">reports/seo-weekly-2026-12-26</span> (GSC <span class="mono">sc-domain:promer.ai</span> dataState all; GA4 Organic Search + AI Assistant, đã loại /lp/ và nguồn affiliate; Google Trends qua DataForSEO và ảnh chụp trang Trends).</li>
+        <li><b>Task và thử nghiệm</b>: worklog SEO Master File, Promer GTM 2026 (<span class="mono">1N_c-GhHpAmUT2tMbCtQFi2ahJifF5k_K4-1V7i9YlZo</span>, cột "Week: 21/12 - 27/12" và "Week: 28/12 - 3/1", đọc 28/12), [Promer] Product x Growth Changelog (<span class="mono">1Hl3hZYw8B9lXv0F8vyrUhnnXSKbyCCLmp4HjcaoM_dg</span>, tab Change Log, đọc 28/12).</li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- CHANGELOG -->
+  <div class="block" id="changelog">
+    <section data-sid="changelog">
+      <h2>Changelog</h2>
+      <ul class="changelog plain">
+        <li><span class="mono">2026-12-28</span> · v1, tuần 20–26/12: Meta Social từ report 21/12–27/12 của Long; Meta Ads và Email từ workplan Growth; Shopify App từ Changelog (Na); SEO nhúng deck tuần 20–26/12 (8 slide, lý do click và sign-up giảm, bằng chứng Google Trends). Google Ads chưa có report.</li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+</div>
+
+<div id="panel" aria-label="Comment">
+  <header><b>Comment</b><input id="author" type="text" placeholder="Tên người góp ý" aria-label="Tên người góp ý"><button id="bClose">Đóng</button></header>
+  <div id="plist"></div>
+  <footer>
+    <button id="bSync" class="primary" hidden>Gửi comment trên máy này lên chung</button>
+    <button id="bReload" hidden>Tải lại</button>
+    <button id="bZip" class="primary">Tải feedback .zip</button>
+    <button id="bCopyC">Copy md (chỉ chữ)</button>
+    <button id="bClear">Xoá hết</button>
+  </footer>
+</div>
+<div id="toast"></div>
+<div id="tip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+/* ---------- chart data (all numbers from the tables in this page) ---------- */
+const CHARTS={
+  signupSource:{type:'barh',title:'Sign-up web theo nguồn',sub:'GA4, cách lọc Promer Daily Control, app cũ + app mới · 20–26/12 so với 13–19/12',
+    cats:['Organic Search + AI','Paid Search (Google Ads)','Paid Social (Meta Ads)','Nguồn khác'],
+    series:[{name:'20–26/12',c:'--s1',v:[35,0,0,59]},{name:'13–19/12',c:'--prev',v:[51,0,0,114]}],
+    notes:{'Nguồn khác':'Direct 50 (87), Unassigned 9 (26), Referral 0 (1)'}}
+};
+
+/* ---------- tiny SVG chart kit ---------- */
+(function(){
+  const NS='http://www.w3.org/2000/svg';
+  const tip=document.getElementById('tip');
+  const css=(el,v)=>getComputedStyle(el).getPropertyValue(v).trim();
+  const fmtN=v=>Number.isInteger(v)?v.toLocaleString('en-US'):v.toLocaleString('en-US',{maximumFractionDigits:2});
+  function E(tag,attrs,parent,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;if(parent)parent.appendChild(e);return e}
+  function nice(max){if(max<=0)return 1;const p=Math.pow(10,Math.floor(Math.log10(max)));const m=max/p;return (m<=1?1:m<=2?2:m<=2.5?2.5:m<=5?5:10)*p}
+  function showTip(html,x,y){tip.innerHTML=html;tip.style.opacity=1;const w=tip.offsetWidth,h=tip.offsetHeight;let l=x+14,t=y+14;if(l+w>innerWidth-8)l=x-w-14;if(t+h>innerHeight-8)t=y-h-14;tip.style.left=l+'px';tip.style.top=t+'px'}
+  function hideTip(){tip.style.opacity=0}
+  function head(box,cfg,legend){
+    box.innerHTML='';
+    const t=document.createElement('div');t.className='chart-t';t.textContent=cfg.title;box.appendChild(t);
+    const s=document.createElement('div');s.className='chart-s';s.textContent=cfg.sub||'';box.appendChild(s);
+    if(legend&&legend.length>1){const lg=document.createElement('div');lg.className='legend';legend.forEach(([n,c])=>{const sp=document.createElement('span');sp.innerHTML='<i style="background:'+c+'"></i>';sp.appendChild(document.createTextNode(n));lg.appendChild(sp)});box.appendChild(lg)}
+  }
+  function mdTable(cfg,head,rows){return '**Chart: '+cfg.title+'** ('+(cfg.sub||'')+')\n\n| '+head.join(' | ')+' |\n|'+head.map(()=>' --- ').join('|')+'|\n'+rows.map(r=>'| '+r.join(' | ')+' |').join('\n')}
+
+  function line(box,cfg){
+    const cols=cfg.series.map(s=>css(box,s.c));
+    head(box,cfg,cfg.series.map((s,i)=>[s.name,cols[i]]));
+    const W=Math.max(300,box.clientWidth-32),H=230,L=34,R=cfg.series.length>1?120:44,T=10,B=26;
+    const svg=E('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':cfg.title},box);
+    const n=cfg.labels.length,max=nice(Math.max(...cfg.series.flatMap(s=>s.v))*1.05);
+    const x=i=>L+(W-L-R)*i/(n-1),y=v=>T+(H-T-B)*(1-v/max);
+    for(let k=0;k<=4;k++){const v=max*k/4;E('line',{x1:L,x2:W-R,y1:y(v),y2:y(v),stroke:css(box,k?'--grid':'--axis'),'stroke-width':1},svg);E('text',{x:L-6,y:y(v)+4,'text-anchor':'end','font-size':11,fill:css(box,'--tx-m')},svg,fmtN(v))}
+    cfg.labels.forEach((lb,i)=>{if(i%2===0||i===n-1)E('text',{x:x(i),y:H-8,'text-anchor':'middle','font-size':11,fill:css(box,'--tx-m')},svg,lb)});
+    if(cfg.split){const sx=(x(cfg.split-1)+x(cfg.split))/2;E('line',{x1:sx,x2:sx,y1:T,y2:H-B,stroke:css(box,'--axis'),'stroke-dasharray':'3 3'},svg);E('text',{x:sx-6,y:T+10,'text-anchor':'end','font-size':11,fill:css(box,'--tx-m')},svg,'tuần trước');E('text',{x:sx+6,y:T+10,'font-size':11,fill:css(box,'--tx-m')},svg,'tuần này')}
+    const ends=[];
+    cfg.series.forEach((s,si)=>{
+      E('path',{d:s.v.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join(' '),fill:'none',stroke:cols[si],'stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round'},svg);
+      ends.push({y:y(s.v[n-1]),name:s.name,c:cols[si]});
+    });
+    if(cfg.series.length>1){ends.sort((a,b)=>b.y-a.y);ends[0].y=Math.min(ends[0].y,H-B-4);for(let i=1;i<ends.length;i++)if(ends[i-1].y-ends[i].y<13)ends[i].y=ends[i-1].y-13;
+      ends.forEach(e=>{E('text',{x:W-R+8,y:e.y+4,'font-size':11,fill:css(box,'--tx')},svg,e.name.replace(/ \(.*\)/,''))})}
+    const cross=E('line',{y1:T,y2:H-B,stroke:css(box,'--axis'),'stroke-width':1,opacity:0},svg);
+    const dots=cfg.series.map((s,si)=>E('circle',{r:4,fill:cols[si],stroke:css(box,'--surface')||'#fff','stroke-width':2,opacity:0},svg));
+    const hit=E('rect',{x:L,y:T,width:W-L-R,height:H-T-B,fill:'transparent'},svg);
+    hit.addEventListener('mousemove',ev=>{
+      const r=svg.getBoundingClientRect(),px=(ev.clientX-r.left)*W/r.width;
+      const i=Math.max(0,Math.min(n-1,Math.round((px-L)/((W-L-R)/(n-1)))));
+      cross.setAttribute('x1',x(i));cross.setAttribute('x2',x(i));cross.setAttribute('opacity',1);
+      dots.forEach((d,si)=>{d.setAttribute('cx',x(i));d.setAttribute('cy',y(cfg.series[si].v[i]));d.setAttribute('opacity',1)});
+      showTip('<b>'+cfg.labels[i]+'</b><br>'+cfg.series.map((s,si)=>'<span class="sw" style="background:'+cols[si]+'"></span>'+s.name+': <b>'+fmtN(s.v[i])+'</b>').join('<br>'),ev.clientX,ev.clientY);
+    });
+    hit.addEventListener('mouseleave',()=>{cross.setAttribute('opacity',0);dots.forEach(d=>d.setAttribute('opacity',0));hideTip()});
+    box.dataset.md=mdTable(cfg,['Ngày',...cfg.series.map(s=>s.name)],cfg.labels.map((lb,i)=>[lb,...cfg.series.map(s=>s.v[i])]));
+  }
+
+  function barh(box,cfg){
+    const cols=cfg.series.map(s=>css(box,s.c));
+    head(box,cfg,cfg.series.map((s,i)=>[s.name,cols[i]]));
+    const W=Math.max(300,box.clientWidth-32),bh=9,gap=2,grp=cfg.series.length*(bh+gap)+12,T=4,LW=Math.min(170,W*0.42),R=40;
+    const H=T+grp*cfg.cats.length+4;
+    const svg=E('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':cfg.title},box);
+    const max=Math.max(...cfg.series.flatMap(s=>s.v))||1,x=v=>(W-LW-R)*v/max;
+    E('line',{x1:LW,x2:LW,y1:T,y2:H-4,stroke:css(box,'--axis')},svg);
+    cfg.cats.forEach((cat,ci)=>{
+      const gy=T+ci*grp;
+      E('text',{x:LW-8,y:gy+grp/2,'text-anchor':'end','font-size':12,fill:css(box,'--tx')},svg,cat);
+      cfg.series.forEach((s,si)=>{
+        const v=s.v[ci],by=gy+4+si*(bh+gap),w=Math.max(v?2:0,x(v));
+        const p=E('path',{d:w>4?`M${LW} ${by}h${w-4}a4 4 0 0 1 4 4v${bh-8}a4 4 0 0 1-4 4h-${w-4}z`:`M${LW} ${by}h${w}v${bh}h-${w}z`,fill:cols[si]},svg);
+        E('text',{x:LW+w+5,y:by+bh-1,'font-size':11,fill:css(box,si?'--tx-m':'--tx')},svg,fmtN(v));
+        const hit=E('rect',{x:LW,y:by-1,width:W-LW,height:bh+2,fill:'transparent'},svg);
+        const note=cfg.notes&&cfg.notes[cat]&&si===1?'<br><span style="color:var(--muted)">'+cfg.notes[cat]+'</span>':'';
+        hit.addEventListener('mousemove',ev=>showTip('<b>'+cat+'</b><br>'+cfg.series.map((ss,k)=>'<span class="sw" style="background:'+cols[k]+'"></span>'+ss.name+': <b>'+fmtN(ss.v[ci])+'</b>').join('<br>')+note,ev.clientX,ev.clientY));
+        hit.addEventListener('mouseleave',hideTip);
+      });
+    });
+    box.dataset.md=mdTable(cfg,['Mục',...cfg.series.map(s=>s.name)],cfg.cats.map((c,i)=>[c,...cfg.series.map(s=>s.v[i])]));
+  }
+
+  function colsChart(box,cfg){
+    const c=css(box,cfg.c);head(box,cfg);
+    const W=Math.max(300,box.clientWidth-32),H=200,L=40,R=8,T=16,B=26,n=cfg.v.length;
+    const svg=E('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':cfg.title},box);
+    const max=nice(Math.max(...cfg.v)*1.08),y=v=>T+(H-T-B)*(1-v/max),slot=(W-L-R)/n,bw=Math.min(36,slot*0.6);
+    const f=cfg.fmt||fmtN;
+    for(let k=0;k<=4;k++){const v=max*k/4;E('line',{x1:L,x2:W-R,y1:y(v),y2:y(v),stroke:css(box,k?'--grid':'--axis')},svg);E('text',{x:L-6,y:y(v)+4,'text-anchor':'end','font-size':11,fill:css(box,'--tx-m')},svg,fmtN(+v.toFixed(1)))}
+    if(cfg.split){const sx=L+slot*cfg.split;E('line',{x1:sx,x2:sx,y1:T-8,y2:H-B,stroke:css(box,'--axis'),'stroke-dasharray':'3 3'},svg);E('text',{x:sx+5,y:T-2,'font-size':11,fill:css(box,'--tx-m')},svg,'tuần này')}
+    const mi=cfg.v.indexOf(Math.max(...cfg.v));
+    cfg.v.forEach((v,i)=>{
+      const cx=L+slot*i+slot/2,h=(H-T-B)*v/max,top=H-B-h;
+      E('path',{d:h>4?`M${cx-bw/2} ${H-B}v-${h-4}a4 4 0 0 1 4-4h${bw-8}a4 4 0 0 1 4 4v${h-4}z`:`M${cx-bw/2} ${H-B}v-${h}h${bw}v${h}z`,fill:c},svg);
+      if(i===mi||i===n-1)E('text',{x:cx,y:top-4,'text-anchor':'middle','font-size':11,fill:css(box,'--tx')},svg,f(v));
+      E('text',{x:cx,y:H-8,'text-anchor':'middle','font-size':11,fill:css(box,'--tx-m')},svg,cfg.labels[i]);
+      const hit=E('rect',{x:L+slot*i,y:T,width:slot,height:H-T-B,fill:'transparent'},svg);
+      hit.addEventListener('mousemove',ev=>showTip('<b>'+cfg.labels[i]+'</b><br>'+f(v),ev.clientX,ev.clientY));
+      hit.addEventListener('mouseleave',hideTip);
+    });
+    box.dataset.md=mdTable(cfg,['Ngày','Giá trị'],cfg.labels.map((l,i)=>[l,cfg.v[i]]));
+  }
+
+  function funnel(box,cfg){
+    const c=css(box,'--s1');head(box,cfg);
+    const W=Math.max(300,box.clientWidth-32),rowH=34,gapH=20,LW=150,n=cfg.steps.length,H=n*rowH+(n-1)*gapH;
+    const svg=E('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':cfg.title},box);
+    const full=W-LW-70;
+    cfg.steps.forEach(([name,v],i)=>{
+      const w=full*(1-i*0.18),y=i*(rowH+gapH);
+      E('text',{x:LW-8,y:y+rowH/2+4,'text-anchor':'end','font-size':12,fill:css(box,'--tx')},svg,name);
+      E('rect',{x:LW,y:y+6,width:w,height:rowH-12,rx:4,fill:c},svg);
+      E('text',{x:LW+w+6,y:y+rowH/2+4,'font-size':12,'font-weight':600,fill:css(box,'--tx')},svg,fmtN(v));
+      if(i<n-1){const nx=cfg.steps[i+1][1],r=(nx/v*100);E('text',{x:LW+8,y:y+rowH+gapH/2+4,'font-size':11,fill:css(box,'--tx-m')},svg,'↓ '+(r<1?r.toFixed(2):r.toFixed(1))+'% sang bước sau')}
+    });
+    box.dataset.md=mdTable(cfg,['Bước','Số','% sang bước sau'],cfg.steps.map(([nm,v],i)=>[nm,v,i<n-1?(cfg.steps[i+1][1]/v*100).toFixed(2)+'%':'']));
+  }
+
+  const R={line,barh,cols:colsChart,funnel};
+  function renderAll(){document.querySelectorAll('[data-chart]').forEach(b=>{const cfg=CHARTS[b.dataset.chart];if(cfg)R[cfg.type](b,cfg)})}
+  renderAll();
+  function setTab(g,k){const sel=g?'[data-group="'+g+'"]':':not([data-group])';
+    document.querySelectorAll('.tabs'+sel+' button[data-tab]').forEach(x=>x.setAttribute('aria-selected',x.dataset.tab===k));
+    document.querySelectorAll('.tabp'+sel).forEach(p=>p.hidden=p.dataset.tab!==k);renderAll();}
+  document.addEventListener('click',e=>{const go=e.target.closest('.ins-go');if(go){e.preventDefault();setTab('ins',go.dataset.go);return;}
+    const b=e.target.closest('.tabs button[data-tab]');if(!b)return;setTab(b.closest('.tabs').dataset.group||'',b.dataset.tab);});
+  let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(renderAll,150)});
+  if(window.matchMedia)matchMedia('(prefers-color-scheme: dark)').addEventListener('change',renderAll);
+})();
+</script>
+
+<script>
+(function(){
+  const root=document.getElementById('report');
+  const RID=root.dataset.report, FILE=root.dataset.file, KEY='mkt-comments:'+RID;
+  const $=s=>document.querySelector(s);
+  const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1600)};
+  const secs=[...document.querySelectorAll('[data-sid]')];
+
+  // ---- md conversion ----
+  const clean=s=>s.replace(/\s+/g,' ').trim();
+  function inl(el){return clean(el.textContent)}
+  function toMd(node){
+    let out=[];
+    for(const el of node.children){
+      const tag=el.tagName;
+      if(tag==='H2') out.push('## '+inl(el));
+      else if(tag==='H3') out.push('### '+inl(el));
+      else if(tag==='H4') out.push('#### '+inl(el));
+      else if(tag==='UL') out.push([...el.children].map(li=>'- '+inl(li)).join('\n'));
+      else if(el.classList.contains('tbl-wrap')||tag==='TABLE'){
+        const t=tag==='TABLE'?el:el.querySelector('table');
+        const rows=[...t.rows].map(r=>[...r.cells].map(c=>inl(c).replace(/\|/g,'\\|')));
+        if(rows.length){out.push(['| '+rows[0].join(' | ')+' |','|'+rows[0].map(()=>' --- ').join('|')+'|',...rows.slice(1).map(r=>'| '+r.join(' | ')+' |')].join('\n'))}
+      }
+      else if(el.classList.contains('tabs')) continue;
+      else if(el.classList.contains('tabp')) out.push('#### '+el.dataset.label+'\n\n'+toMd(el));
+      else if(el.classList.contains('cards')) out.push([...el.children].map(c=>toMd(c)).join('\n\n'));
+      else if(el.classList.contains('big')) out.push('**'+inl(el)+'**'+(el.nextElementSibling&&el.nextElementSibling.classList.contains('lbl')?' — '+inl(el.nextElementSibling):''));
+      else if(el.classList.contains('lbl')) continue;
+      else if(['missing','grid2','fx','fside'].some(c=>el.classList.contains(c))) out.push(toMd(el));
+      else if(el.classList.contains('chart')) out.push(el.dataset.md||'');
+      else { const t=inl(el); if(t) out.push(t); }
+    }
+    return out.filter(Boolean).join('\n\n');
+  }
+  function fullMd(){
+    const h=['# '+inl($('h1')),inl($('.period'))];
+    secs.forEach(s=>h.push('<!-- section: '+s.dataset.sid+' -->\n'+toMd(s)));
+    return h.join('\n\n')+'\n';
+  }
+  async function copy(text,msg){
+    try{await navigator.clipboard.writeText(text)}catch(e){
+      const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy')}catch(_){} ta.remove();
+    }
+    toast(msg);
+  }
+
+
+  // ---- feedback comments: IndexedDB, with images and files ----
+  const DBN='promer-mkt-feedback',ST='comments',MAXF=15*1024*1024;
+  let db=null,mem=[],cache=[];
+  const openDB=()=>new Promise(res=>{try{const r=indexedDB.open(DBN,1);r.onupgradeneeded=()=>r.result.createObjectStore(ST,{keyPath:'id'});r.onsuccess=()=>res(r.result);r.onerror=()=>res(null)}catch(e){res(null)}});
+  const store=m=>db.transaction(ST,m).objectStore(ST);
+  const API=(root.dataset.api||'').trim();
+  const TOKK='promer-mkt-tokens';
+  const tokens=()=>{try{return JSON.parse(localStorage.getItem(TOKK)||'{}')}catch(e){return {}}};
+  const saveTok=(id,t)=>{const m=tokens();m[id]=t;try{localStorage.setItem(TOKK,JSON.stringify(m))}catch(e){}};
+  const canDel=c=>!API||!!tokens()[c.id];
+  const b64=blob=>new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(String(r.result).split(',')[1]||'');r.onerror=rej;r.readAsDataURL(blob)});
+  let remoteOk=false;
+  async function rAll(){
+    const r=await fetch(API+'?rid='+encodeURIComponent(RID),{cache:'no-store'});const j=await r.json();
+    if(!j.ok)throw new Error(j.error||'api');remoteOk=true;
+    return j.comments.sort((a,b)=>String(a.at).localeCompare(String(b.at)));
+  }
+  async function rPost(body){
+    const r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(body)});
+    const j=await r.json();if(!j.ok)throw new Error(j.error||'api');return j;
+  }
+  async function rPut(c){
+    const token=Math.random().toString(36).slice(2)+Date.now().toString(36);
+    const files=[];for(const f of (c.files||[]))files.push({name:f.name,type:f.type,size:f.size,b64:await b64(f.blob)});
+    await rPost({action:'add',id:c.id,rid:c.rid,sid:c.sid,author:c.author,text:c.text,at:c.at,token,files});
+    saveTok(c.id,token);
+  }
+  const lAll=()=>!db?Promise.resolve(mem.filter(c=>c.rid===RID)):new Promise(res=>{const r=store('readonly').getAll();r.onsuccess=()=>res(r.result.filter(c=>c.rid===RID).sort((a,b)=>a.at.localeCompare(b.at)));r.onerror=()=>res([])});
+  const allC=async()=>{if(!API)return lAll();try{return await rAll()}catch(e){remoteOk=false;toast('Không tải được comment chung, đang dùng bản trên máy');return lAll()}};
+  const lPut=c=>{if(!db){mem=mem.filter(x=>x.id!==c.id).concat(c);return Promise.resolve()}return new Promise(res=>{const r=store('readwrite').put(c);r.onsuccess=r.onerror=()=>res()})};
+  const putC=async c=>{if(API&&remoteOk){await rPut(c);return}return lPut(c)};
+  const lDel=id=>{if(!db){mem=mem.filter(x=>x.id!==id);return Promise.resolve()}return new Promise(res=>{const r=store('readwrite').delete(id);r.onsuccess=r.onerror=()=>res()})};
+  const delC=async id=>{if(API&&remoteOk){const t=tokens()[id];if(!t){toast('Chỉ xoá được comment do máy này gửi');return}await rPost({action:'delete',id,token:t});return}return lDel(id)};
+  const lsGet=k=>{try{return localStorage.getItem(k)||''}catch(e){return ''}};
+  const lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+  const authorEl=$('#author'); authorEl.value=lsGet('promer-mkt-author');
+  authorEl.addEventListener('input',()=>lsSet('promer-mkt-author',authorEl.value.trim()));
+  const fmtT=iso=>new Date(iso).toLocaleString('vi-VN',{hour:'2-digit',minute:'2-digit',day:'2-digit',month:'2-digit'});
+  const safeName=n=>n.replace(/[^\w.\-]+/g,'_').slice(-80);
+  function attEl(f,onRemove){
+    const d=document.createElement('div');d.className='att';
+    const host=f.driveId?document.createElement('a'):d;
+    if(f.driveId){host.href='https://drive.google.com/file/d/'+encodeURIComponent(f.driveId)+'/view';host.target='_blank';host.rel='noopener';d.appendChild(host)}
+    const isImg=(f.type||'').startsWith('image/');
+    if(isImg&&(f.blob||f.driveId)){const im=document.createElement('img');im.src=f.blob?URL.createObjectURL(f.blob):'https://drive.google.com/thumbnail?id='+encodeURIComponent(f.driveId)+'&sz=w400';im.alt=f.name;im.loading='lazy';host.appendChild(im)}
+    else{const ic=document.createElement('span');ic.textContent='📎';host.appendChild(ic)}
+    const n=document.createElement('span');n.textContent=f.name;n.title=f.name;host.appendChild(n);
+    if(onRemove){const x=document.createElement('button');x.type='button';x.textContent='✕';x.title='Bỏ file';x.onclick=onRemove;d.appendChild(x)}
+    return d;
+  }
+  function cmEl(c,onDel){
+    const d=document.createElement('div');d.className='cm';
+    d.innerHTML='<div class="meta"><span></span></div><div class="txt"></div>';
+    d.querySelector('.meta span').textContent=(c.author||'Ẩn danh')+' · '+fmtT(c.at);
+    if(c.status){const st=document.createElement('span');st.className='st';st.textContent='✓ '+c.status;d.querySelector('.meta').appendChild(st)}
+    if(onDel&&canDel(c)){const b=document.createElement('button');b.type='button';b.textContent='Xoá';b.onclick=e=>{e.stopPropagation();onDel()};d.querySelector('.meta').appendChild(b)}
+    d.querySelector('.txt').textContent=c.text;
+    if(c.files&&c.files.length){const a=document.createElement('div');a.className='atts';c.files.forEach(f=>a.appendChild(attEl(f)));d.appendChild(a)}
+    return d;
+  }
+  async function refresh(){
+    cache=await allC();
+    const by={};cache.forEach(c=>(by[c.sid]=by[c.sid]||[]).push(c));
+    secs.forEach(s=>{const n=(by[s.dataset.sid]||[]).length;s.classList.toggle('has-c',n>0);const b=s.querySelector(':scope>.cbtn');b.classList.toggle('on',n>0);b.textContent=n?'💬 '+n:'💬'});
+    $('#cCount').textContent=cache.length;
+    const pl=$('#plist');pl.innerHTML='';
+    if(API&&remoteOk){const loc=await lAll();const sb=$('#bSync');sb.hidden=!loc.length;sb.textContent='Gửi '+loc.length+' comment trên máy này lên chung'}
+    if(!cache.length){pl.innerHTML=API&&remoteOk?'<p class="note">Chưa có comment. Rê chuột vào một khối rồi bấm 💬. Comment được lưu chung: mọi người mở report đều thấy.</p>':'<p class="note">Chưa có comment. Rê chuột vào một khối rồi bấm 💬. Comment chỉ lưu trong trình duyệt này. Muốn gửi cho người khác thì bấm "Tải feedback .zip".</p>';return}
+    if(API&&remoteOk){const t=document.createElement('p');t.className='note';t.textContent='Comment lưu chung: mọi người đều thấy. Chỉ xoá được comment do máy này gửi.';pl.appendChild(t)}
+    secs.forEach(s=>{const list=by[s.dataset.sid];if(!list)return;
+      const g=document.createElement('div');g.className='pgrp';
+      const h=document.createElement('div');h.className='sid';h.textContent='#'+s.dataset.sid;
+      h.onclick=()=>{s.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>openPop(s),350)};g.appendChild(h);
+      list.forEach(c=>g.appendChild(cmEl(c)));pl.appendChild(g)});
+    // comments whose block id no longer exists (block was rebuilt in a newer version): keep them visible
+    const live=new Set(secs.map(s=>s.dataset.sid));
+    const orphan=Object.keys(by).filter(k=>!live.has(k));
+    if(orphan.length){
+      const t=document.createElement('p');t.className='note';t.textContent='Khối cũ: các khối dưới đây đã được làm lại trong bản mới. Comment vẫn giữ nguyên.';pl.appendChild(t);
+      orphan.forEach(k=>{
+        const g=document.createElement('div');g.className='pgrp';
+        const h=document.createElement('div');h.className='sid';const to=SID_MOVED[k];
+        h.textContent='#'+k+(to?' → nay là #'+to:' (đã bỏ)');
+        if(to){const s=document.querySelector('[data-sid="'+to+'"]');if(s)h.onclick=()=>s.scrollIntoView({behavior:'smooth',block:'center'})}
+        g.appendChild(h);
+        by[k].forEach(c=>g.appendChild(cmEl(c,async()=>{await delC(c.id);await refresh()})));pl.appendChild(g);
+      });
+    }
+  }
+  const SID_MOVED={};
+  let pop=null;
+  function closePop(){if(pop){pop.remove();pop=null}}
+  function openPop(s){
+    closePop();
+    const sid=s.dataset.sid,pending=[];
+    pop=document.createElement('div');pop.className='pop';pop.setAttribute('role','dialog');
+    pop.innerHTML='<div class="sidl"></div><div class="exist"></div>'+
+      '<textarea id="cText" placeholder="Góp ý cho khối này… (Ctrl+V để dán ảnh)"></textarea>'+
+      '<div class="atts pend"></div>'+
+      '<div class="row"><span><input id="cFile" type="file" multiple hidden><button type="button" class="att-b">📎 Đính kèm ảnh / file</button></span><span class="hint">hoặc kéo thả file vào đây</span></div>'+
+      '<div class="row"><span class="hint">Ctrl+Enter để lưu</span><span><button type="button" class="c">Huỷ</button> <button type="button" class="primary s">Lưu</button></span></div>';
+    pop.querySelector('.sidl').textContent='#'+sid;
+    const ex=pop.querySelector('.exist');
+    cache.filter(c=>c.sid===sid).forEach(c=>ex.appendChild(cmEl(c,async()=>{await delC(c.id);await refresh();openPop(s)})));
+    const ta=pop.querySelector('textarea'),pend=pop.querySelector('.pend'),fi=pop.querySelector('#cFile');
+    const drawPend=()=>{pend.innerHTML='';pending.forEach((f,i)=>pend.appendChild(attEl(f,()=>{pending.splice(i,1);drawPend()})))};
+    const addFiles=list=>{for(const f of list){if(f.size>MAXF){toast('File quá 15MB: '+f.name);continue}
+      pending.push({name:f.name,type:f.type||'application/octet-stream',size:f.size,blob:f})}drawPend()};
+    pop.querySelector('.att-b').onclick=()=>fi.click();
+    fi.onchange=()=>{addFiles(fi.files);fi.value=''};
+    ta.addEventListener('paste',e=>{
+      const fs=[...((e.clipboardData&&e.clipboardData.items)||[])].filter(it=>it.kind==='file').map(it=>it.getAsFile()).filter(Boolean);
+      if(!fs.length)return;e.preventDefault();
+      addFiles(fs.map((f,i)=>new File([f],'anh-dan-'+Date.now()+'-'+i+'.'+((f.type.split('/')[1]||'png').replace('jpeg','jpg')),{type:f.type})));
+    });
+    pop.addEventListener('dragover',e=>{e.preventDefault();pop.classList.add('drag')});
+    pop.addEventListener('dragleave',()=>pop.classList.remove('drag'));
+    pop.addEventListener('drop',e=>{e.preventDefault();pop.classList.remove('drag');addFiles(e.dataTransfer.files)});
+    pop.querySelector('.c').onclick=closePop;
+    pop.querySelector('.s').onclick=async()=>{
+      const v=ta.value.trim();if(!v&&!pending.length){closePop();return}
+      let slideNo='';const fr=s.querySelector('iframe');if(fr){try{slideNo=(fr.contentWindow.location.hash||'').replace('#','')}catch(_){}}
+      if(API&&remoteOk&&!authorEl.value.trim()){toast('Điền tên người góp ý ở khung Comment trước');$('#panel').classList.add('open');authorEl.focus();return}
+      const sb=pop.querySelector('.s');sb.disabled=true;sb.textContent='Đang gửi…';
+      try{await putC({id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),rid:RID,sid,author:authorEl.value.trim(),text:(slideNo?'[Slide '+slideNo+'] ':'')+v,at:new Date().toISOString(),files:pending.slice()})}
+      catch(e){sb.disabled=false;sb.textContent='Lưu';toast('Gửi không được, thử lại');return}
+      await refresh();closePop();toast(API&&remoteOk?'Đã gửi comment, mọi người đều thấy':'Đã lưu comment');
+    };
+    ta.addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.metaKey||e.ctrlKey))pop.querySelector('.s').click();if(e.key==='Escape')closePop()});
+    pop.addEventListener('click',e=>e.stopPropagation());
+    document.body.appendChild(pop);
+    const r=s.getBoundingClientRect(),w=pop.offsetWidth,vw=document.documentElement.clientWidth;
+    pop.style.left=Math.max(window.scrollX+16,Math.min(window.scrollX+r.right-w,window.scrollX+vw-w-16))+'px';
+    pop.style.top=(window.scrollY+r.top+30)+'px';
+    ta.focus();
+  }
+  secs.forEach(s=>{const b=document.createElement('button');b.type='button';b.className='cbtn';b.title='Góp ý cho khối này';
+    b.setAttribute('aria-label','Góp ý cho khối '+s.dataset.sid);b.textContent='💬';b.onclick=e=>{e.stopPropagation();openPop(s)};s.appendChild(b)});
+  document.addEventListener('click',closePop);
+  function feedbackMd(withLinks){
+    const who=authorEl.value.trim()||'Ẩn danh';
+    const parts=['# Feedback cho report '+RID,'','- Người góp ý: '+who,'- Xuất lúc: '+new Date().toISOString(),'- File report: `'+FILE+'`',''];
+    const by={};cache.forEach(c=>(by[c.sid]=by[c.sid]||[]).push(c));
+    secs.forEach(s=>{const list=by[s.dataset.sid];if(!list)return;
+      const body=toMd(s).replace(/```/g,"'''");
+      parts.push('## Section `#'+s.dataset.sid+'`','','Nội dung hiện tại:','','```md',body,'```','');
+      list.forEach(c=>{parts.push('### '+(c.author||'Ẩn danh')+' · '+c.at,'',c.text||'(không có chữ)','');
+        if(c.files&&c.files.length){parts.push('Đính kèm:');
+          c.files.forEach(f=>{const path=f.driveId?'https://drive.google.com/file/d/'+f.driveId+'/view':'attachments/'+c.id+'-'+safeName(f.name);
+            parts.push(withLinks||f.driveId?(f.type.startsWith('image/')?'- !['+f.name+']('+path+')':'- ['+f.name+']('+path+')'):'- '+f.name+' (chỉ có trong gói .zip)')});
+          parts.push('')}});
+    });
+    const live=new Set(secs.map(s=>s.dataset.sid));
+    Object.keys(by).filter(k=>!live.has(k)).forEach(k=>{
+      parts.push('## Section cũ `#'+k+'`'+(SID_MOVED[k]?' (nay là `#'+SID_MOVED[k]+'`)':' (đã bỏ)'),'','Khối này đã được làm lại trong bản mới; comment viết trên bản cũ.','');
+      by[k].forEach(c=>{parts.push('### '+(c.author||'Ẩn danh')+' · '+c.at,'',c.text||'(không có chữ)','');
+        if(c.files&&c.files.length){parts.push('Đính kèm:');c.files.forEach(f=>{const path=f.driveId?'https://drive.google.com/file/d/'+f.driveId+'/view':'attachments/'+c.id+'-'+safeName(f.name);parts.push(withLinks||f.driveId?(f.type.startsWith('image/')?'- !['+f.name+']('+path+')':'- ['+f.name+']('+path+')'):'- '+f.name+' (chỉ có trong gói .zip)')});parts.push('')}});
+    });
+    return parts.join('\n');
+  }
+  $('#bPanel').onclick=e=>{e.stopPropagation();$('#panel').classList.toggle('open')};
+  $('#bClose').onclick=()=>$('#panel').classList.remove('open');
+  $('#panel').addEventListener('click',e=>e.stopPropagation());
+  $('#bCopyC').onclick=()=>{if(!cache.length){toast('Chưa có comment');return}copy(feedbackMd(false),'Đã copy md, paste vào Claude Code')};
+  $('#bZip').onclick=async()=>{
+    if(!cache.length){toast('Chưa có comment');return}
+    if(!window.JSZip){toast('Không tải được thư viện zip, hãy dùng Copy md');return}
+    const z=new JSZip();z.file('feedback.md',feedbackMd(true));
+    cache.forEach(c=>(c.files||[]).filter(f=>f.blob).forEach(f=>z.file('attachments/'+c.id+'-'+safeName(f.name),f.blob)));
+    const blob=await z.generateAsync({type:'blob'});
+    const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+    a.download='feedback-'+RID+'-'+safeName(authorEl.value.trim()||'an-danh')+'-'+new Date().toISOString().slice(0,10)+'.zip';
+    document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);toast('Đã tải gói feedback');
+  };
+  $('#bReload').onclick=async()=>{await refresh();toast('Đã tải lại')};
+  $('#bSync').onclick=async()=>{const b=$('#bSync');const loc=await lAll();if(!loc.length)return;
+    if(!authorEl.value.trim()){toast('Điền tên người góp ý trước');authorEl.focus();return}
+    b.disabled=true;let n=0;
+    for(const c of loc){try{await rPut(Object.assign({},c,{author:c.author||authorEl.value.trim()}));await lDel(c.id);n++;b.textContent='Đang gửi '+n+'/'+loc.length+'…'}catch(e){toast('Gửi lỗi ở comment '+(n+1));break}}
+    b.disabled=false;await refresh();if(n)toast('Đã gửi '+n+' comment lên chung')};
+  let armed=false;
+  $('#bClear').onclick=async()=>{const b=$('#bClear');
+    if(!armed){armed=true;b.textContent='Bấm lần nữa để xoá';setTimeout(()=>{armed=false;b.textContent='Xoá hết'},3000);return}
+    for(const c of cache)await delC(c.id);armed=false;b.textContent='Xoá hết';await refresh();toast('Đã xoá hết comment')};
+  if(API){$('#bClear').hidden=true;$('#bReload').hidden=false;$('#bZip').textContent='Tải feedback .zip (ảnh = link Drive)';$('#bZip').classList.remove('primary')}
+  openDB().then(d=>{db=d;refresh()});
+  $('#bPanel').addEventListener('click',()=>{if(API&&$('#panel').classList.contains('open'))refresh()});
+
+  // colour each table value against last week (in brackets): up green, down red
+  document.querySelectorAll('td.n').forEach(td=>{
+    const p=td.querySelector('.prev'),t=td.firstChild;
+    if(!p||!t||t.nodeType!==3)return;
+    const cur=parseFloat(t.textContent.replace(/,/g,'')),prev=parseFloat(p.textContent.replace(/[()¹²³,\s]/g,''));
+    if(isNaN(cur)||isNaN(prev)||cur===prev)return;
+    const up=cur>prev,good=td.classList.contains('inv')?!up:up,sp=document.createElement('span');
+    sp.className='dv '+(good?'up':'down');sp.innerHTML='<i aria-hidden="true">'+(up?'▲':'▼')+'</i>';
+    sp.appendChild(document.createTextNode(t.textContent.trimEnd()));
+    sp.title=(up?'Tăng':'Giảm')+' so với tuần trước';
+    td.replaceChild(sp,t);td.insertBefore(document.createTextNode(' '),p);
+  });
+  $('#bCopyAll').onclick=()=>copy(fullMd(),'Đã copy md toàn bộ report');
+  // highlight current nav item
+  const links=[...document.querySelectorAll('#toc a')];
+  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){links.forEach(l=>l.classList.toggle('cur',l.getAttribute('href')==='#'+en.target.id))}}),{rootMargin:'-30% 0px -60% 0px'});
+  document.querySelectorAll('main>.block').forEach(b=>io.observe(b));
+})();
+</script>
+</body>
+</html>
